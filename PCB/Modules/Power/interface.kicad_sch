@@ -505,10 +505,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_Push"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "KTANE:SW_Push_4Pin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -529,8 +526,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "SW_Push"
-				(at 0 -1.524 0)
+			(property "Value" "SW_Push_4Pin"
+				(at 0 -6.096 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -562,7 +559,7 @@
 				)
 			)
 			(property "Description" "Push button switch, generic, two pins"
-				(at 0 0 0)
+				(at 0 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -583,7 +580,7 @@
 					)
 				)
 			)
-			(symbol "SW_Push_0_1"
+			(symbol "SW_Push_4Pin_0_1"
 				(circle
 					(center -2.032 0)
 					(radius 0.508)
@@ -597,7 +594,43 @@
 				)
 				(polyline
 					(pts
+						(xy -1.905 -0.635) (xy -1.905 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -2.54) (xy -2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
 						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 -2.54) (xy 1.905 -0.635)
 					)
 					(stroke
 						(width 0)
@@ -630,6 +663,20 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 1.905 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_Push_4Pin_1_1"
 				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -649,7 +696,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
+					(at -5.08 -2.54 0)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -659,6 +706,42 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -687,6 +770,14 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4afba5a9-4df7-45b0-8184-97f846113275")
+	)
+	(no_connect
+		(at 86.36 27.94)
+		(uuid "17e6321a-b2e4-45a4-9f8a-10c71bc12e30")
+	)
+	(no_connect
+		(at 76.2 27.94)
+		(uuid "b51932bd-fe8f-4e05-84e2-b672d24c3afb")
 	)
 	(wire
 		(pts
@@ -1042,7 +1133,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "1000"
 			(at 76.2 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1086,10 +1177,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "00e4f707-e8ee-41cd-ba71-f1ed281f31c1")
+			(uuid "53f40a59-3848-458c-9599-0e8b1a849d19")
 		)
 		(pin "2"
-			(uuid "abbcb973-331e-42ae-bfd9-ae643bc2dbbe")
+			(uuid "82737c4c-d96d-4c34-9494-5403d63b23f2")
 		)
 		(instances
 			(project "Power"
@@ -1122,7 +1213,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "1000"
 			(at 76.2 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1166,10 +1257,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e0c0ceac-1bce-4239-be58-d9d83e16945e")
+			(uuid "89510d46-f442-4b7e-b4c7-1d636ff1719c")
 		)
 		(pin "2"
-			(uuid "e7c4fbff-6417-43eb-9ee2-ca6c6a347dca")
+			(uuid "da93bc8a-bd28-499b-87ed-34dbcddc325c")
 		)
 		(instances
 			(project "Power"
@@ -1257,10 +1348,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8e4245d8-85dc-4e36-b752-b0ff12160054")
+			(uuid "4ca946a2-50e0-4f1e-8153-430c8c9e12aa")
 		)
 		(pin "2"
-			(uuid "b0afb5e7-0f42-49c0-8409-ab6d92d00382")
+			(uuid "de6555c1-fa27-4bfa-991d-1db00587cb01")
 		)
 		(instances
 			(project "Power"
@@ -1338,10 +1429,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "3626c417-517c-4509-aa10-5b80cfa371c1")
+			(uuid "19ca32fe-a48e-41a3-81d4-112f69090143")
 		)
 		(pin "1"
-			(uuid "56f9875a-9127-4a4f-b5c2-6ed9e33f62d0")
+			(uuid "4dc77422-6874-4337-90bd-f19b5cd1008c")
 		)
 		(instances
 			(project "Power"
@@ -1420,10 +1511,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "563146b4-f878-43e6-8da2-ec87bfd7c663")
+			(uuid "6d40d1d8-350d-4c56-8fac-45c69bf38254")
 		)
 		(pin "2"
-			(uuid "482775a6-28b5-47e7-94f1-1320fcf38df7")
+			(uuid "5ef6e4a6-6c02-48e2-bd38-387ea2ec271a")
 		)
 		(instances
 			(project "Power"
@@ -1435,7 +1526,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "KTANE:SW_Push_4Pin")
 		(at 81.28 25.4 0)
 		(unit 1)
 		(body_style 1)
@@ -1444,9 +1535,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d851c1b5-dadd-497b-b3b2-a0a27d2c377d")
-		(property "Reference" "SW1"
+		(uuid "b2910022-cbf4-44f5-9ce8-5dc7cd17a435")
+		(property "Reference" "SW3"
 			(at 81.28 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1456,7 +1546,7 @@
 				)
 			)
 		)
-		(property "Value" "Action"
+		(property "Value" "Boot"
 			(at 81.28 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1499,16 +1589,55 @@
 				)
 			)
 		)
+		(property "DIGIKEY" "CKN12220-1-ND"
+			(at 81.28 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 81.28 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 81.28 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
-			(uuid "45f1d16a-5b36-412c-9d23-1f70daffff95")
+			(uuid "58f904bc-1dd8-4dc1-b2f7-216eb694b39c")
 		)
 		(pin "1"
-			(uuid "39655c1b-794d-4ff3-9a4f-11a7654fe152")
+			(uuid "db086c1d-0cfe-4ff2-89e0-25571ba79e29")
+		)
+		(pin "3"
+			(uuid "9fb3dc9a-6872-4556-9d34-1db1c558df02")
+		)
+		(pin "4"
+			(uuid "5ce354f5-c7b1-41b3-a8d1-efd0bd761f91")
 		)
 		(instances
 			(project "Power"
 				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/b05304bb-0210-4d3e-ad85-03ac7a0e35e2"
-					(reference "SW1")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -1591,10 +1720,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4c43eeab-9df3-4b3a-a793-9a980cdc1a2f")
+			(uuid "18f09629-1189-4b69-b5c7-d910bc900343")
 		)
 		(pin "2"
-			(uuid "4f8539bb-3d25-4e45-9194-ae90f0e5ce6c")
+			(uuid "b6a1fbff-b621-4142-8804-01e5fb6d82ff")
 		)
 		(instances
 			(project "Power"
