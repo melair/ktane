@@ -4691,6 +4691,539 @@
 			)
 			(embedded_fonts no)
 		)
+	
+(symbol "Connector:Conn_01x02_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "Connector:Conn_01x06_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x06_Socket"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x06, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x06_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 5.08) (xy -0.508 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -7.62) (xy -0.508 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 4.572)
+					(mid -0.5058 5.08)
+					(end 0 5.588)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -8.128)
+					(mid -0.5058 -7.62)
+					(end 0 -7.112)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 85.09 121.92)
@@ -9946,8 +10479,7 @@
 		)
 		(uuid "f4f769be-7041-4def-bded-3b6f900bed18")
 	)
-	(hierarchical_label "GND"
-		(shape input)
+	(label "GND"
 		(at 129.54 139.7 270)
 		(effects
 			(font
@@ -9957,8 +10489,7 @@
 		)
 		(uuid "04c27869-3a22-4318-a950-c47ac3ed0032")
 	)
-	(hierarchical_label "~{BATT_PRESENT}"
-		(shape output)
+	(label "~{BATT_PRESENT}"
 		(at 372.11 226.06 0)
 		(effects
 			(font
@@ -9968,8 +10499,7 @@
 		)
 		(uuid "19cc87e7-f7c4-4ebc-a912-a6bfd1db30c8")
 	)
-	(hierarchical_label "SDA"
-		(shape bidirectional)
+	(label "SDA"
 		(at 381 176.53 0)
 		(effects
 			(font
@@ -9979,8 +10509,7 @@
 		)
 		(uuid "1b25b85c-d27d-4de8-87f0-1bebd779f9f1")
 	)
-	(hierarchical_label "PACK+"
-		(shape bidirectional)
+	(label "PACK+"
 		(at 398.78 69.85 0)
 		(effects
 			(font
@@ -9990,8 +10519,7 @@
 		)
 		(uuid "2a04acf8-d5db-4756-a18f-118712f0ba72")
 	)
-	(hierarchical_label "GND"
-		(shape input)
+	(label "GND"
 		(at 144.78 104.14 270)
 		(effects
 			(font
@@ -10001,8 +10529,7 @@
 		)
 		(uuid "2be9c95e-8a84-4a8a-ae46-e22ee45c2c51")
 	)
-	(hierarchical_label "GND"
-		(shape input)
+	(label "GND"
 		(at 40.64 257.81 270)
 		(effects
 			(font
@@ -10012,8 +10539,7 @@
 		)
 		(uuid "499af59f-2746-4093-8cec-4df9f7bb2fd6")
 	)
-	(hierarchical_label "PACK-"
-		(shape bidirectional)
+	(label "PACK-"
 		(at 398.78 257.81 0)
 		(effects
 			(font
@@ -10023,8 +10549,7 @@
 		)
 		(uuid "62e2a637-3975-4aa8-bb0a-521ac77d9229")
 	)
-	(hierarchical_label "PACK-"
-		(shape bidirectional)
+	(label "PACK-"
 		(at 350.52 203.2 270)
 		(effects
 			(font
@@ -10034,8 +10559,7 @@
 		)
 		(uuid "6546fba1-e2c9-453f-b2d7-3ec7940cd740")
 	)
-	(hierarchical_label "GND"
-		(shape input)
+	(label "GND"
 		(at 293.37 212.09 270)
 		(effects
 			(font
@@ -10045,8 +10569,7 @@
 		)
 		(uuid "6b529df6-e281-4e9a-bb2d-137413b60499")
 	)
-	(hierarchical_label "GND"
-		(shape input)
+	(label "GND"
 		(at 124.46 205.74 270)
 		(effects
 			(font
@@ -10056,8 +10579,7 @@
 		)
 		(uuid "6d4d0efb-f9a4-4d60-8ec1-a5aba444e564")
 	)
-	(hierarchical_label "PACK-"
-		(shape bidirectional)
+	(label "PACK-"
 		(at 370.84 143.4843 270)
 		(effects
 			(font
@@ -10067,8 +10589,7 @@
 		)
 		(uuid "730157a6-ca20-4e34-a79b-938a754d192e")
 	)
-	(hierarchical_label "GND"
-		(shape input)
+	(label "GND"
 		(at 92.71 104.14 270)
 		(effects
 			(font
@@ -10078,8 +10599,7 @@
 		)
 		(uuid "79d38fb6-9fd4-490d-92e5-68440ebf48dd")
 	)
-	(hierarchical_label "PACK-"
-		(shape bidirectional)
+	(label "PACK-"
 		(at 304.8 96.52 270)
 		(effects
 			(font
@@ -10089,8 +10609,7 @@
 		)
 		(uuid "8916dd0d-1a5f-4081-a51f-8325bfd2da03")
 	)
-	(hierarchical_label "GND"
-		(shape input)
+	(label "GND"
 		(at 287.02 212.09 270)
 		(effects
 			(font
@@ -10100,8 +10619,7 @@
 		)
 		(uuid "a27c1958-a5ed-4ee5-b745-a7bcc47f157b")
 	)
-	(hierarchical_label "~{PRESENT}"
-		(shape input)
+	(label "~{PRESENT}"
 		(at 381 168.91 0)
 		(effects
 			(font
@@ -10111,8 +10629,7 @@
 		)
 		(uuid "a933eb1f-148c-4e66-aeeb-f49ee6a25cb1")
 	)
-	(hierarchical_label "GND"
-		(shape input)
+	(label "GND"
 		(at 158.75 153.67 270)
 		(effects
 			(font
@@ -10122,8 +10639,7 @@
 		)
 		(uuid "ab9a1910-5e41-4616-8306-3921e6e47058")
 	)
-	(hierarchical_label "PACK-"
-		(shape bidirectional)
+	(label "PACK-"
 		(at 368.3 203.2 270)
 		(effects
 			(font
@@ -10133,8 +10649,7 @@
 		)
 		(uuid "bbfc1db2-dc5d-41c5-b9f1-f488b9add181")
 	)
-	(hierarchical_label "PACK-"
-		(shape bidirectional)
+	(label "PACK-"
 		(at 368.3 229.87 270)
 		(effects
 			(font
@@ -10144,8 +10659,7 @@
 		)
 		(uuid "bd9c378d-a084-4f29-9412-bcebe727d0c9")
 	)
-	(hierarchical_label "SCL"
-		(shape input)
+	(label "SCL"
 		(at 381 180.34 0)
 		(effects
 			(font
@@ -10155,8 +10669,7 @@
 		)
 		(uuid "c17d04ca-f191-439e-b33b-41347ff2a10a")
 	)
-	(hierarchical_label "GND"
-		(shape input)
+	(label "GND"
 		(at 76.2 139.7 270)
 		(effects
 			(font
@@ -10166,8 +10679,7 @@
 		)
 		(uuid "c705de58-bf6f-4801-a1eb-9bfa3290e205")
 	)
-	(hierarchical_label "GND"
-		(shape input)
+	(label "GND"
 		(at 328.93 212.09 270)
 		(effects
 			(font
@@ -10177,8 +10689,7 @@
 		)
 		(uuid "ce6476d3-4730-4474-a6cb-f0f06df55baf")
 	)
-	(hierarchical_label "PACK-"
-		(shape bidirectional)
+	(label "PACK-"
 		(at 353.06 143.51 270)
 		(effects
 			(font
@@ -10188,8 +10699,7 @@
 		)
 		(uuid "de28bc23-36b4-4c81-babb-3e67addd1eb1")
 	)
-	(hierarchical_label "~{ALERT}"
-		(shape output)
+	(label "~{ALERT}"
 		(at 381 165.1 0)
 		(effects
 			(font
@@ -10199,8 +10709,7 @@
 		)
 		(uuid "e41296c2-423e-4c81-b653-9616a8982f15")
 	)
-	(hierarchical_label "GND"
-		(shape input)
+	(label "GND"
 		(at 104.14 139.7 270)
 		(effects
 			(font
@@ -10210,8 +10719,7 @@
 		)
 		(uuid "e58cefbe-0f90-47ef-9ee0-e68fb88a86d7")
 	)
-	(hierarchical_label "GND"
-		(shape input)
+	(label "GND"
 		(at 311.15 212.09 270)
 		(effects
 			(font
@@ -10294,14 +10802,7 @@
 		(pin "2"
 			(uuid "0e6a8620-e84a-4a3a-82b5-d942067a71da")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "E2")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "E2") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -10375,14 +10876,7 @@
 		(pin "1"
 			(uuid "aa2cd64f-ecd1-4cfa-846c-68d48462cde4")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C76")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C76") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -10455,14 +10949,7 @@
 		(pin "1"
 			(uuid "39b51c80-4236-4517-87ca-6700d7bff30d")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C66")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C66") (unit 1))))
 	)
 	(symbol
 		(lib_id "KTANE:BQ41Z50")
@@ -10630,14 +11117,7 @@
 		(pin "4"
 			(uuid "a2343be0-128a-44dd-be88-3dda08d7c7db")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "U1") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -10712,14 +11192,7 @@
 		(pin "1"
 			(uuid "87b6411d-9079-4f5f-ac4a-890b6a62ef4f")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C69")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C69") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -10794,14 +11267,7 @@
 		(pin "1"
 			(uuid "e8d73e4a-17fa-4f66-ba3a-cf4a5f717814")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C58")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C58") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -10876,14 +11342,7 @@
 		(pin "1"
 			(uuid "bcb8372f-6d16-4797-abf6-81604eb8c680")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R75")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R75") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -10956,14 +11415,7 @@
 		(pin "1"
 			(uuid "07aa222e-8fe3-4b7f-92ba-49f8f883d77b")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C64")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C64") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -11036,14 +11488,7 @@
 		(pin "1"
 			(uuid "e8c0784d-8023-40b2-9249-9aee87ed69ed")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R87")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R87") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -11118,14 +11563,7 @@
 		(pin "1"
 			(uuid "f9ce89e4-b67e-4a8e-8c98-16277b2dfdfe")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C60")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C60") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -11198,14 +11636,7 @@
 		(pin "1"
 			(uuid "f11ea645-1285-427b-9166-255a3a22ca2d")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R85")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R85") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Q_NPN")
@@ -11283,14 +11714,7 @@
 		(pin "E"
 			(uuid "9ffcada9-4686-4c20-973d-f9b750449caf")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "Q15")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "Q15") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -11363,14 +11787,7 @@
 		(pin "1"
 			(uuid "0e7d2319-20ab-417d-9a53-29a511d56e1d")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R77")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R77") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -11445,14 +11862,7 @@
 		(pin "1"
 			(uuid "9d47ac62-2198-467c-ac9b-e474c807a3f0")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R71")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R71") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -11525,14 +11935,7 @@
 		(pin "1"
 			(uuid "56264e48-e8f6-4e34-9b5f-2a80626423d3")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R83")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R83") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -11605,14 +12008,7 @@
 		(pin "1"
 			(uuid "85171d97-f814-4d25-8f72-fa68124efdd4")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R65")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R65") (unit 1))))
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_GSD")
@@ -11691,14 +12087,7 @@
 		(pin "2"
 			(uuid "36366fcd-3ade-437b-a9e8-905c486d8afb")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "Q8")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "Q8") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -11771,14 +12160,7 @@
 		(pin "1"
 			(uuid "133952c3-3c23-49a9-933f-ecd6bcbbd98f")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R81")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R81") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -11853,14 +12235,7 @@
 		(pin "1"
 			(uuid "afa339c2-7c8c-4e1d-b960-5a3129dbd93b")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C52")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C52") (unit 1))))
 	)
 	(symbol
 		(lib_id "KTANE:TPS70933")
@@ -11949,14 +12324,7 @@
 		(pin "3"
 			(uuid "2360200d-a8ca-490f-bfb7-0e9dbf69a7fe")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "U10")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "U10") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -12031,14 +12399,7 @@
 		(pin "1"
 			(uuid "ee4f966f-9e99-433b-868b-a81fd120b263")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C71")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C71") (unit 1))))
 	)
 	(symbol
 		(lib_id "KTANE:BQ296XXX")
@@ -12134,14 +12495,7 @@
 		(pin "6"
 			(uuid "002fb48a-7c08-4e98-a419-17579da6ac50")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "U8")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "U8") (unit 1))))
 	)
 	(symbol
 		(lib_id "KTANE:SW_Push_4Pin")
@@ -12220,14 +12574,7 @@
 		(pin "4"
 			(uuid "4642e9c1-d777-411e-8ed7-5301a746fb32")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "SW2") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Fuse_Small")
@@ -12302,14 +12649,7 @@
 		(pin "2"
 			(uuid "4156beaa-9616-4a91-b530-317e239804f3")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "F3")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "F3") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Fuse_Small")
@@ -12384,14 +12724,7 @@
 		(pin "2"
 			(uuid "ff4df5e1-f416-4633-b2fd-5edf638ee712")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "F5")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "F5") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -12466,14 +12799,7 @@
 		(pin "1"
 			(uuid "61110d81-91c2-4f91-8b91-c2462f995737")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C62")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C62") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Q_NPN")
@@ -12551,14 +12877,7 @@
 		(pin "E"
 			(uuid "37c9e405-37e2-41a5-b4bd-ce38418b56b1")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "Q14")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "Q14") (unit 1))))
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_GSD")
@@ -12635,14 +12954,7 @@
 		(pin "2"
 			(uuid "04629e98-0fa7-4878-8faa-b028f80d1c91")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "Q9")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "Q9") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
@@ -12715,14 +13027,7 @@
 		(pin "1"
 			(uuid "f93a248c-ea3f-4ba5-84ad-6834589f1861")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "D16")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "D16") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -12795,14 +13100,7 @@
 		(pin "1"
 			(uuid "65cd192d-495a-407b-905c-081db7941180")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C55")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C55") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -12875,14 +13173,7 @@
 		(pin "1"
 			(uuid "f36cd3c6-0254-4eac-9579-5bfc49b2707f")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R79")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R79") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -12955,14 +13246,7 @@
 		(pin "1"
 			(uuid "82a5392d-e82c-4cc3-a577-15b29bb293d6")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C50")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C50") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -13035,14 +13319,7 @@
 		(pin "1"
 			(uuid "180a0a02-9455-4faf-bc05-1fa9bd8ed021")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R49")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R49") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -13115,14 +13392,7 @@
 		(pin "1"
 			(uuid "97c873be-814a-4be9-8ab1-9b7b9492100d")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C57")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C57") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -13195,14 +13465,7 @@
 		(pin "1"
 			(uuid "548e921c-41d3-4000-a956-fb8da84be0cc")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C65")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C65") (unit 1))))
 	)
 	(symbol
 		(lib_id "KTANE:3CellLipoHolder")
@@ -13290,14 +13553,7 @@
 		(pin "6"
 			(uuid "101e9734-80ec-48ec-9d03-13f00d32b56d")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "BT1")
-					(unit 3)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "BT1") (unit 3))))
 	)
 	(symbol
 		(lib_id "Device:D_TVS_Small")
@@ -13372,14 +13628,7 @@
 		(pin "1"
 			(uuid "4d453c1b-9f4f-426c-994e-a1e165f01b53")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "D20")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "D20") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -13454,14 +13703,7 @@
 		(pin "1"
 			(uuid "df1ef6f8-e5c7-40d8-82f8-d34b46ce4068")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C72")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C72") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -13534,14 +13776,7 @@
 		(pin "1"
 			(uuid "14373f92-dc9b-44b3-94ba-7e5a519ab77e")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R84")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R84") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -13616,14 +13851,7 @@
 		(pin "1"
 			(uuid "99788a24-a0c7-444c-8ab6-b74f7902065c")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R68")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R68") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Fuse_Small")
@@ -13698,14 +13926,7 @@
 		(pin "2"
 			(uuid "2de297f5-d56e-4588-b6a3-de1cfbeece24")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "F6")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "F6") (unit 1))))
 	)
 	(symbol
 		(lib_id "KTANE:3CellLipoHolder")
@@ -13793,14 +14014,7 @@
 		(pin "6"
 			(uuid "101e9734-80ec-48ec-9d03-13f00d32b56e")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "BT1")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "BT1") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -13873,14 +14087,7 @@
 		(pin "1"
 			(uuid "b69b8013-318d-47d6-b606-90e6229b492b")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R86")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R86") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -13953,14 +14160,7 @@
 		(pin "1"
 			(uuid "68b996a6-e3ad-46d1-80b1-faa6014ae48d")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R80")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R80") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -14033,14 +14233,7 @@
 		(pin "1"
 			(uuid "635518ff-107e-48e4-81f0-0df979dc91d3")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R58")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R58") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -14113,14 +14306,7 @@
 		(pin "1"
 			(uuid "1f16f37d-ceb5-4c8b-b618-cd6e09eeb77f")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R62")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R62") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -14193,14 +14379,7 @@
 		(pin "1"
 			(uuid "d4da6529-e82c-4222-80bb-49076a0fedc8")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C74")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C74") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -14275,14 +14454,7 @@
 		(pin "1"
 			(uuid "8f6360f7-1f57-4c2c-ae3b-3ec258594841")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R63")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R63") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -14357,14 +14529,7 @@
 		(pin "1"
 			(uuid "f02a1cbf-2fd1-4e5e-afb9-d73c630ce63a")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R70")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R70") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -14437,14 +14602,7 @@
 		(pin "1"
 			(uuid "a558cc08-b55f-4c6c-977c-61c4da0bee2b")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R82")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R82") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -14519,14 +14677,7 @@
 		(pin "1"
 			(uuid "15e3d5b7-3af3-41d4-bf5b-699ea3624037")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C70")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C70") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -14599,14 +14750,7 @@
 		(pin "1"
 			(uuid "0cf91eb8-460d-46ab-a9d0-0e25d7407c74")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R69")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R69") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -14681,14 +14825,7 @@
 		(pin "1"
 			(uuid "a757e346-0639-440b-a830-6ba4eb0c536e")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C75")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C75") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -14761,14 +14898,7 @@
 		(pin "1"
 			(uuid "97e14a0a-0073-46e6-8b0a-70ae179685a2")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C56")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C56") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -14841,14 +14971,7 @@
 		(pin "1"
 			(uuid "ff4361fb-c3b9-4fad-afd6-2431c780a039")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R57")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R57") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -14923,14 +15046,7 @@
 		(pin "1"
 			(uuid "9a130194-4bd8-443a-b5cb-e92711419855")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R61")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R61") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Q_NPN")
@@ -15008,14 +15124,7 @@
 		(pin "E"
 			(uuid "f8b08c5a-ed16-430e-9f72-64e8e885302d")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "Q16")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "Q16") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -15090,14 +15199,7 @@
 		(pin "1"
 			(uuid "c2f7f617-d50c-4cb2-9e65-031d346843a6")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R89")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R89") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:D_TVS_Small")
@@ -15173,14 +15275,7 @@
 		(pin "1"
 			(uuid "daa62f30-0c4f-41a6-971a-0794acbad6bb")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "D22")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "D22") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -15255,14 +15350,7 @@
 		(pin "1"
 			(uuid "11761baf-2c4b-47c4-91f0-a73fba06944d")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R73")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R73") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -15335,14 +15423,7 @@
 		(pin "1"
 			(uuid "90e622b3-28f4-4726-8615-5a6e57a89e8a")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R60")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R60") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -15417,14 +15498,7 @@
 		(pin "1"
 			(uuid "07358868-67c6-4bfd-94df-4fe48ab856d1")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C54")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C54") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:LED_Small_Filled")
@@ -15509,14 +15583,7 @@
 		(pin "2"
 			(uuid "b6221ce4-af9b-43d9-864f-5668df676818")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "D14")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "D14") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -15589,14 +15656,7 @@
 		(pin "1"
 			(uuid "a653188a-1714-4767-8b59-762c98dd7bb7")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R56")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R56") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -15671,14 +15731,7 @@
 		(pin "1"
 			(uuid "ab24c383-0d77-40ab-a452-60844002e5aa")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R74")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R74") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -15753,14 +15806,7 @@
 		(pin "1"
 			(uuid "d555d757-283a-4ea5-8862-45dadb71a309")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C68")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C68") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -15833,14 +15879,7 @@
 		(pin "1"
 			(uuid "8bb82d57-a640-455d-bd59-c52cf96243c9")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C67")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C67") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Q_NPN")
@@ -15918,14 +15957,7 @@
 		(pin "E"
 			(uuid "ed952a6c-9b44-41cd-8888-3be87398ad65")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "Q17")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "Q17") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:SparkGap")
@@ -15999,14 +16031,7 @@
 		(pin "2"
 			(uuid "5cadb543-6ac8-4301-97c1-d19d0682ac64")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "E4")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "E4") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -16081,14 +16106,7 @@
 		(pin "1"
 			(uuid "d0946e21-015f-40b2-b1e9-cbd6343d62ab")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R51")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R51") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Fuse_Small")
@@ -16163,14 +16181,7 @@
 		(pin "2"
 			(uuid "92d473d1-df1f-4fbb-9fe7-643da26e4d79")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "F2")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "F2") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Fuse_Small")
@@ -16245,14 +16256,7 @@
 		(pin "2"
 			(uuid "f971d240-86ac-40fb-8dda-8901b18cda16")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "F4")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "F4") (unit 1))))
 	)
 	(symbol
 		(lib_id "Sensor_Temperature:TMP468xxRGT")
@@ -16374,14 +16378,7 @@
 		(pin "11"
 			(uuid "618bbb1a-4af1-4e9b-96e4-f61ad36a1abf")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "U9")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "U9") (unit 1))))
 	)
 	(symbol
 		(lib_id "KTANE:3CellLipoHolder")
@@ -16469,14 +16466,7 @@
 		(pin "1"
 			(uuid "814bb744-3938-43de-aba4-f96c1d42deb8")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "BT2")
-					(unit 3)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "BT2") (unit 3))))
 	)
 	(symbol
 		(lib_id "KTANE:3CellLipoHolder")
@@ -16564,14 +16554,7 @@
 		(pin "1"
 			(uuid "814bb744-3938-43de-aba4-f96c1d42deb9")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "BT2")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "BT2") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Q_NPN")
@@ -16649,14 +16632,7 @@
 		(pin "E"
 			(uuid "d002a6ae-3d6d-4909-a158-0215a0c013cf")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "Q18")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "Q18") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -16730,14 +16706,7 @@
 		(pin "1"
 			(uuid "e67885fc-fc39-4305-9eed-1119891f72b6")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R52")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R52") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -16810,14 +16779,7 @@
 		(pin "1"
 			(uuid "3d244834-b3c0-4529-9c56-50f49977c82a")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R64")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R64") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -16892,14 +16854,7 @@
 		(pin "1"
 			(uuid "3889140f-db39-4b0f-a149-342c046eb2cc")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R76")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R76") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -16974,14 +16929,7 @@
 		(pin "1"
 			(uuid "fc2a7994-2ee8-4643-bfb8-fc41a7106582")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C59")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C59") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -17054,14 +17002,7 @@
 		(pin "1"
 			(uuid "bc2fea51-5f9a-40d1-81f6-65da299fd77e")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R50")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R50") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -17134,14 +17075,7 @@
 		(pin "1"
 			(uuid "18c87c21-a442-4b50-912c-cdc05850e608")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R48")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R48") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:LED_Small_Filled")
@@ -17226,14 +17160,7 @@
 		(pin "2"
 			(uuid "bc2d22b2-348a-437c-94d1-4556e575ebf4")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "D15")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "D15") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:SparkGap")
@@ -17308,14 +17235,7 @@
 		(pin "2"
 			(uuid "a017a9c6-6a6e-47e5-8bef-d4c6a7d18f97")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "E3")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "E3") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -17388,14 +17308,7 @@
 		(pin "1"
 			(uuid "0bcfffbc-2c3b-48a9-9d0f-69744b43f069")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R66")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R66") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -17468,14 +17381,7 @@
 		(pin "1"
 			(uuid "00c90ab4-ab8c-4a2b-b895-9ada6ad65af8")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R88")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R88") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -17548,14 +17454,7 @@
 		(pin "1"
 			(uuid "beeee7e1-4115-457f-94a3-df7e21d0caf8")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R55")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R55") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -17629,14 +17528,7 @@
 		(pin "1"
 			(uuid "4f987a73-6c8f-47d2-aef9-70f7281346dc")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R90")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R90") (unit 1))))
 	)
 	(symbol
 		(lib_id "KTANE:3CellLipoHolder")
@@ -17724,14 +17616,7 @@
 		(pin "6"
 			(uuid "101e9734-80ec-48ec-9d03-13f00d32b56f")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "BT1")
-					(unit 2)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "BT1") (unit 2))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -17806,14 +17691,7 @@
 		(pin "1"
 			(uuid "05f2cd6c-b435-41df-8574-9d7477a0d223")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C61")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C61") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -17888,14 +17766,7 @@
 		(pin "1"
 			(uuid "1ef936c9-0e84-48f2-b9a7-97fb39089b11")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C53")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C53") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -17968,14 +17839,7 @@
 		(pin "1"
 			(uuid "58031224-07e2-4a0b-ae4d-6e58961a4d05")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R44")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R44") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -18050,14 +17914,7 @@
 		(pin "1"
 			(uuid "0d717e2d-dcea-450b-bdc2-1cbd17871ca7")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R67")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R67") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:SparkGap")
@@ -18132,14 +17989,7 @@
 		(pin "2"
 			(uuid "adef489f-3f14-42c4-bb72-9cf6caba76b6")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "E1")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "E1") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -18214,14 +18064,7 @@
 		(pin "1"
 			(uuid "fb46603c-347d-46f4-b1f4-7759705dbca0")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C73")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C73") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Q_NPN")
@@ -18299,14 +18142,7 @@
 		(pin "E"
 			(uuid "8cad2ca1-6320-42ac-b489-2047d9785548")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "Q13")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "Q13") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:D_TVS_Small")
@@ -18382,14 +18218,7 @@
 		(pin "1"
 			(uuid "12f5f1f5-b0c5-469d-b82f-84632f234b2e")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "D21")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "D21") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:LED_Small_Filled")
@@ -18474,14 +18303,7 @@
 		(pin "2"
 			(uuid "30dd3eb9-dc83-4f36-ae85-83dcf6c41bac")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "D6") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:Fuse_Small")
@@ -18556,14 +18378,7 @@
 		(pin "2"
 			(uuid "a3d6177d-d763-4529-97d6-2f59c74ec978")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "F7")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "F7") (unit 1))))
 	)
 	(symbol
 		(lib_id "KTANE:3CellLipoHolder")
@@ -18651,14 +18466,7 @@
 		(pin "1"
 			(uuid "814bb744-3938-43de-aba4-f96c1d42deba")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "BT2")
-					(unit 2)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "BT2") (unit 2))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -18731,14 +18539,7 @@
 		(pin "1"
 			(uuid "9e0e2613-df32-44ac-8df9-26f68d307d4c")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R59")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R59") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -18813,14 +18614,7 @@
 		(pin "1"
 			(uuid "2a90feb9-3a58-4a7f-83e9-86fa56156da9")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R72")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R72") (unit 1))))
 	)
 	(symbol
 		(lib_id "KTANE:SW_Push_4Pin")
@@ -18899,14 +18693,7 @@
 		(pin "4"
 			(uuid "7216d7c5-12f1-49e0-b135-f3c51a51905c")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "SW1") (unit 1))))
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_GSD")
@@ -18981,14 +18768,7 @@
 		(pin "2"
 			(uuid "e254d322-3762-4a8a-a1d8-c16615c5bfbc")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "Q10")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "Q10") (unit 1))))
 	)
 	(symbol
 		(lib_id "Transistor_FET:2N7002K")
@@ -19069,14 +18849,7 @@
 		(pin "3"
 			(uuid "30fb05e8-934d-466b-8fce-f9f60e73148e")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "Q12")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "Q12") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:D_TVS_Small")
@@ -19151,14 +18924,7 @@
 		(pin "1"
 			(uuid "c507d1e3-c9e5-4325-b571-ebb8336f17dc")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "D19")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "D19") (unit 1))))
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_PMOS_GSD")
@@ -19233,14 +18999,7 @@
 		(pin "2"
 			(uuid "b99f3600-7c42-460f-beb4-af3255c1b73d")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "Q11")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "Q11") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:SparkGap")
@@ -19314,14 +19073,7 @@
 		(pin "2"
 			(uuid "7e92e52e-fd87-4067-8d67-7ccdee904f87")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "E5")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "E5") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -19394,14 +19146,7 @@
 		(pin "1"
 			(uuid "7541e119-416c-424b-ac0b-7a51792f77bc")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R54")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R54") (unit 1))))
 	)
 	(symbol
 		(lib_id "KTANE:SFJ-1212")
@@ -19477,14 +19222,7 @@
 		(pin "1"
 			(uuid "a6d095a5-255e-4dd3-8069-ea55816806fd")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "F1") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -19557,14 +19295,7 @@
 		(pin "1"
 			(uuid "802b95ec-10b7-4799-89f7-3c29c6a67697")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C51")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C51") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -19637,14 +19368,7 @@
 		(pin "1"
 			(uuid "0f9acf53-6b04-4c4a-a9c5-f4cbca5cde37")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R53")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R53") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -19719,14 +19443,7 @@
 		(pin "1"
 			(uuid "fc05af49-1231-4897-80b6-92015e15882f")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "C63")
-					(unit 1)
-				)
-			)
-		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "C63") (unit 1))))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -19799,13 +19516,259 @@
 		(pin "1"
 			(uuid "fc7141f4-74b3-4396-9478-24f4af85e196")
 		)
-		(instances
-			(project "Power"
-				(path "/e366ca8c-66b9-4445-a7e1-1d8d24c862eb/3209ea2c-98cf-4764-9b1c-2578363ca4cf"
-					(reference "R78")
-					(unit 1)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "R78") (unit 1))))
+	)
+
+	(symbol
+		(lib_id "Connector:Conn_01x06_Socket")
+		(at 431.8 49.53 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a6bb17d2-ef12-44ed-9e57-be87b3e24d1b")
+		(property "Reference" "J12"
+			(at 430.53 49.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Comms"
+			(at 430.53 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_B5B-PH-SM4-TB_1x06-1MP_P2.00mm_Vertical"
+			(at 431.8 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
+		(property "Datasheet" ""
+			(at 431.8 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated"
+			(at 431.8 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "a5998c6e-fae0-4194-b89c-501916f431cc")
+		)
+		(pin "1"
+			(uuid "52b50f8b-db9c-4676-99da-3f761ca32974")
+		)
+		(pin "3"
+			(uuid "ed2ce5b4-cf32-44e7-8808-5ce5e223896f")
+		)
+		(pin "2"
+			(uuid "da2d6c9f-782c-4ba8-910c-e2e3945cda1d")
+		)
+		(pin "5"
+			(uuid "faaf0816-2ff0-4216-b57b-d0d64411208c")
+		)
+		(pin "6"
+			(uuid "16da56a9-57fb-4845-ae5d-1bd65bd0579e")
+		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "J12") (unit 1))))
 	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 431.8 38.1 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1706afe-7c3b-422d-9f2e-6d336efa128a")
+		(property "Reference" "J11"
+			(at 430.53 35.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Battery"
+			(at 430.53 38.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
+			(at 431.8 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 431.8 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 431.8 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "42180349-c4dd-4a83-b9a5-22b6b8d08048")
+		)
+		(pin "2"
+			(uuid "12a36415-66be-4b81-9f25-1839cabb104b")
+		)
+		(instances (project "Battery" (path "/d6dd7b3b-59c1-4ba2-90b8-996004c39cdd" (reference "J11") (unit 1))))
+	)
+	(wire
+		(pts
+			(xy 436.88 52.07) (xy 444.5 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08fb7d21-ffc4-40b5-bda9-8964568ae9b8")
+	)
+	(wire
+		(pts
+			(xy 436.88 46.99) (xy 444.5 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "286726d6-3893-4921-bcae-14869fe6ebb3")
+	)
+	(wire
+		(pts
+			(xy 436.88 57.15) (xy 444.5 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e576a52-005e-4faf-a311-6ee07fc54562")
+	)
+	(wire
+		(pts
+			(xy 436.88 54.61) (xy 444.5 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "605b8fd1-81cf-4777-b9e1-63c3dea7c0bb")
+	)
+	(wire
+		(pts
+			(xy 436.88 49.53) (xy 444.5 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "684a639e-7cb6-472a-ba50-1fb2f44c7d0d")
+	)
+	(wire
+		(pts
+			(xy 436.88 38.1) (xy 444.5 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2e3817f-8a0e-4e86-92a1-4570c6e8530a")
+	)
+	(wire
+		(pts
+			(xy 436.88 35.56) (xy 444.5 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b434588d-3694-4cb5-b006-e08894621a17")
+	)
+	(wire
+		(pts
+			(xy 436.88 44.45) (xy 444.5 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c98dcf0c-463e-4c77-bcb2-f8821ece834b")
+	)
+	(label "SCL" (at 444.5 44.45 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "96c3f621-e81a-4ea9-952d-01edfbc83185"))
+	(label "SDA" (at 444.5 46.99 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c828b94d-09f0-48a9-a0ea-9b365c0c7b7b"))
+	(label "~{ALERT}" (at 444.5 49.53 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "58094be1-d98c-4ba3-9c58-11d200118c88"))
+	(label "~{PRESENT}" (at 444.5 52.07 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f4603398-a390-44b5-9a56-1a3d9897c2ac"))
+	(label "~{BATT_PRESENT}" (at 444.5 54.61 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b0183041-e09d-49ca-8583-a5955087d371"))
+	(label "PACK+" (at 444.5 35.56 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5cdd4a19-6388-4996-a459-387302545aaa"))
+	(label "PACK-" (at 444.5 38.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "339b0399-ee71-4a76-8de8-ab318c2348db"))
+	(label "PACK-" (at 444.5 57.15 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "14347945-b49a-43ef-a005-fbff795ad3e3"))
+	(sheet_instances (path "/" (page "1")))
 )

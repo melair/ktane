@@ -489,7 +489,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Power.kicad_pro",
+    "filename": "Battery.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -674,29 +674,17 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Power.kicad_sch",
-        "name": "Power",
-        "uuid": "e366ca8c-66b9-4445-a7e1-1d8d24c862eb"
+        "filename": "Battery.kicad_sch",
+        "name": "Battery",
+        "uuid": "d6dd7b3b-59c1-4ba2-90b8-996004c39cdd"
       }
     ],
-    "used_designators": "E1-5,SW1-2,Q8-18,D6,D14-22,C25,C43,C45,C48-76,R44,R48-90,F1-7,U1,U7-10",
+    "used_designators": "E1-5,U1,U8-10,F1-7,R44,R48-90,Q8-18,C50-76,D6,D14-16,D19-22,SW1-2,BT1-2,J11-12",
     "variants": []
   },
   "sheets": [
     [
-      "e366ca8c-66b9-4445-a7e1-1d8d24c862eb",
-      "Power"
-    ],
-    [
-      "b05304bb-0210-4d3e-ad85-03ac7a0e35e2",
-      "Interface"
-    ],
-    [
-      "8bcc8d01-746f-46e7-8ddf-3bec19fdae30",
-      "Manager"
-    ],
-    [
-      "3209ea2c-98cf-4764-9b1c-2578363ca4cf",
+      "d6dd7b3b-59c1-4ba2-90b8-996004c39cdd",
       "Battery"
     ]
   ],
