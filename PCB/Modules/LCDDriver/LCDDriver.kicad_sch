@@ -6628,6 +6628,19 @@
 		)
 		(uuid "fc6b2247-a09d-45c2-a780-5f2037d0ef26")
 	)
+	(text "Connector is reversed from ER-TFT3.95-1 ribbon due to the pin ordering of the FPC connector."
+		(exclude_from_sim no)
+		(at 17.78 212.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe58f507-80f9-4d88-9f38-2c22518944d3")
+	)
 	(text "Backlight Driver"
 		(exclude_from_sim no)
 		(at 17.78 218.44 0)
@@ -16009,7 +16022,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "W25Q128JVS"
+		(property "Value" "W25Q128JVSIM"
 			(at 157.48 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17804,7 +17817,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:VQFN-64-1EP_9x9mm_P0.5mm_EP5.4x5.4mm"
+		(property "Footprint" "KTANE:VQFN-64-1EP2_9x9mm_P0.5mm_EP6.0x6.0mm_ThermalVias"
 			(at 222.25 116.84 0)
 			(hide yes)
 			(show_name no)
