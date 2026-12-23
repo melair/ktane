@@ -1987,7 +1987,7 @@
 				)
 			)
 		)
-		(property "Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical-Centered"
+		(property "Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered"
 			(at 91.44 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -2775,7 +2775,7 @@
 				)
 			)
 		)
-		(property "Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical-Centered"
+		(property "Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered"
 			(at 40.64 45.72 0)
 			(hide yes)
 			(show_name no)
