@@ -89,7 +89,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -184,6 +183,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f80d2f8a-f370-4bba-8469-0299f18e59c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/3fb098ee-0d5e-45f2-9f00-71b9a2ab3d8e")
 		(sheetname "/")
@@ -194,7 +206,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -1.375 -0.75)
@@ -391,6 +403,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "22742242-a7fe-4e5e-9e4c-0e1d8c881ce3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/3e679639-c2af-4246-a68f-0625e1bb2e79")
 		(sheetname "/")
@@ -401,7 +426,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -1.375 -0.75)
@@ -483,6 +508,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d38159c-8071-435f-bcaf-ba2b995a1ae5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/7ba4d01c-1f15-48ad-b048-967bc8926ce2")
 		(sheetname "/")
@@ -493,7 +531,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -1.375 -0.75)
@@ -575,6 +613,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ddc377bc-fffb-446d-8283-db7de2d6af0d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/ee926f8b-257e-4d3d-abe5-103d49aad7de")
 		(sheetname "/")
@@ -585,7 +636,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -1.375 -0.75)
@@ -667,6 +718,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25bb7c30-e1a1-47f8-9420-2c0b4672837e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/458e7b0b-4a8d-4148-a62b-6ba66e2ce0ba")
 		(sheetname "/")
@@ -677,7 +741,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -1.375 -0.75)
@@ -759,6 +823,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f9a0f03-9562-4a31-a8d8-53c5e9f22855")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/a04f90e4-92b5-4dfa-8d6b-da45d796cefe")
 		(sheetname "/")
@@ -769,7 +846,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -1.375 -0.75)
@@ -804,7 +881,7 @@
 			(at 2.7 0 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "43c7bae7-1bb7-408c-920d-c7698be91200")
+			(uuid "247e62e2-0b58-4a81-bced-741d8bbd33bf")
 			(effects
 				(font
 					(size 1 1)
@@ -816,7 +893,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.43 0)
 			(layer "B.Fab")
-			(uuid "ac42bd3c-3041-4f66-a185-88610429302e")
+			(uuid "9b9a3933-2ebf-4c7f-8279-5bf79ad36538")
 			(effects
 				(font
 					(size 1 1)
@@ -829,7 +906,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c9c7af51-62fb-4ead-bcc8-815dccc3d704")
+			(uuid "542f959c-1c43-41d8-8d91-ca870f4e5a47")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -841,7 +918,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "5d65e28a-8a8e-4402-9020-9ce2be079447")
+			(uuid "ad1a7fd7-fc9f-4828-9ff9-67b3fb6f9a50")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -854,6 +931,20 @@
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "de698145-571a-482f-9410-db7058bdc46d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB Part #" "C597251"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f2a9b185-1d1c-44d1-aa68-1b8a8d944ddd")
 			(effects
 				(font
 					(size 1 1)
@@ -969,7 +1060,7 @@
 			(at 0.75 -7.25 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "831c5a1b-97a6-4aec-a984-34dae9ca4985")
+			(uuid "c65d2c23-1e76-4a6b-916c-4502f31c232c")
 			(effects
 				(font
 					(size 1 1)
@@ -981,7 +1072,7 @@
 		(property "Value" "WS2812B-2020"
 			(at 0 -2.2 0)
 			(layer "B.Fab")
-			(uuid "4ec1f3b9-3d3e-4ce5-b885-8eb0cdbf16d2")
+			(uuid "14b5de2c-2226-496f-812f-cb35f3708d91")
 			(effects
 				(font
 					(size 1 1)
@@ -995,7 +1086,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "96b1ce9d-5b2c-4343-a8df-0fa2174502a0")
+			(uuid "ba9e136d-5688-4ce5-847e-cf5a21f8b9fd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1009,10 +1100,24 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "8e4dabe2-c5db-4e12-8f49-27fe3c4d5ba9")
+			(uuid "cf24f23f-ada0-45bb-b826-f98834280abf")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB Part #" "C52917434"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "17ac9c91-f724-432b-831b-fb00b40d93a1")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
