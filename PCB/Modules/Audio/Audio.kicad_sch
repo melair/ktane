@@ -14147,7 +14147,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical-Centered"
+		(property "Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered"
 			(at 143.51 132.08 0)
 			(hide yes)
 			(show_name no)
