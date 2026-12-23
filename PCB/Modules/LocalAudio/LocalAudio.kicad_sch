@@ -6602,7 +6602,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Volume"
+		(property "Value" "Analogue"
 			(at 231.14 34.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
