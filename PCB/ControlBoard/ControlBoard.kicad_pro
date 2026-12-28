@@ -185,6 +185,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -196,6 +197,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -207,6 +209,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -520,7 +523,11 @@
       "KTANE"
     ],
     "pinned_symbol_libs": [
-      "KTANE"
+      "KTANE",
+      "InvenTree - Passives/Resistors",
+      "InvenTree - Optoelectronics/LEDs",
+      "InvenTree - Passives/Capacitors/Aluminum Polymer",
+      "InvenTree - Passives/Capacitors/Ceramic"
     ]
   },
   "meta": {
@@ -653,30 +660,6 @@
         },
         {
           "group_by": false,
-          "label": "MANUFACTURER",
-          "name": "MANUFACTURER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MAXIMUM_PACKAGE_HEIGHT",
-          "name": "MAXIMUM_PACKAGE_HEIGHT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PARTREV",
-          "name": "PARTREV",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "STANDARD",
-          "name": "STANDARD",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "Sim.Device",
           "name": "Sim.Device",
           "show": false
@@ -694,10 +677,28 @@
           "show": false
         },
         {
-          "group_by": true,
-          "label": "DIGIKEY",
-          "name": "DIGIKEY",
+          "group_by": false,
+          "label": "Part URL",
+          "name": "Part URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "IPN",
+          "name": "IPN",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "InvenTree",
+          "name": "InvenTree",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -705,7 +706,7 @@
       "include_excluded_from_bom": false,
       "name": "",
       "sort_asc": true,
-      "sort_field": "DIGIKEY"
+      "sort_field": ""
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
