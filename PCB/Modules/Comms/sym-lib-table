@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "KTANE") (type "KiCad") (uri "../../Libraries/KTANE.kicad_sym") (options "") (descr ""))
 	(lib (name "Espressif") (type "KiCad") (uri "../../Libraries/Espressif.kicad_sym") (options "") (descr "") (disabled) (hidden))
+	(lib (name "InvenTree") (type "HTTP") (uri "/Users/peter/workspace/InvenTree.kicad_httplib") (options "") (descr ""))
 )

@@ -163,7 +163,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10kΩ"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "0d4700c6-09b1-41f5-9462-058d5446ec6c")
@@ -185,7 +185,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "10KΩ 1% 0.1W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -247,7 +247,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73c66d42-11c8-4fb5-ad42-065296b3d55e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000017"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87abe57c-2dc0-4423-ae74-80c96b5e4938")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "68"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64231d33-78ea-49cd-843c-426a3ed34000")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0d99950-0b52-4883-b7dc-6207f3cf29be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/d0d860e3-9431-40ae-a55e-be016761066f")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -673,16 +725,15 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KTANE:PinHeader_2x08_P2.54mm_Vertical-Centered"
+	(footprint "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered"
 		(layer "F.Cu")
 		(uuid "20261304-3f90-481b-8e19-da1643618709")
 		(at 25 45 180)
 		(descr "Through hole straight pin header, 2x08, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x08 2.54mm double row")
 		(property "Reference" "J1"
-			(at 5.715 12.065 90)
+			(at 0 -11.27 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "b8ba01e7-625e-4c52-a9b5-0b4fcc24c594")
 			(effects
 				(font
@@ -692,9 +743,8 @@
 			)
 		)
 		(property "Value" "In"
-			(at 5.715 -12.065 90)
+			(at 0 11.27 0)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "ae7a36d8-ef99-438d-95c7-76c8039a9d4f")
 			(effects
 				(font
@@ -711,11 +761,10 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "2x08 2.54mm Vertical IDC Header"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -723,16 +772,79 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "connector/pin_header_socket"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "86657b2d-d6cf-42cb-b923-fd059d354dad")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "DIGIKEY" "S9171-ND"
+		(property "TOBY" "V601-16-R1"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "79a02281-bd34-4750-a447-93765215f002")
+			(uuid "244a0e8e-d187-4dd3-a01c-587ac90fe1af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CON-000016"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b0c71ab1-4328-4164-b6be-1976cb295a39")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "113"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08d75af0-524f-4baf-809e-0a3aca4638b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/113/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3628d263-f7ec-4091-a0a3-d3d86a0a61fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63d1572e-3b61-4404-a7e3-fcfafa46b655")
 			(effects
 				(font
 					(size 1 1)
@@ -745,7 +857,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4f4443e8-c2f3-49ee-adf0-61761e2d3ddd")
+			(uuid "66079650-5886-45ed-b869-2a8598126821")
 			(effects
 				(font
 					(size 1 1)
@@ -758,7 +870,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f6ac2c71-76b5-442e-bd4c-151db4932f14")
+			(uuid "7bdf22cf-acad-4271-ae5e-7ccd7b7b9c7b")
 			(effects
 				(font
 					(size 1 1)
@@ -771,7 +883,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "989d9f46-85b9-4516-a069-3dff3b382b01")
+			(uuid "faf9899e-8d49-4f52-9a6d-3a90714c4dd9")
 			(effects
 				(font
 					(size 1 1)
@@ -784,7 +896,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f62329cd-e669-4cf6-86c7-58fdacf15391")
+			(uuid "f8288e6a-d3d8-4b29-b0ce-514eb2b06858")
 			(effects
 				(font
 					(size 1 1)
@@ -797,7 +909,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6a53cb1e-4017-4b2e-9093-249a9b9ef69b")
+			(uuid "70ed50fa-1ec6-4f67-a92b-4d955d6dc191")
 			(effects
 				(font
 					(size 1 1)
@@ -805,6 +917,20 @@
 				)
 			)
 		)
+		(property "KiCad Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "446f5703-fe89-4051-8ea2-82cd34816021")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered")
 		(path "/74209dbe-f661-4209-b47b-fff02a749c59")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -819,38 +945,18 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 4.5 14.25)
-			(end -4.5 14.25)
+			(start 2.65 -10.27)
+			(end 2.65 10.27)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "8edf823e-93db-4860-8a06-2e316e6bb3af")
-		)
-		(fp_line
-			(start 4.5 -14.25)
-			(end 4.5 14.25)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "be2c9c98-0c91-478a-b8a6-a8cd95756f62")
-		)
-		(fp_line
-			(start 2.6 -10.22)
-			(end 2.6 10.22)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "9aa84296-5361-46e9-8f52-83794678f1d9")
+			(uuid "5783e1ba-4160-4e15-8965-253248170944")
 		)
 		(fp_line
 			(start 0 -7.62)
-			(end 0 -10.22)
+			(end 0 -10.27)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -859,27 +965,27 @@
 			(uuid "fcc0396e-3c52-4945-ae5f-94696ad83264")
 		)
 		(fp_line
-			(start 0 -10.22)
-			(end 2.6 -10.22)
+			(start 0 -10.27)
+			(end 2.65 -10.27)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "f8bc898f-e12a-47a2-a97a-0efed4cb53bb")
+			(uuid "e755b079-e4ff-4920-b1c2-46d817bec50b")
 		)
 		(fp_line
-			(start -2.6 10.22)
-			(end 2.6 10.22)
+			(start -2.65 10.27)
+			(end 2.65 10.27)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "ab1a9a5c-c918-4265-838d-16f1a81792cd")
+			(uuid "3100cc97-d453-4e48-844f-ce4e112fd7cb")
 		)
 		(fp_line
-			(start -2.6 -7.62)
+			(start -2.65 -7.62)
 			(end 0 -7.62)
 			(stroke
 				(width 0.12)
@@ -889,38 +995,8 @@
 			(uuid "2e4c496b-a60d-4702-9468-4f1e6e96e428")
 		)
 		(fp_line
-			(start -2.6 -7.62)
-			(end -2.6 10.22)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "5783e1ba-4160-4e15-8965-253248170944")
-		)
-		(fp_line
-			(start -2.6 -8.89)
-			(end -2.6 -10.22)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "8a074555-eabe-47cd-bae9-1c9889688bf0")
-		)
-		(fp_line
-			(start -2.6 -10.22)
-			(end -1.27 -10.22)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "c4e16afc-6907-4809-8e36-d18968c559af")
-		)
-		(fp_line
-			(start -4 2.5)
-			(end -4.5 2.5)
+			(start -2.65 -7.62)
+			(end -2.65 10.27)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -929,18 +1005,18 @@
 			(uuid "4d4c3f44-0f54-44bc-8b11-8132aaa0f866")
 		)
 		(fp_line
-			(start -4 -2.5)
-			(end -4 2.5)
+			(start -2.65 -8.89)
+			(end -2.65 -10.27)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "e755b079-e4ff-4920-b1c2-46d817bec50b")
+			(uuid "c4e16afc-6907-4809-8e36-d18968c559af")
 		)
 		(fp_line
-			(start -4.5 14.25)
-			(end -4.5 0)
+			(start -2.65 -10.27)
+			(end -1.27 -10.27)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -948,75 +1024,16 @@
 			(layer "F.SilkS")
 			(uuid "32304fd8-6ca4-4bed-8ad3-43afaeb7efaf")
 		)
-		(fp_line
-			(start -4.5 0)
-			(end -4.5 -14.25)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "3100cc97-d453-4e48-844f-ce4e112fd7cb")
-		)
-		(fp_line
-			(start -4.5 -2.5)
-			(end -4 -2.5)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "25a929d2-081c-405c-99c9-5b58413c806c")
-		)
-		(fp_line
-			(start -4.5 -14.25)
-			(end 4.5 -14.25)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "9953c185-24a6-4f26-bbf7-277aa767e65e")
-		)
-		(fp_line
-			(start 4.75 14.5)
-			(end 4.75 -14.5)
+		(fp_rect
+			(start -3.04 -10.66)
+			(end 3.05 10.66)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "F.CrtYd")
-			(uuid "588cd4b6-6979-498d-ae69-34ed27aecf6c")
-		)
-		(fp_line
-			(start 4.75 -14.5)
-			(end -4.75 -14.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "f26bc7bd-193d-440b-8c1f-9237ebbb811e")
-		)
-		(fp_line
-			(start -4.75 14.5)
-			(end 4.75 14.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "f18dc38b-bc48-4810-9c49-ae9d6e55d376")
-		)
-		(fp_line
-			(start -4.75 -14.5)
-			(end -4.75 14.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "fbcbdfbf-78ce-4f52-a7f9-84bce67dfc77")
+			(uuid "c0eed7e4-a101-4ded-8b7b-7ddca0397944")
 		)
 		(fp_line
 			(start 2.54 10.16)
@@ -1090,7 +1107,7 @@
 			(pintype "input+no_connect")
 			(uuid "adc73837-7a7f-4934-b166-012c99cbc5cb")
 		)
-		(pad "2" thru_hole oval
+		(pad "2" thru_hole circle
 			(at 1.27 -8.89 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1101,7 +1118,7 @@
 			(pintype "bidirectional")
 			(uuid "537c7742-1af2-4c40-b34c-3768c7f59074")
 		)
-		(pad "3" thru_hole oval
+		(pad "3" thru_hole circle
 			(at -1.27 -6.35 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1112,7 +1129,7 @@
 			(pintype "output+no_connect")
 			(uuid "727ef5b6-b177-479d-9222-3db7d1a6e908")
 		)
-		(pad "4" thru_hole oval
+		(pad "4" thru_hole circle
 			(at 1.27 -6.35 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1123,7 +1140,7 @@
 			(pintype "output")
 			(uuid "74cc0d75-77cb-42be-876f-9187fb85287d")
 		)
-		(pad "5" thru_hole oval
+		(pad "5" thru_hole circle
 			(at -1.27 -3.81 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1134,7 +1151,7 @@
 			(pintype "output+no_connect")
 			(uuid "a0143f05-803c-4a92-a016-1f15fdfd81d7")
 		)
-		(pad "6" thru_hole oval
+		(pad "6" thru_hole circle
 			(at 1.27 -3.81 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1145,7 +1162,7 @@
 			(pintype "output")
 			(uuid "b474d217-0048-4ec3-b269-53673844c83e")
 		)
-		(pad "7" thru_hole oval
+		(pad "7" thru_hole circle
 			(at -1.27 -1.27 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1156,7 +1173,7 @@
 			(pintype "bidirectional+no_connect")
 			(uuid "c56ee4f5-c4ee-4e76-af4c-4793beb9d737")
 		)
-		(pad "8" thru_hole oval
+		(pad "8" thru_hole circle
 			(at 1.27 -1.27 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1167,7 +1184,7 @@
 			(pintype "input")
 			(uuid "f5ea1293-3dfa-405f-9a24-30cb0f95debe")
 		)
-		(pad "9" thru_hole oval
+		(pad "9" thru_hole circle
 			(at -1.27 1.27 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1178,7 +1195,7 @@
 			(pintype "input+no_connect")
 			(uuid "02128743-8b85-4456-be1b-5d0b0d9154f6")
 		)
-		(pad "10" thru_hole oval
+		(pad "10" thru_hole circle
 			(at 1.27 1.27 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1189,7 +1206,7 @@
 			(pintype "bidirectional+no_connect")
 			(uuid "f9781bf4-69a5-439b-88a6-9da680cc3d40")
 		)
-		(pad "11" thru_hole oval
+		(pad "11" thru_hole circle
 			(at -1.27 3.81 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1200,7 +1217,7 @@
 			(pintype "power_in")
 			(uuid "e0bad97a-bd8a-413f-bf26-8ba74c16308d")
 		)
-		(pad "12" thru_hole oval
+		(pad "12" thru_hole circle
 			(at 1.27 3.81 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1211,7 +1228,7 @@
 			(pintype "bidirectional")
 			(uuid "f7867a27-56ef-45a0-90b0-df75fdba8d80")
 		)
-		(pad "13" thru_hole oval
+		(pad "13" thru_hole circle
 			(at -1.27 6.35 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1222,7 +1239,7 @@
 			(pintype "power_in")
 			(uuid "3f780fd0-a08f-42c1-b4b7-046438d961e1")
 		)
-		(pad "14" thru_hole oval
+		(pad "14" thru_hole circle
 			(at 1.27 6.35 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1233,7 +1250,7 @@
 			(pintype "bidirectional")
 			(uuid "6c2bef01-36ea-40ed-a0d6-1abc13f54c05")
 		)
-		(pad "15" thru_hole oval
+		(pad "15" thru_hole circle
 			(at -1.27 8.89 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1244,7 +1261,7 @@
 			(pintype "power_in")
 			(uuid "1dce251a-fa69-4591-9e53-77bafd4749f7")
 		)
-		(pad "16" thru_hole oval
+		(pad "16" thru_hole circle
 			(at 1.27 8.89 180)
 			(size 1.7 1.7)
 			(drill 1)
@@ -1256,15 +1273,15 @@
 			(uuid "557b9000-33f3-474d-9496-3ce22cc642b5")
 		)
 		(embedded_fonts no)
-		(model "/Volumes/unix/workspace/ktane/GitHubReleased/PCB/Libraries/3D Models/SBH11-_ _ _C-D08-ST-_ _.STEP"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x08_P2.54mm_Vertical.step"
 			(offset
-				(xyz 1.55 8.55 -2.7)
+				(xyz -1.27 8.89 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 90)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -1308,7 +1325,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode, small symbol"
+		(property "Description" "Schottky Diode 40V 200mA 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1344,7 +1361,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
+		(property "IPN" "DIO-000002"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41eb87cd-1fe3-4359-b8af-a200add1e994")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "122"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78a72f54-4d6b-44c2-a1dc-908753ade489")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/122/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abec16de-bc5d-48e7-ae42-9351d5b94c17")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Diode_SMD:D_0603_1608Metric"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7a01489-babe-491d-857f-f1b2a286ad9e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Diode_SMD:D_0603_1608Metric")
 		(path "/552f86c1-917e-4959-b922-012481f17c9b")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -1509,7 +1578,7 @@
 				)
 			)
 		)
-		(property "Value" "LM66200"
+		(property "Value" "LM66200DRLR"
 			(at 0 2.8 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1534,7 +1603,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Dual Ideal Diode IC 1.6–5.5V 2.5A with Automatic Switchover SOT-583"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1547,6 +1616,72 @@
 				)
 			)
 		)
+		(property "DIGIKEY" "296-LM66200DRLRCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82aebb9c-f306-4e59-a537-3ce7800c1026")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "IC-000032"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "674e947d-ffbd-44c9-89a0-d0681254a585")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "117"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77529d10-c5be-43b1-b26b-2a24b9889e1b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/117/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c68b7f97-6390-488e-9ac4-ce58d9d77143")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Package_TO_SOT_SMD:SOT-583-8"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92ea6a6a-f037-45a0-9e4a-3a1a2a80f634")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Package_TO_SOT_SMD:SOT-583-8")
 		(path "/d56e1acf-399a-45e1-a7be-5dc60d79ba0b")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -1927,7 +2062,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic shielded connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "U.FL (UMCC) Connector Male 50Ω SMD"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1992,7 +2127,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_1x??-1SH*")
+		(property "IPN" "CON-000005"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e04c901-20a6-4af0-9b8a-4dd1ebefb0a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "97"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0c75e5d-f04b-4329-acc4-e65749b6ad06")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/97/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fa119f8-70ca-4b8e-a065-5a3b52ed6cb8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec10a2c7-911c-47e1-9fd6-43b83c5ecf10")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical")
 		(path "/a42b63d5-c571-4121-acf5-d3e6aef62f15")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -2363,7 +2550,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic chip antenna with pin for PCB trace"
+		(property "Description" "RF ANT 2.4GHZ CHIP SOLDER SMD"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2438,6 +2625,59 @@
 				)
 			)
 		)
+		(property "IPN" "RF-000001"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "016168c4-af8e-41c4-a773-8e142357509f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "94"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68de1398-d442-4fc5-9a1a-7b8afe14ab9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/94/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6169c68f-5966-4df1-b510-f9b77d6228af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "RF_Antenna:Johanson_2450AT18x100_2400-2500Mhz"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b7b775f-d42c-4ac4-a6db-b09aa1a61073")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "RF_Antenna:Johanson_2450AT18x100_2400-2500Mhz")
 		(path "/e42f8144-6601-47fa-9b8a-3c629062be4b")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -2584,14 +2824,14 @@
 			)
 		)
 	)
-	(footprint "KTANE:R_0402_1005Metric_Tweaked"
+	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "31a59410-ecbd-4e51-8c48-3b10c4189587")
 		(at 51.7 52.75 180)
-		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
-		(tags "resistor")
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
 		(property "Reference" "C6"
-			(at 0 0.45 180)
+			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(uuid "cadffc0d-be11-44e7-abde-9ad85144cb1b")
 			(effects
@@ -2599,11 +2839,10 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
-				(justify bottom)
 			)
 		)
 		(property "Value" "20pF"
-			(at 0 1.17 180)
+			(at 0 1.16 0)
 			(layer "F.Fab")
 			(uuid "2350ad31-01a2-497e-ab42-57cc11ca726c")
 			(effects
@@ -2614,7 +2853,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a0a8a1ac-9122-4ea4-91ff-f73ea5eaaf7e")
@@ -2624,8 +2863,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 0 0 180)
+		(property "Description" "20pF 50V C0G 0402"
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b58d7f55-cae0-4244-9ce2-8e030751127b")
@@ -2636,10 +2875,62 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "43c9cac2-a3b7-4dc3-bd37-ee15d856f8e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a69c47c-f54f-4ce3-99d2-046026dfc055")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000021"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bf228db-2f68-4ee5-97d2-277e15cb6fef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "96"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e648c4c-bd13-4061-81c4-902268942e80")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/96/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "123da95d-96f3-4074-9e50-56b57f4baa71")
 			(effects
 				(font
 					(size 1 1)
@@ -2652,7 +2943,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "17692b7a-256d-44b9-80ad-cae9c14ab537")
+			(uuid "5dc0ab1b-19e5-4a6b-9e60-addc4fe8e59c")
 			(effects
 				(font
 					(size 1 1)
@@ -2665,7 +2956,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "effeea30-95a6-4a81-a138-b2de436facb0")
+			(uuid "c5fd1447-c93b-401f-937b-4e03c0ad4a37")
 			(effects
 				(font
 					(size 1 1)
@@ -2678,7 +2969,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a31e8584-1232-45dd-b382-c72611150def")
+			(uuid "21426fad-ce20-4f40-a198-4b5478371acd")
 			(effects
 				(font
 					(size 1 1)
@@ -2691,7 +2982,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ba402516-257c-4bb6-9173-654d0713f91a")
+			(uuid "41aaa542-8024-45ce-90c7-096734d30ac9")
 			(effects
 				(font
 					(size 1 1)
@@ -2699,7 +2990,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0402_1005Metric")
 		(path "/3de23d61-2781-4829-b969-3c4f347ecadb")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -2712,28 +3003,28 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.1 0.38)
-			(end 0.1 0.38)
+			(start -0.107836 0.36)
+			(end 0.107836 0.36)
 			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "4f0453e0-31f8-4060-a8f6-8714b9602fec")
-		)
-		(fp_line
-			(start -0.1 -0.38)
-			(end 0.1 -0.38)
-			(stroke
-				(width 0.1)
+				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "e4f36b91-1054-4234-8ec6-295993a74605")
 		)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4f0453e0-31f8-4060-a8f6-8714b9602fec")
+		)
 		(fp_rect
-			(start -0.93 -0.47)
-			(end 0.93 0.47)
+			(start -0.91 -0.46)
+			(end 0.91 0.46)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -2743,8 +3034,8 @@
 			(uuid "eb43c8f2-c2b0-4907-8b83-2d88b26ac64f")
 		)
 		(fp_rect
-			(start -0.525 -0.27)
-			(end 0.525 0.27)
+			(start -0.5 -0.25)
+			(end 0.5 0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -2754,19 +3045,19 @@
 			(uuid "e2cbe072-149c-48a6-80ca-b74ca6fce31d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "7b95f159-f7dd-428f-a890-e624edaac9d0")
 			(effects
 				(font
-					(size 0.26 0.26)
+					(size 0.25 0.25)
 					(thickness 0.04)
 				)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.51 0 180)
-			(size 0.54 0.64)
+			(at -0.48 0 180)
+			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-IN)")
@@ -2774,8 +3065,8 @@
 			(uuid "0d8aadec-6007-4040-a664-0c7baf6136fd")
 		)
 		(pad "2" smd roundrect
-			(at 0.51 0 180)
-			(size 0.54 0.64)
+			(at 0.48 0 180)
+			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-RF1)")
@@ -2783,7 +3074,7 @@
 			(uuid "b6e60a5b-3554-4227-9ff0-7588281087ef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3074,7 +3365,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "0.1μF"
+		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "423ac54f-6bb9-41d0-bb0f-d27e98476cdb")
@@ -3096,7 +3387,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3197,7 +3488,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6506d021-ee78-4778-adb4-d51af434e1c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53e64aeb-aa59-4a84-bd51-ad3555c55fca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f2947f4-de3f-415e-8aad-47a2398e4a53")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e0d817d-2567-4a9b-97d8-715ff2bc88e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/474a08b9-e6fe-4a51-b37f-bc54d0c223a9")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -3492,7 +3835,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "LED Blue Vf 2.8V 5mA 0603 1608M"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3554,7 +3897,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+		(property "Package" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "79c55b06-d878-49b5-80a9-a4dc16d5ef63")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "LED-000004"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e57396ec-df99-4429-980b-48e0e3d25e0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "123"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6ad4db0-4724-4e70-aa32-6dc64910051f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/123/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de471a5a-5acb-491b-affd-4a82b7d0d976")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "LED_SMD:LED_0603_1608Metric")
 		(path "/34fb26a2-a47e-4040-ae34-d74100cbda12")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -4223,7 +4618,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "STM32WB09KEVx"
+		(property "Value" "STM32WB09KEV6TR"
 			(at 0 3.8 90)
 			(layer "F.Fab")
 			(uuid "7b2d2204-1e38-4c13-baf6-24970447828c")
@@ -4245,7 +4640,7 @@
 				)
 			)
 		)
-		(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 512KB flash, 64KB RAM, 20 GPIO, VFQFPN32"
+		(property "Description" "IC RF TxRx + MCU Bluetooth Bluetooth v5.4 32-VFQFN Exposed Pad"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4320,7 +4715,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "QFN*1EP*5x5mm*P0.5mm*")
+		(property "IPN" "IC-000008"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "efd7af78-2673-4487-a949-b4cf8c9c13d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "10"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1cb170b7-98df-4237-b1c6-6bcbb3698170")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/10/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e6a9516-e143-49e0-adc0-d888e9c68c55")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "602913f3-c561-42e2-89b2-9321c4d55033")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm")
 		(path "/175022b1-b789-440c-a81e-1aa66b8fc70a")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -5040,7 +5487,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1μF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "a7af0e92-4418-428e-b22e-0aa70e1cd15a")
@@ -5062,7 +5509,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5163,7 +5610,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2fa252a-263f-4d67-81e5-01fe056fc861")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "784cc709-7960-42c1-8e46-c2145a2a65d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14520cfb-bdc0-42c8-8a15-391eff7105ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bdbe166-7695-4d33-9b6c-12f462f8d529")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/f53b062b-ad2b-4dd7-a4d1-b49ecff1e60a")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -5447,7 +5946,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1μF"
+		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "1de477cf-8a08-47c0-af21-3978775e4728")
@@ -5469,7 +5968,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5570,7 +6069,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e290e438-1346-4d1f-b689-db06becb1c57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f6e1bdd-7dc8-43ba-9539-5f41e9b617de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fc9d01b-5130-4ab8-b5e1-70fab0c2a7c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e25dbdf0-8295-4eab-a30f-6a8904c9dbe1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/17c59df1-b84a-42cc-8041-f9e82c1da4b3")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -5707,7 +6258,7 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm"
+		(property "Description" "3.3V Standoff 26V Clamp 15A Bidirectional TVS Diode SOT-23"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5809,7 +6360,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SOT?23*")
+		(property "IPN" "TVS-000005"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9793a8d0-990e-4545-bc09-39f923afa105")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "124"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e796f804-1166-4388-bbdb-633815ffd88a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/124/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d77f2752-2e15-4642-a069-86a98939b82b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "469a88a1-5a7a-4c6c-b014-e5814c5ed896")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Package_TO_SOT_SMD:SOT-23")
 		(path "/0bbe534a-31c1-460a-9f4e-e23e2ca96e27")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -6169,7 +6772,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "3pF 100V C0G 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6270,7 +6873,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3a4c525-5e72-481f-9e53-9926c4c0c0db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d1dc432-febe-4a5c-8304-ea4a65d2ea12")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "118"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e636a50-da1e-42bc-a2fe-4d790f916a2b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/118/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40ca3ecf-c216-4184-b5c7-2d13b43fa6ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/cd67e764-12ef-4b78-ae75-5567d227514c")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -6384,7 +7039,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "430"
+		(property "Value" "430Ω"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "26f8eaa3-a559-4de3-aab8-adcedcdd3400")
@@ -6407,7 +7062,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "430Ω 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6483,7 +7138,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e61ace6-874b-4531-9742-490042382320")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000009"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43332b5b-5906-4289-af60-3adbf132a785")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "60"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ebabd9d-a2e8-47e5-abe6-eda7457fa217")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/60/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a130fc5d-0bf4-474c-9f4a-3f3fcebb3f7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/5d40c0db-9f70-43b4-b2d3-96d87fac8f91")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -6621,7 +7328,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "2x03 2.54mm Vertical Shrouded Pin Header"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6685,7 +7392,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_2x??_*")
+		(property "IPN" "CON-000007"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b574d0d-f8f6-4e82-8bd0-b3c33459706a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "102"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f72eb4a-b8cb-4a90-af63-b4343106e180")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/102/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "676b9839-616e-42f3-b96c-7831dc9ee83f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:PinHeader_2x03_P2.54mm_Vertical-Centered"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81865d48-ecb8-4cd7-9efc-59cee38b3389")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "KTANE:PinHeader_2x03_P2.54mm_Vertical-Centered")
 		(path "/9ed91458-25c8-4492-8f1a-677f1b1fdcba")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -7055,7 +7814,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7uF"
+		(property "Value" "4.7µF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "336716e8-0d4d-49a5-9ff4-6235e659bcf1")
@@ -7077,7 +7836,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "4.7uF 6.3V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7178,7 +7937,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9766e6d0-c564-4df2-a3e4-8810c6b3d40b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000014"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abef48b7-25f3-4f26-9cc2-e57a35e555aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "84"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f89deadd-31de-42dc-9700-3376325052ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/84/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27812205-30a2-4ac7-a14a-6a07f427f591")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/35ee39f7-14cf-4878-9d93-4a5d86e37259")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -7316,7 +8127,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "2x03 2.54mm Vertical Shrouded Pin Header"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7380,7 +8191,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_2x??_*")
+		(property "IPN" "CON-000007"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4161e3f5-f095-443f-b7cf-1c11ff579e1e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "102"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7966b016-c76b-4e5f-a1ea-10df70f3854e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/102/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0088a253-5e4f-4bc7-880c-56e5df9a8269")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:PinHeader_2x03_P2.54mm_Vertical-Centered"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "440026de-d466-4151-9da2-4d02dcd97cae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "KTANE:PinHeader_2x03_P2.54mm_Vertical-Centered")
 		(path "/566fabaf-3e0b-4563-b36a-497c490f03ca")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -7732,7 +8595,7 @@
 			)
 		)
 	)
-	(footprint "KTANE:R_0402_1005Metric_Tweaked"
+	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "73591466-6924-4a7f-abbc-c1cc390e78bd")
 		(at 56.75 52.75)
@@ -7749,7 +8612,7 @@
 				)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "0Ω"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "503071cb-116f-42ff-b3f1-b3c0750a204e")
@@ -7771,7 +8634,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0Ω Jumper 1A 0402"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7794,12 +8657,64 @@
 				)
 			)
 		)
+		(property "Package" "0402"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3aec6b65-16ca-4613-b9ba-e03f97d9d938")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000020"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc9a1da7-ca9e-4f0b-b93e-cf536daaae39")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "95"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6cf569dd-787c-47b3-8ea0-05b2469b1718")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/95/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72211475-0091-45c9-9d43-f6b0640eeab3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "DIGIKEY" "10-ERJ-H2G0R00XCT-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f71d89ca-aa74-4400-9f42-b29580a06c5e")
+			(uuid "e7bd97fb-056b-488a-9df3-6b779141fb03")
 			(effects
 				(font
 					(size 1 1)
@@ -7812,7 +8727,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "50c7d921-c84b-416f-99c0-1c293f15b8ed")
+			(uuid "0e9c49c1-ddad-4069-afbb-6cbcabcc17c1")
 			(effects
 				(font
 					(size 1 1)
@@ -7825,7 +8740,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5138ace5-f839-4f47-9037-f900fa5efbf2")
+			(uuid "d9ad0962-5e7a-4221-9261-c7b63564c4d1")
 			(effects
 				(font
 					(size 1 1)
@@ -7838,7 +8753,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3d35ed84-d719-4505-950a-9ff45ad578cb")
+			(uuid "0222026f-149c-470a-8514-ebc025dbc79d")
 			(effects
 				(font
 					(size 1 1)
@@ -7846,7 +8761,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/fd46ad7b-5ded-4c48-a050-5b836a32ef50")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -7859,24 +8774,24 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.1 -0.38)
-			(end 0.1 -0.38)
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
 			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "38070bce-5bf4-4fdf-9f14-059d44449970")
-		)
-		(fp_line
-			(start -0.1 0.38)
-			(end 0.1 0.38)
-			(stroke
-				(width 0.1)
+				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "5bcbabd8-eed1-4ca2-9993-908f4e966c14")
+		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "38070bce-5bf4-4fdf-9f14-059d44449970")
 		)
 		(fp_rect
 			(start -0.93 -0.47)
@@ -8382,7 +9297,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "KTANE:R_0402_1005Metric_Tweaked"
+	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8545e47c-03d7-44ac-97b1-984e3eb147b9")
 		(at 59.75 52.75)
@@ -8399,7 +9314,7 @@
 				)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "0Ω"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "03f4deda-2e01-4cd6-a04c-cfd4a41805ea")
@@ -8421,7 +9336,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0Ω Jumper 1A 0402"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8444,12 +9359,64 @@
 				)
 			)
 		)
+		(property "Package" "0402"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ca08751-d396-4254-b3ff-543ef77ae28b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000020"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "910f77d2-5d01-4b2d-beb0-e85463da9709")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "95"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af819fea-87bc-400c-8f7b-2fc81fd780ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/95/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cec87905-6f2d-4166-8d6f-9ec926314a8c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "DIGIKEY" "10-ERJ-H2G0R00XCT-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "be38de0d-26de-4759-821c-d17908a33b85")
+			(uuid "8e12a699-d582-4b9f-8829-6065cf4269b7")
 			(effects
 				(font
 					(size 1 1)
@@ -8462,7 +9429,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f6f3c9c9-8bc3-4965-ae00-dc2c57792591")
+			(uuid "b116fe9e-85cb-483a-97d1-2a578be52665")
 			(effects
 				(font
 					(size 1 1)
@@ -8475,7 +9442,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "58f38d27-b5ae-4465-ace8-758111d291bb")
+			(uuid "3a0f54f1-38a2-4115-8529-0ecb23c2940a")
 			(effects
 				(font
 					(size 1 1)
@@ -8488,7 +9455,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0531cd84-3e60-48aa-8161-0e3890a3b7fc")
+			(uuid "395bb690-ed21-4742-b392-bdaa40e62ebf")
 			(effects
 				(font
 					(size 1 1)
@@ -8496,7 +9463,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/7de418f5-86a5-4672-88b6-fd3e5206ed83")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -8509,24 +9476,24 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.1 -0.38)
-			(end 0.1 -0.38)
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
 			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b13ff1d0-571b-4b19-8f8b-4cbdc622ad92")
-		)
-		(fp_line
-			(start -0.1 0.38)
-			(end 0.1 0.38)
-			(stroke
-				(width 0.1)
+				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "8ba3310b-d083-4266-9548-4f4480f9e1a7")
+		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b13ff1d0-571b-4b19-8f8b-4cbdc622ad92")
 		)
 		(fp_rect
 			(start -0.93 -0.47)
@@ -8610,7 +9577,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10kΩ"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "03f65ff6-47b3-49b8-ae4a-10e88dcf6983")
@@ -8632,7 +9599,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10KΩ 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8707,7 +9674,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6bfd6e4-1c81-4101-8b55-7f1f4a50e4ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000017"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84810567-172d-47d1-b652-beb8aeac70ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "68"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24d89e60-9d3f-41ee-8ba6-fd19efef73d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc01e339-5a9e-4ca2-b1fe-060c80ec188d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/5793dd46-f85b-4a47-ad7d-edfedf95c874")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -8803,14 +9822,14 @@
 			)
 		)
 	)
-	(footprint "KTANE:R_0402_1005Metric_Tweaked"
+	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "886b6b6f-1dfe-41ad-b9b7-2263fe2b972f")
 		(at 55.25 53.26 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R4"
-			(at -0.94 0 90)
+			(at -1.99 0 90)
 			(layer "F.SilkS")
 			(uuid "9ec6215c-4fad-420e-8302-9b1efc442839")
 			(effects
@@ -8818,10 +9837,9 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "0Ω"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "766f0e0b-ca6c-4c6b-b091-b966068a3c93")
@@ -8843,7 +9861,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0Ω Jumper 1A 0402"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8866,12 +9884,64 @@
 				)
 			)
 		)
+		(property "Package" "0402"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7a21793-9c68-4bad-8703-e0d71c2cd355")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000020"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e49d5dd-6230-45cc-858d-1a941d3a828b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "95"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4946f8f9-769d-41a6-a11a-29f77d4ee5f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/95/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ff791b9-718f-4b2e-98dd-80f1061bdb39")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "DIGIKEY" "10-ERJ-H2G0R00XCT-ND"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "951518ab-9636-455f-8c7b-7f3902e49c9e")
+			(uuid "4bad7c63-2904-4c3b-9983-84eef1837bbc")
 			(effects
 				(font
 					(size 1 1)
@@ -8884,7 +9954,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d64d5113-7e16-4bfb-bbd4-50b6737c4f4a")
+			(uuid "b28c392d-c339-4506-996c-a0463566ff4a")
 			(effects
 				(font
 					(size 1 1)
@@ -8897,7 +9967,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8892e825-b704-48e5-ac5b-de4e9f606194")
+			(uuid "39ec773e-bf84-4fc7-9144-b938b2afec15")
 			(effects
 				(font
 					(size 1 1)
@@ -8910,7 +9980,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e714e01e-fac2-4a16-8fde-dd0b4104c2d6")
+			(uuid "67518998-bb31-4f8a-a423-d88da2ce83af")
 			(effects
 				(font
 					(size 1 1)
@@ -8918,7 +9988,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/1aaf08d1-e2d3-43c7-8078-d93b09feef13")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -8931,24 +10001,24 @@
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.1 -0.38)
-			(end 0.1 -0.38)
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
 			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "60e69431-342f-4340-b64c-5b849e15e97f")
-		)
-		(fp_line
-			(start -0.1 0.38)
-			(end 0.1 0.38)
-			(stroke
-				(width 0.1)
+				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "cecce818-6065-497a-a84f-6078a7064cb5")
+		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "60e69431-342f-4340-b64c-5b849e15e97f")
 		)
 		(fp_rect
 			(start -0.93 -0.47)
@@ -9031,7 +10101,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1μF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "7b13e56d-7672-4d81-a868-65a7ff5dcb7b")
@@ -9054,7 +10124,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9131,7 +10201,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ca78cbf-8d53-4492-b312-ab55bcc34ed7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e599f70-bc9e-4867-bf18-c8a597625ece")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fdad82ac-4e7e-40b7-80db-396c5a1ecf47")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73e9a380-5b78-4c74-9ad7-3bd160fa0b6a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/80d73871-04d2-4618-bb60-c8474b0810d4")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -9244,7 +10366,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10kΩ"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "7be5ca9b-969c-479a-a2a8-2532e7443653")
@@ -9266,7 +10388,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10KΩ 1% 0.1W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9341,7 +10463,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fcf268c-b0cc-49a9-8dfe-511891db5fa7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000017"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9eddd3dd-4139-49ec-99f2-bea9c659e402")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "68"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "361ebd68-0c6d-4afe-ab4f-74177e978227")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0180d5a7-496a-49be-9b2a-f3c03cd28dcb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/62154416-deb4-48a4-a9f5-35d3746a5824")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -9454,7 +10628,7 @@
 				)
 			)
 		)
-		(property "Value" "10uH"
+		(property "Value" "10µH"
 			(at 0 1.55 90)
 			(layer "F.Fab")
 			(uuid "6c08f450-37b7-408b-b455-b9e7dae39b80")
@@ -9476,7 +10650,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor, small symbol"
+		(property "Description" "10uH 300mA 845mΩ"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9512,7 +10686,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "IPN" "IND-000003"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cd6ae7e-8b32-45f3-8e5d-6f23d56b4b29")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "115"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afd42bcb-f4f2-423d-ac5e-3b2cf73075cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/115/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d1c2fd9-251b-4771-b8a5-7f0e366d1f89")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Inductor_SMD:L_0805_2012Metric"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ffd670e6-fd3d-4cae-9b8a-7f48857541c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Inductor_SMD:L_0805_2012Metric")
 		(path "/d573e624-bc41-4767-a228-a7dfda01b8d6")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -9647,7 +10873,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor, small symbol"
+		(property "Description" "22nH 350mA 580mΩ"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9683,7 +10909,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "IPN" "IND-000004"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebffc834-d39c-498b-a48b-f29a90a70e35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "116"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7097d84-1b2f-4f6c-b5fa-f51206bcf8c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/116/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "88c95e62-7586-42fc-919e-ebcfccfe8772")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d74d5d0f-97a9-48cf-b6bf-aafdc2f99cf0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Inductor_SMD:L_0402_1005Metric")
 		(path "/22d017aa-e13e-4f87-b237-5b0ece97d21e")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -9776,7 +11054,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1μF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "81b9cd17-0304-42cd-ae7d-3c50b3c1c33a")
@@ -9798,7 +11076,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9860,7 +11138,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac75c3af-7c72-4116-9e49-746d5f60d743")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf25cdec-384d-478d-9568-8579c79f357f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b25e020-9f33-4a8d-a255-322106e97342")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dbad621b-481b-4fd9-8004-91a0ed0ee68e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/0f74580c-1cd6-4d54-aaa3-e4e4c0b3bd78")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -9972,7 +11302,7 @@
 				)
 			)
 		)
-		(property "Value" "32.768k"
+		(property "Value" "32.768kHz"
 			(at 0 1.8 0)
 			(layer "F.Fab")
 			(uuid "453b94fb-5694-4b79-af74-91fd99f403a5")
@@ -9994,7 +11324,7 @@
 				)
 			)
 		)
-		(property "Description" "Two pin crystal, small symbol"
+		(property "Description" "32.768 kHz ±20ppm Crystal 6pF 50 kOhms 2-SMD, No Lead"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10069,7 +11399,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Crystal*")
+		(property "IPN" "OSC-000002"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c93eaab-e0f5-4b1e-8a26-8109e912407d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "38"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aae0207f-cfa6-4e78-b197-299646e2fab1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/38/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "29aa73d7-ea51-4b62-a2a0-98533cddd135")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Crystal:Crystal_SMD_2012-2Pin_2.0x1.2mm"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "199fa18e-d473-46af-a45f-2ec198c8b26a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Crystal:Crystal_SMD_2012-2Pin_2.0x1.2mm")
 		(path "/0b735207-c36f-4040-8d88-0f7e1e1041fc")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -10207,7 +11589,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "120"
+		(property "Value" "120Ω"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "90c67628-6c1b-4aff-8454-8dd4305d00cb")
@@ -10230,7 +11612,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "120Ω 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10307,7 +11689,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b673e0d-0e12-44e0-9605-e80b34d0a475")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000016"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "790b6e10-cc45-4ded-8b3b-12ec2ded45de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "67"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8155dde6-9d59-4dc6-9828-fd8eb2a98014")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/67/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d22255fd-cea3-48e1-8ad7-8cecd32704e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/f59a802a-9bb7-4cf7-b53d-93af893e8ec2")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -10421,7 +11855,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.22μF"
+		(property "Value" "220nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "849fb63e-3362-4e4a-b89c-9e66df619807")
@@ -10443,7 +11877,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.22uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10544,7 +11978,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0c78b34-7e26-49f5-9b77-25d0b4b2f43c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000024"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6aa61497-4f2b-4ebe-b5fd-7f2a37194a2e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "119"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2adc322-2432-476a-9af6-8e2de39c3cd7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/119/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39ffed8b-d825-4bf8-9ca3-75cfac6f0df1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/b793e83b-a535-4b97-a977-9b0d2be8fccb")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -10891,7 +12377,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "8pF 100V C0G 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10992,7 +12478,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e8370f2-ed00-41d4-b5e0-129e48ea7c63")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000017"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c0a9415-c41b-4166-8306-59e3c8dc3889")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "87"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ffb6a8a2-f658-481f-9af9-b2855ae023c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/87/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1390d00-5ac6-4ac1-8cca-0911acbab183")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/a1cfb245-7c5b-4c1f-a382-032a55825317")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -11106,7 +12644,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7uF"
+		(property "Value" "4.7µF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "42ea8213-3782-4530-a188-ca62931d6055")
@@ -11128,7 +12666,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "4.7uF 6.3V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11229,7 +12767,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "effb1c64-5cea-4ca3-adfd-34339de2bb35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000014"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b4720ac-5d43-4460-b0df-cb56535e599e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "84"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18b692ee-08a9-4e05-a332-5562a84cfb17")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/84/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5bd7e529-81de-472f-a89e-5f7c84ba9685")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/97058b6e-6aaf-4661-8e67-868e8a7187e4")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -11342,7 +12932,7 @@
 				)
 			)
 		)
-		(property "Value" "51"
+		(property "Value" "51Ω"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "2b2a7507-4d56-415b-9c63-2e20f875cf44")
@@ -11364,7 +12954,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "51Ω 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11426,7 +13016,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fe073a9-9b8f-4c9a-a661-0c8fe68d2274")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000021"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a16fad2c-d6d9-42af-99b3-1b57326d5957")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "125"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "805565f3-d2b7-4d47-b7aa-b78f63cf83bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/125/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df1c613f-71d7-49a3-8560-f4f46ccc4a18")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/5f8adb4e-26b0-4027-bdb9-0e87ddec0e9c")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -11539,7 +13181,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7uF"
+		(property "Value" "4.7µF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "d4aabbdb-98eb-444a-b832-af5a4327514d")
@@ -11561,7 +13203,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "4.7uF 6.3V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11662,7 +13304,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2aa30418-be63-4790-a757-f8e58ca71ab3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000014"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b40d2815-f72a-4ab1-a226-2f535272ab94")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "84"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e960fbc-70da-4c7c-b4ec-4702c0ddd5eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/84/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc483d7f-9b39-408c-b954-77c15c7df867")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/fa1fe591-1535-4d28-967c-ff01c41513a5")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -11968,7 +13662,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "8pF 100V C0G 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12069,7 +13763,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5087c52d-dff7-4bd0-8aa5-afece8f686b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000017"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82f43635-4c43-4ab8-80e0-4cc25518e59f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "87"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d4a1555-570d-4671-9cdc-568bccae5698")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/87/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "607924e2-32ed-4f5d-9544-fa74adaf31bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/0de92064-a4da-40f0-888f-f5cbe2c43716")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -12183,7 +13929,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1µF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "b764bf31-60a5-406b-b690-94bae401db2d")
@@ -12205,7 +13951,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "1uF 6.3V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12228,7 +13974,7 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-6524-1-ND"
+		(property "DIGIKEY" "1276-1024-1-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12306,7 +14052,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12ccc476-4300-44c1-9299-1dd09429f378")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000016"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "157885cb-537f-4caa-b2c9-d7589b81fd1b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "86"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3776969-8805-43e4-b561-5004058aeae0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/86/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6392c217-86d5-4ae8-9ea0-d80405d40bf7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/74655648-2481-4ab0-94f3-851ee2ddfde4")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -12444,7 +14242,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic shielded connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "U.FL (UMCC) Connector Male 50Ω SMD"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12509,7 +14307,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_1x??-1SH*")
+		(property "IPN" "CON-000005"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ecbd804f-7f09-4c15-b8fa-160742917463")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "97"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4cab97d-233d-4de7-a3f1-33e7cdac6d2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/97/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "106d8aca-9816-4545-841b-5346ee6d7f43")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5f8baef-59e7-4588-aaf3-280d060fb6da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical")
 		(path "/b22cbc93-4b66-4205-b8c9-3707a4b7cd4d")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -12858,7 +14708,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1µF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "024deb92-99bc-4f3d-a522-e7a2ea855d8c")
@@ -12880,7 +14730,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "1uF 6.3V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12903,7 +14753,7 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-6524-1-ND"
+		(property "DIGIKEY" "1276-1024-1-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12981,7 +14831,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86bf01b4-704e-417d-9664-d5e17f113a05")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000016"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27d4b2e8-1981-4d2f-84ed-4d6292158ef2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "86"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9961cbd9-72bb-4a94-96fc-0ff922cafebe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/86/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba5ec371-757f-444b-9d15-3d8022149835")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/707e862b-1c1c-4b04-9265-688182da1df6")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -13278,7 +15180,7 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
 			(at 0 2.5 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13330,6 +15232,59 @@
 				)
 			)
 		)
+		(property "IPN" "SW-000001"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfaa577c-3a91-4e18-81ef-6d48115430c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "25"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28567a81-75ba-4417-9e98-1e08dd1aea6d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/25/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aae7c4eb-7199-4d11-bc90-f2f91991c7d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:PTS526Sx15SMTR2xLFS"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84951940-c155-44b2-a898-eda2731082ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "KTANE:PTS526Sx15SMTR2xLFS")
 		(path "/5ad3a1e7-15e9-4740-b250-e0d86cd8486e")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -13526,7 +15481,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "430"
+		(property "Value" "430Ω"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "8ba2bb72-23f2-425f-b2f5-9d792daafd18")
@@ -13549,7 +15504,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "430Ω 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13625,7 +15580,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f3e4cc5-4606-420d-b51c-14b6355e498a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000009"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52675314-8017-4c5d-ac20-340917b3f329")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "60"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2eb51f1-2aec-4f57-a789-21b387a922b7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/60/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5846d96b-1c7e-4ce1-8199-578f107fd4b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/5046e3ab-3b2d-497d-baa3-989bf5608900")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -13739,7 +15746,7 @@
 				)
 			)
 		)
-		(property "Value" "THVD1420D"
+		(property "Value" "THVD1420DRLR"
 			(at 0 2.8 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13751,7 +15758,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/thvd1420.pdf"
+		(property "Datasheet" "https://datasheets.maximintegrated.com/en/ds/MAX1487E-MAX491E.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13764,7 +15771,7 @@
 				)
 			)
 		)
-		(property "Description" "Half duplex RS-485/RS-422, 12 Mbps, 3V - 5.5V supply, ±12kV electro-static discharge (ESD) protection, with receiver/driver enable, 32 receiver drive capacity, SOIC-8"
+		(property "Description" "1/1 Transceiver Half RS422, RS485 SOT-583"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13829,7 +15836,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm*")
+		(property "IPN" "IC-000002"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea454d19-5dbe-4d91-9d6f-7bddadd78384")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "4"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6efb747-7a05-4e66-8fed-cfb38931a27e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/4/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e404e117-24f0-44c2-bed3-0fa1c871e3be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Package_TO_SOT_SMD:SOT-583-8"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04a0121d-532a-4e9c-9d70-13c7c8f41e1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Package_TO_SOT_SMD:SOT-583-8")
 		(path "/3d781772-c6a2-46e0-8196-fdefb4f71970")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -14285,7 +16344,7 @@
 				)
 			)
 		)
-		(property "Description" "Four pin crystal, GND on pins 2 and 4, small symbol"
+		(property "Description" "32 MHz Crystal 8pF 60 Ohms 4-SMD, No Lead"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14334,7 +16393,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Crystal*")
+		(property "IPN" "OSC-000001"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69f52d5b-461f-4a33-9a25-aebbeb633518")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "37"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02dcb0db-1a81-4106-a8ef-c2c1c4bd5286")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/37/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26834aae-b6a7-4679-8fac-52d52e943fe7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "750944b6-dec1-4f55-a136-8e0cacb70d07")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm")
 		(path "/05a91435-012d-4f7b-bbb5-8470f66892d2")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -14472,7 +16583,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1000"
+		(property "Value" "1kΩ"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "bae18ba7-4210-48bd-86da-a284ea51ed5c")
@@ -14494,7 +16605,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1KΩ 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14569,7 +16680,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d91baa7c-6c33-4cde-b8d2-f178b10137f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000010"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bbe81274-60a7-473c-9dea-30cec78883d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "61"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34859da3-a083-4260-9fef-1bfb36d68e8f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/61/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb425433-d4e8-4114-8608-cb68ed99da1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/d28403ab-f38a-44f2-932e-0c875c733c8c")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -14867,7 +17030,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2.45GHz Low Pass RF Filter 100MHz 1.1dB 6-WFBGA"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14932,6 +17095,59 @@
 				)
 			)
 		)
+		(property "IPN" "RF-000002"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d37a7c0e-e075-4d94-b6d8-ddc6c5bf0a79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "98"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6b32eef-209b-4050-9877-2df3fadcc1b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/98/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a23b88b-b7f3-4468-a53e-a2ecc8e08063")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:MLPF-NRG-01D3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2438bd71-2c4d-4ef2-abf2-6d891161ff91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "KTANE:MLPF-NRG-01D3")
 		(path "/bca9b436-3c2d-40d3-ad3d-f5f20916f8c1")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -15084,7 +17300,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1μF"
+		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "4731268a-967d-4863-97f2-96490ec7b421")
@@ -15106,7 +17322,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15207,7 +17423,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4a49b84-4475-46c0-88c7-6baa0b525df2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "88f99859-5dee-41b3-9d8e-7f9c6ebb008b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa028ce2-a5ca-4edc-90ac-917eb79e0f79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5fdc5f99-4c25-4c5c-a552-90fa66d44fbb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/3e77d32d-6266-4d64-9db9-64d749e3796c")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -15321,7 +17589,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1μF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "f9b0dfbf-8b24-4a6b-84a5-918402480625")
@@ -15343,7 +17611,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15444,7 +17712,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ceabd71e-2649-44b6-aead-d511e66d549c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "356dd03f-15e1-4b13-906b-11349133f286")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3eea7500-e495-45ff-9883-5a7e3f86e8c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "951379c8-8cb4-4544-a824-376230bc1496")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/3ca76f36-ef92-4491-8508-61ebac9314d8")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -16102,7 +18422,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10µF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "14008c65-19d3-40b7-ab43-37e606e49184")
@@ -16124,7 +18444,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "10uF 6.3V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16147,7 +18467,7 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-6769-1-ND"
+		(property "DIGIKEY" "1276-1948-1-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16225,7 +18545,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a57c03c-ee02-42fe-a0b8-2545ad8e0536")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000018"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ab9e72a-6a50-409d-8b55-e8f8bac66939")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "88"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a6bcd3b-b929-425c-82e6-7bc75c5882e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/88/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19e35121-45a7-4c6d-90a0-60b0f7a8cd3d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/99adce9a-1704-413d-87ad-06553f16ca9c")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -16364,7 +18736,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Single-cell battery"
+		(property "Description" "Surface-mount holder for a 20 mm 2032 coin cell"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -16419,6 +18791,77 @@
 				(justify mirror)
 			)
 		)
+		(property "ALIEXPRESS" "ALIEXPRESS-GENERIC-2032-HOLDER"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c67b495a-900f-46f2-96df-0877effe24cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "IPN" "CON-000017"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "71e9cff4-188b-4e54-98b8-1aaf80eaede6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "126"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "134d971f-9794-4154-b7cd-d2569cb737ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/126/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8c850985-1d8a-4e67-924a-a4996719ee7e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:CellHolder"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1dbdc918-a455-4461-9232-5e8adf0d1e67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "KTANE:CellHolder")
 		(path "/4b1d51fa-bfc3-47c9-a8c3-1ed4b7e10ff5")
 		(sheetname "/")
 		(sheetfile "Comms.kicad_sch")
@@ -21634,37 +24077,38 @@
 				(xy 23.833465 40.1395) (xy 23.626535 40.1395) (xy 23.62653 40.1395) (xy 23.423587 40.179868) (xy 23.423579 40.17987)
 				(xy 23.232403 40.259058) (xy 23.060342 40.374024) (xy 22.914024 40.520342) (xy 22.799058 40.692403)
 				(xy 22.71987 40.883579) (xy 22.719868 40.883587) (xy 22.6795 41.08653) (xy 22.6795 41.293469) (xy 22.719868 41.496412)
-				(xy 22.71987 41.49642) (xy 22.799051 41.68758) (xy 22.799059 41.687598) (xy 22.851795 41.766524)
+				(xy 22.71987 41.49642) (xy 22.799051 41.68758) (xy 22.799059 41.687598) (xy 22.851796 41.766525)
 				(xy 22.914024 41.859657) (xy 23.060342 42.005975) (xy 23.060345 42.005977) (xy 23.232402 42.120941)
 				(xy 23.42358 42.20013) (xy 23.62653 42.240499) (xy 23.626534 42.2405) (xy 23.626535 42.2405) (xy 23.833466 42.2405)
 				(xy 23.833467 42.240499) (xy 24.03642 42.20013) (xy 24.227598 42.120941) (xy 24.399655 42.005977)
-				(xy 24.545977 41.859655) (xy 24.660941 41.687598) (xy 24.74013 41.49642) (xy 24.756316 41.415047)
-				(xy 24.763532 41.378773) (xy 24.763537 41.378745) (xy 24.772749 41.33243) (xy 24.7805 41.293465)
+				(xy 24.399658 42.005974) (xy 24.414284 41.991349) (xy 24.545974 41.859658) (xy 24.545975 41.859657)
+				(xy 24.545977 41.859655) (xy 24.660941 41.687598) (xy 24.74013 41.49642) (xy 24.7805 41.293465)
 				(xy 24.7805 41.086535) (xy 24.74013 40.88358) (xy 24.70055 40.788028) (xy 24.693082 40.71856) (xy 24.724357 40.65608)
-				(xy 24.727431 40.652895) (xy 24.90693 40.473397) (xy 25.098508 40.281819) (xy 25.159831 40.248334)
-				(xy 25.186189 40.2455) (xy 25.359503 40.2455) (xy 25.426542 40.265185) (xy 25.472297 40.317989)
-				(xy 25.482241 40.387147) (xy 25.453216 40.450703) (xy 25.447184 40.457181) (xy 25.430967 40.473397)
-				(xy 25.329195 40.613475) (xy 25.250591 40.767744) (xy 25.197085 40.932415) (xy 25.195884 40.939999)
-				(xy 25.195885 40.94) (xy 25.836988 40.94) (xy 25.804075 40.997007) (xy 25.77 41.124174) (xy 25.77 41.255826)
-				(xy 25.804075 41.382993) (xy 25.836988 41.44) (xy 25.195885 41.44) (xy 25.197085 41.447584) (xy 25.250591 41.612255)
-				(xy 25.329195 41.766524) (xy 25.430967 41.906602) (xy 25.553397 42.029032) (xy 25.693475 42.130804)
-				(xy 25.847744 42.209408) (xy 26.012415 42.262914) (xy 26.012414 42.262914) (xy 26.019999 42.264115)
-				(xy 26.02 42.264114) (xy 26.02 41.623012) (xy 26.077007 41.655925) (xy 26.204174 41.69) (xy 26.335826 41.69)
-				(xy 26.462993 41.655925) (xy 26.52 41.623012) (xy 26.52 42.264115) (xy 26.527584 42.262914) (xy 26.692255 42.209408)
-				(xy 26.846524 42.130804) (xy 26.986602 42.029032) (xy 27.109032 41.906602) (xy 27.210804 41.766524)
-				(xy 27.289408 41.612255) (xy 27.342914 41.447584) (xy 27.344115 41.44) (xy 26.703012 41.44) (xy 26.735925 41.382993)
-				(xy 26.77 41.255826) (xy 26.77 41.124174) (xy 26.735925 40.997007) (xy 26.703012 40.94) (xy 27.344115 40.94)
-				(xy 27.344115 40.939999) (xy 27.342914 40.932415) (xy 27.289408 40.767744) (xy 27.210804 40.613475)
-				(xy 27.109032 40.473397) (xy 27.092816 40.457181) (xy 27.059331 40.395858) (xy 27.064315 40.326166)
-				(xy 27.106187 40.270233) (xy 27.171651 40.245816) (xy 27.180497 40.2455) (xy 27.563811 40.2455)
-				(xy 27.63085 40.265185) (xy 27.651492 40.281819) (xy 27.888181 40.518507) (xy 27.921666 40.57983)
-				(xy 27.9245 40.606188) (xy 27.9245 45.292852) (xy 27.946682 45.37564) (xy 27.968108 45.41275) (xy 27.989535 45.449862)
-				(xy 28.800138 46.260465) (xy 28.874361 46.303318) (xy 28.957147 46.3255) (xy 41.226707 46.3255)
-				(xy 41.293746 46.345185) (xy 41.339501 46.397989) (xy 41.349445 46.467147) (xy 41.331193 46.51121)
-				(xy 41.333065 46.512233) (xy 41.328814 46.520016) (xy 41.281083 46.647989) (xy 41.275 46.704571)
-				(xy 41.275 46.75) (xy 41.851 46.75) (xy 41.918039 46.769685) (xy 41.963794 46.822489) (xy 41.975 46.874)
-				(xy 41.975 47) (xy 42.101 47) (xy 42.168039 47.019685) (xy 42.213794 47.072489) (xy 42.225 47.124)
-				(xy 42.225 49.224999) (xy 42.245433 49.224999) (xy 42.245439 49.224998) (xy 42.302007 49.218918)
+				(xy 24.727431 40.652895) (xy 24.910928 40.469399) (xy 25.098508 40.281819) (xy 25.159831 40.248334)
+				(xy 25.186189 40.2455) (xy 25.62769 40.2455) (xy 25.694729 40.265185) (xy 25.715371 40.281819) (xy 26.14059 40.707037)
+				(xy 26.077007 40.724075) (xy 25.962993 40.789901) (xy 25.869901 40.882993) (xy 25.804075 40.997007)
+				(xy 25.787037 41.06059) (xy 25.333709 40.607261) (xy 25.333708 40.607261) (xy 25.329203 40.613463)
+				(xy 25.329193 40.61348) (xy 25.250592 40.76774) (xy 25.197085 40.932415) (xy 25.17 41.103428) (xy 25.17 41.276571)
+				(xy 25.197085 41.447584) (xy 25.250592 41.612259) (xy 25.329196 41.766525) (xy 25.333709 41.772736)
+				(xy 25.333709 41.772737) (xy 25.787037 41.319409) (xy 25.804075 41.382993) (xy 25.869901 41.497007)
+				(xy 25.962993 41.590099) (xy 26.077007 41.655925) (xy 26.140589 41.672962) (xy 25.687261 42.126289)
+				(xy 25.687262 42.12629) (xy 25.693471 42.130801) (xy 25.847742 42.209408) (xy 26.012415 42.262914)
+				(xy 26.183429 42.29) (xy 26.356571 42.29) (xy 26.527584 42.262914) (xy 26.692257 42.209408) (xy 26.846525 42.130803)
+				(xy 26.852736 42.126289) (xy 26.852737 42.126289) (xy 26.39941 41.672962) (xy 26.462993 41.655925)
+				(xy 26.577007 41.590099) (xy 26.670099 41.497007) (xy 26.735925 41.382993) (xy 26.752962 41.31941)
+				(xy 27.206289 41.772737) (xy 27.206289 41.772736) (xy 27.210803 41.766525) (xy 27.289408 41.612257)
+				(xy 27.342914 41.447584) (xy 27.37 41.276571) (xy 27.37 41.103428) (xy 27.342914 40.932415) (xy 27.289408 40.767742)
+				(xy 27.210801 40.613471) (xy 27.20629 40.607262) (xy 27.206289 40.607261) (xy 26.752962 41.060589)
+				(xy 26.735925 40.997007) (xy 26.670099 40.882993) (xy 26.577007 40.789901) (xy 26.462993 40.724075)
+				(xy 26.399409 40.707037) (xy 26.824628 40.281819) (xy 26.885951 40.248334) (xy 26.912309 40.2455)
+				(xy 27.563811 40.2455) (xy 27.63085 40.265185) (xy 27.651492 40.281819) (xy 27.888181 40.518507)
+				(xy 27.921666 40.57983) (xy 27.9245 40.606188) (xy 27.9245 45.292852) (xy 27.946682 45.37564) (xy 27.968108 45.41275)
+				(xy 27.989535 45.449862) (xy 28.800138 46.260465) (xy 28.874361 46.303318) (xy 28.957147 46.3255)
+				(xy 41.226707 46.3255) (xy 41.293746 46.345185) (xy 41.339501 46.397989) (xy 41.349445 46.467147)
+				(xy 41.331193 46.51121) (xy 41.333065 46.512233) (xy 41.328814 46.520016) (xy 41.281083 46.647989)
+				(xy 41.275 46.704571) (xy 41.275 46.75) (xy 41.851 46.75) (xy 41.918039 46.769685) (xy 41.963794 46.822489)
+				(xy 41.975 46.874) (xy 41.975 47) (xy 42.101 47) (xy 42.168039 47.019685) (xy 42.213794 47.072489)
+				(xy 42.225 47.124) (xy 42.225 49.224999) (xy 42.245433 49.224999) (xy 42.245439 49.224998) (xy 42.302007 49.218918)
 				(xy 42.429981 49.171186) (xy 42.429984 49.171184) (xy 42.539329 49.089329) (xy 42.621184 48.979984)
 				(xy 42.621186 48.979981) (xy 42.657571 48.882429) (xy 42.699442 48.826495) (xy 42.764906 48.802078)
 				(xy 42.833179 48.81693) (xy 42.882585 48.866335) (xy 42.887304 48.877281) (xy 42.89028 48.883122)
@@ -22274,40 +24718,38 @@
 				(xy 53.042852 54.9245) (xy 52.933676 54.9245) (xy 52.866637 54.904815) (xy 52.845995 54.888181)
 				(xy 52.807316 54.849502) (xy 52.807314 54.8495) (xy 52.733049 54.806623) (xy 52.693187 54.783608)
 				(xy 52.629539 54.766554) (xy 52.565892 54.7495) (xy 52.434108 54.7495) (xy 52.326374 54.778367)
-				(xy 52.256524 54.776704) (xy 52.2066 54.746273) (xy 50.942508 53.482181) (xy 50.909023 53.420858)
-				(xy 50.914007 53.351166) (xy 50.955879 53.295233) (xy 51.021343 53.270816) (xy 51.030189 53.2705)
-				(xy 51.364317 53.2705) (xy 51.380601 53.268356) (xy 51.413173 53.264068) (xy 51.520404 53.214065)
-				(xy 51.604065 53.130404) (xy 51.604065 53.130403) (xy 51.611736 53.122733) (xy 51.614564 53.125561)
-				(xy 51.652977 53.094843) (xy 51.722474 53.087635) (xy 51.784835 53.119143) (xy 51.788093 53.122903)
-				(xy 51.788264 53.122733) (xy 51.795935 53.130404) (xy 51.879596 53.214065) (xy 51.986827 53.264068)
-				(xy 52.035683 53.2705) (xy 52.035684 53.2705) (xy 52.384317 53.2705) (xy 52.400601 53.268356) (xy 52.433173 53.264068)
-				(xy 52.540404 53.214065) (xy 52.540408 53.21406) (xy 52.54929 53.207843) (xy 52.550904 53.210148)
-				(xy 52.597723 53.184584) (xy 52.624081 53.18175) (xy 53.179838 53.18175) (xy 53.179841 53.18175)
-				(xy 53.289649 53.152327) (xy 53.388101 53.095486) (xy 53.468486 53.015101) (xy 53.525327 52.916649)
-				(xy 53.55475 52.806841) (xy 53.55475 52.693159) (xy 53.525327 52.583351) (xy 53.4809 52.506401)
-				(xy 53.468488 52.484902) (xy 53.468484 52.484897) (xy 53.388102 52.404515) (xy 53.388097 52.404511)
-				(xy 53.289651 52.347674) (xy 53.28965 52.347673) (xy 53.289649 52.347673) (xy 53.179841 52.31825)
-				(xy 53.179839 52.31825) (xy 52.624081 52.31825) (xy 52.557042 52.298565) (xy 52.547763 52.291088)
-				(xy 52.540405 52.285936) (xy 52.540404 52.285935) (xy 52.433173 52.235932) (xy 52.433171 52.235931)
-				(xy 52.433172 52.235931) (xy 52.384317 52.2295) (xy 52.384316 52.2295) (xy 52.035684 52.2295) (xy 52.035683 52.2295)
-				(xy 51.986828 52.235931) (xy 51.879595 52.285935) (xy 51.788264 52.377267) (xy 51.78544 52.374443)
-				(xy 51.746958 52.405183) (xy 51.677458 52.412352) (xy 51.615114 52.380808) (xy 51.611901 52.377101)
-				(xy 51.611736 52.377267) (xy 51.520404 52.285935) (xy 51.491807 52.2726) (xy 51.413173 52.235932)
-				(xy 51.413171 52.235931) (xy 51.413172 52.235931) (xy 51.364317 52.2295) (xy 51.364316 52.2295)
-				(xy 51.030189 52.2295) (xy 50.96315 52.209815) (xy 50.917395 52.157011) (xy 50.907451 52.087853)
-				(xy 50.936476 52.024297) (xy 50.942508 52.017819) (xy 51.985327 50.975) (xy 52.510465 50.449862)
-				(xy 52.510466 50.449861) (xy 53.260465 49.699862) (xy 53.303318 49.625639) (xy 53.3255 49.542853)
-				(xy 53.3255 49.515068) (xy 53.345185 49.448029) (xy 53.393203 49.404584) (xy 53.50322 49.348528)
-				(xy 53.598528 49.25322) (xy 53.639516 49.172775) (xy 53.687489 49.121981) (xy 53.75531 49.105186)
-				(xy 53.821445 49.127723) (xy 53.860483 49.172774) (xy 53.901472 49.25322) (xy 53.901473 49.253221)
-				(xy 53.901476 49.253225) (xy 53.996774 49.348523) (xy 53.996778 49.348526) (xy 53.99678 49.348528)
-				(xy 54.116874 49.409719) (xy 54.116876 49.409719) (xy 54.116878 49.40972) (xy 54.216507 49.4255)
-				(xy 54.216512 49.4255) (xy 54.783493 49.4255) (xy 54.883121 49.40972) (xy 54.883121 49.409719) (xy 54.883126 49.409719)
-				(xy 55.00322 49.348528) (xy 55.098528 49.25322) (xy 55.098532 49.253212) (xy 55.100504 49.250499)
-				(xy 55.103755 49.247991) (xy 55.105428 49.246319) (xy 55.105644 49.246535) (xy 55.155833 49.207832)
-				(xy 55.225446 49.201851) (xy 55.262824 49.215995) (xy 55.30681 49.24139) (xy 55.306811 49.24139)
-				(xy 55.306814 49.241392) (xy 55.434108 49.2755) (xy 55.43411 49.2755) (xy 55.56589 49.2755) (xy 55.565892 49.2755)
-				(xy 55.693186 49.241392) (xy 55.807314 49.1755) (xy 55.9005 49.082314) (xy 55.966392 48.968186)
+				(xy 52.256524 54.776704) (xy 52.2066 54.746273) (xy 50.930721 53.470394) (xy 50.897236 53.409071)
+				(xy 50.90222 53.339379) (xy 50.944092 53.283446) (xy 51.009556 53.259029) (xy 51.034591 53.259774)
+				(xy 51.040099 53.2605) (xy 51.3999 53.260499) (xy 51.449487 53.253972) (xy 51.558316 53.203224)
+				(xy 51.612319 53.149221) (xy 51.673642 53.115736) (xy 51.743334 53.12072) (xy 51.787681 53.149221)
+				(xy 51.841684 53.203224) (xy 51.950513 53.253972) (xy 52.000099 53.2605) (xy 52.3599 53.260499)
+				(xy 52.409487 53.253972) (xy 52.518316 53.203224) (xy 52.518316 53.203223) (xy 52.528148 53.198639)
+				(xy 52.528857 53.200161) (xy 52.583165 53.181847) (xy 52.588081 53.18175) (xy 53.179838 53.18175)
+				(xy 53.179841 53.18175) (xy 53.289649 53.152327) (xy 53.388101 53.095486) (xy 53.468486 53.015101)
+				(xy 53.525327 52.916649) (xy 53.55475 52.806841) (xy 53.55475 52.693159) (xy 53.525327 52.583351)
+				(xy 53.4809 52.506401) (xy 53.468488 52.484902) (xy 53.468484 52.484897) (xy 53.388102 52.404515)
+				(xy 53.388097 52.404511) (xy 53.289651 52.347674) (xy 53.28965 52.347673) (xy 53.289649 52.347673)
+				(xy 53.179841 52.31825) (xy 53.179839 52.31825) (xy 52.588081 52.31825) (xy 52.528438 52.300737)
+				(xy 52.528148 52.301361) (xy 52.524039 52.299445) (xy 52.521042 52.298565) (xy 52.518511 52.296867)
+				(xy 52.495059 52.285931) (xy 52.409487 52.246028) (xy 52.409485 52.246027) (xy 52.409486 52.246027)
+				(xy 52.359902 52.2395) (xy 52.000105 52.2395) (xy 51.984386 52.241569) (xy 51.950513 52.246028)
+				(xy 51.950511 52.246029) (xy 51.950509 52.246029) (xy 51.841683 52.296776) (xy 51.787681 52.350779)
+				(xy 51.726358 52.384264) (xy 51.656666 52.37928) (xy 51.612319 52.350779) (xy 51.558316 52.296776)
+				(xy 51.524358 52.280941) (xy 51.449487 52.246028) (xy 51.449485 52.246027) (xy 51.449486 52.246027)
+				(xy 51.399902 52.2395) (xy 51.040099 52.2395) (xy 51.034572 52.240228) (xy 50.965538 52.229454)
+				(xy 50.913288 52.183069) (xy 50.89441 52.115797) (xy 50.914898 52.048999) (xy 50.930715 52.029611)
+				(xy 52.510465 50.449862) (xy 52.510466 50.449861) (xy 53.260465 49.699862) (xy 53.303318 49.625639)
+				(xy 53.3255 49.542853) (xy 53.3255 49.515068) (xy 53.345185 49.448029) (xy 53.393203 49.404584)
+				(xy 53.50322 49.348528) (xy 53.598528 49.25322) (xy 53.639516 49.172775) (xy 53.687489 49.121981)
+				(xy 53.75531 49.105186) (xy 53.821445 49.127723) (xy 53.860483 49.172774) (xy 53.901472 49.25322)
+				(xy 53.901473 49.253221) (xy 53.901476 49.253225) (xy 53.996774 49.348523) (xy 53.996778 49.348526)
+				(xy 53.99678 49.348528) (xy 54.116874 49.409719) (xy 54.116876 49.409719) (xy 54.116878 49.40972)
+				(xy 54.216507 49.4255) (xy 54.216512 49.4255) (xy 54.783493 49.4255) (xy 54.883121 49.40972) (xy 54.883121 49.409719)
+				(xy 54.883126 49.409719) (xy 55.00322 49.348528) (xy 55.098528 49.25322) (xy 55.098532 49.253212)
+				(xy 55.100504 49.250499) (xy 55.103755 49.247991) (xy 55.105428 49.246319) (xy 55.105644 49.246535)
+				(xy 55.155833 49.207832) (xy 55.225446 49.201851) (xy 55.262824 49.215995) (xy 55.30681 49.24139)
+				(xy 55.306811 49.24139) (xy 55.306814 49.241392) (xy 55.434108 49.2755) (xy 55.43411 49.2755) (xy 55.56589 49.2755)
+				(xy 55.565892 49.2755) (xy 55.693186 49.241392) (xy 55.807314 49.1755) (xy 55.9005 49.082314) (xy 55.966392 48.968186)
 				(xy 56.0005 48.840892) (xy 56.0005 48.709108) (xy 55.966392 48.581814) (xy 55.9005 48.467686) (xy 55.807314 48.3745)
 				(xy 55.726121 48.327623) (xy 55.693187 48.308608) (xy 55.629539 48.291554) (xy 55.565892 48.2745)
 				(xy 55.434108 48.2745) (xy 55.306814 48.308608) (xy 55.306813 48.308608) (xy 55.306811 48.308609)
@@ -23556,47 +25998,47 @@
 				(xy 23.060342 42.914024) (xy 22.914024 43.060342) (xy 22.799058 43.232403) (xy 22.71987 43.423579)
 				(xy 22.719868 43.423587) (xy 22.6795 43.62653) (xy 20.5005 43.62653) (xy 20.5005 41.08653) (xy 22.6795 41.08653)
 				(xy 22.6795 41.293469) (xy 22.719868 41.496412) (xy 22.71987 41.49642) (xy 22.785939 41.655925)
-				(xy 22.799059 41.687598) (xy 22.851795 41.766524) (xy 22.914024 41.859657) (xy 23.060342 42.005975)
+				(xy 22.799059 41.687598) (xy 22.851796 41.766525) (xy 22.914024 41.859657) (xy 23.060342 42.005975)
 				(xy 23.060345 42.005977) (xy 23.232402 42.120941) (xy 23.42358 42.20013) (xy 23.62653 42.240499)
 				(xy 23.626534 42.2405) (xy 23.626535 42.2405) (xy 23.833466 42.2405) (xy 23.833467 42.240499) (xy 24.03642 42.20013)
-				(xy 24.227598 42.120941) (xy 24.399655 42.005977) (xy 24.545977 41.859655) (xy 24.660941 41.687598)
-				(xy 24.74013 41.49642) (xy 24.751353 41.44) (xy 24.763532 41.378773) (xy 24.763537 41.378745) (xy 24.7805 41.293463)
-				(xy 24.7805 41.086536) (xy 24.763537 41.001255) (xy 24.763537 41.001252) (xy 24.751353 40.939999)
-				(xy 25.195884 40.939999) (xy 25.195885 40.94) (xy 25.836988 40.94) (xy 25.804075 40.997007) (xy 25.77 41.124174)
-				(xy 25.77 41.255826) (xy 25.804075 41.382993) (xy 25.836988 41.44) (xy 25.195885 41.44) (xy 25.197085 41.447584)
-				(xy 25.250591 41.612255) (xy 25.329195 41.766524) (xy 25.430967 41.906602) (xy 25.553397 42.029032)
-				(xy 25.693475 42.130804) (xy 25.847744 42.209408) (xy 26.012415 42.262914) (xy 26.012414 42.262914)
-				(xy 26.019999 42.264115) (xy 26.02 42.264114) (xy 26.02 41.623012) (xy 26.077007 41.655925) (xy 26.204174 41.69)
-				(xy 26.335826 41.69) (xy 26.462993 41.655925) (xy 26.52 41.623012) (xy 26.52 42.264115) (xy 26.527584 42.262914)
-				(xy 26.692255 42.209408) (xy 26.846524 42.130804) (xy 26.986602 42.029032) (xy 27.109032 41.906602)
-				(xy 27.210804 41.766524) (xy 27.289408 41.612255) (xy 27.342914 41.447584) (xy 27.344115 41.44)
-				(xy 26.703012 41.44) (xy 26.735925 41.382993) (xy 26.77 41.255826) (xy 26.77 41.124174) (xy 26.735925 40.997007)
-				(xy 26.703012 40.94) (xy 27.344115 40.94) (xy 27.344115 40.939999) (xy 27.342914 40.932415) (xy 27.289408 40.767744)
-				(xy 27.210804 40.613475) (xy 27.109032 40.473397) (xy 26.986602 40.350967) (xy 26.846524 40.249195)
-				(xy 26.692257 40.170591) (xy 26.527589 40.117087) (xy 26.527581 40.117085) (xy 26.52 40.115884)
-				(xy 26.52 40.756988) (xy 26.462993 40.724075) (xy 26.335826 40.69) (xy 26.204174 40.69) (xy 26.077007 40.724075)
-				(xy 26.02 40.756988) (xy 26.02 40.115884) (xy 26.019999 40.115884) (xy 26.012418 40.117085) (xy 26.01241 40.117087)
-				(xy 25.847742 40.170591) (xy 25.693475 40.249195) (xy 25.553397 40.350967) (xy 25.430967 40.473397)
-				(xy 25.329195 40.613475) (xy 25.250591 40.767744) (xy 25.197085 40.932415) (xy 25.195884 40.939999)
-				(xy 24.751353 40.939999) (xy 24.740131 40.883587) (xy 24.74013 40.88358) (xy 24.660941 40.692402)
+				(xy 24.227598 42.120941) (xy 24.399655 42.005977) (xy 24.399658 42.005974) (xy 24.414284 41.991349)
+				(xy 24.545974 41.859658) (xy 24.545975 41.859657) (xy 24.545977 41.859655) (xy 24.660941 41.687598)
+				(xy 24.74013 41.49642) (xy 24.7805 41.293465) (xy 24.7805 41.103428) (xy 25.17 41.103428) (xy 25.17 41.276571)
+				(xy 25.197085 41.447584) (xy 25.250592 41.612259) (xy 25.329196 41.766525) (xy 25.333709 41.772736)
+				(xy 25.333709 41.772737) (xy 25.787037 41.319409) (xy 25.804075 41.382993) (xy 25.869901 41.497007)
+				(xy 25.962993 41.590099) (xy 26.077007 41.655925) (xy 26.140589 41.672962) (xy 25.687261 42.126289)
+				(xy 25.687262 42.12629) (xy 25.693471 42.130801) (xy 25.847742 42.209408) (xy 26.012415 42.262914)
+				(xy 26.183429 42.29) (xy 26.356571 42.29) (xy 26.527584 42.262914) (xy 26.692257 42.209408) (xy 26.846525 42.130803)
+				(xy 26.852736 42.126289) (xy 26.852737 42.126289) (xy 26.39941 41.672962) (xy 26.462993 41.655925)
+				(xy 26.577007 41.590099) (xy 26.670099 41.497007) (xy 26.735925 41.382993) (xy 26.752962 41.31941)
+				(xy 27.206289 41.772737) (xy 27.206289 41.772736) (xy 27.210803 41.766525) (xy 27.289408 41.612257)
+				(xy 27.342914 41.447584) (xy 27.37 41.276571) (xy 27.37 41.103428) (xy 27.342914 40.932415) (xy 27.289408 40.767742)
+				(xy 27.210801 40.613471) (xy 27.20629 40.607262) (xy 27.206289 40.607261) (xy 26.752962 41.060589)
+				(xy 26.735925 40.997007) (xy 26.670099 40.882993) (xy 26.577007 40.789901) (xy 26.462993 40.724075)
+				(xy 26.399409 40.707037) (xy 26.852737 40.253709) (xy 26.846525 40.249196) (xy 26.692259 40.170592)
+				(xy 26.527584 40.117085) (xy 26.356571 40.09) (xy 26.183429 40.09) (xy 26.012415 40.117085) (xy 25.84774 40.170592)
+				(xy 25.69348 40.249193) (xy 25.693463 40.249203) (xy 25.687261 40.253708) (xy 25.687261 40.253709)
+				(xy 26.14059 40.707037) (xy 26.077007 40.724075) (xy 25.962993 40.789901) (xy 25.869901 40.882993)
+				(xy 25.804075 40.997007) (xy 25.787037 41.06059) (xy 25.333709 40.607261) (xy 25.333708 40.607261)
+				(xy 25.329203 40.613463) (xy 25.329193 40.61348) (xy 25.250592 40.76774) (xy 25.197085 40.932415)
+				(xy 25.17 41.103428) (xy 24.7805 41.103428) (xy 24.7805 41.086535) (xy 24.74013 40.88358) (xy 24.660941 40.692402)
 				(xy 24.545977 40.520345) (xy 24.545975 40.520342) (xy 24.399657 40.374024) (xy 24.313626 40.316541)
-				(xy 24.227598 40.259059) (xy 24.203784 40.249195) (xy 24.03642 40.17987) (xy 24.036412 40.179868)
-				(xy 23.833469 40.1395) (xy 23.833465 40.1395) (xy 23.626535 40.1395) (xy 23.62653 40.1395) (xy 23.423587 40.179868)
-				(xy 23.423579 40.17987) (xy 23.232403 40.259058) (xy 23.060342 40.374024) (xy 22.914024 40.520342)
-				(xy 22.799058 40.692403) (xy 22.71987 40.883579) (xy 22.719868 40.883587) (xy 22.6795 41.08653)
-				(xy 20.5005 41.08653) (xy 20.5005 38.54653) (xy 22.6795 38.54653) (xy 22.6795 38.753469) (xy 22.719868 38.956412)
-				(xy 22.71987 38.95642) (xy 22.782373 39.107316) (xy 22.799059 39.147598) (xy 22.816471 39.173657)
-				(xy 22.914024 39.319657) (xy 23.060342 39.465975) (xy 23.060345 39.465977) (xy 23.232402 39.580941)
-				(xy 23.42358 39.66013) (xy 23.62653 39.700499) (xy 23.626534 39.7005) (xy 23.626535 39.7005) (xy 23.833466 39.7005)
-				(xy 23.833467 39.700499) (xy 24.03642 39.66013) (xy 24.227598 39.580941) (xy 24.399655 39.465977)
-				(xy 24.545977 39.319655) (xy 24.660941 39.147598) (xy 24.74013 38.95642) (xy 24.7805 38.753465)
-				(xy 24.7805 38.546535) (xy 24.74013 38.34358) (xy 24.660941 38.152402) (xy 24.545977 37.980345)
-				(xy 24.545975 37.980342) (xy 24.399657 37.834024) (xy 24.268731 37.746543) (xy 24.227598 37.719059)
-				(xy 24.03642 37.63987) (xy 24.036412 37.639868) (xy 23.833469 37.5995) (xy 23.833465 37.5995) (xy 23.626535 37.5995)
-				(xy 23.62653 37.5995) (xy 23.423587 37.639868) (xy 23.423579 37.63987) (xy 23.232403 37.719058)
-				(xy 23.060342 37.834024) (xy 22.914024 37.980342) (xy 22.799058 38.152403) (xy 22.71987 38.343579)
-				(xy 22.719868 38.343587) (xy 22.6795 38.54653) (xy 20.5005 38.54653) (xy 20.5005 36.00653) (xy 22.6795 36.00653)
-				(xy 22.6795 36.213469) (xy 22.719868 36.416412) (xy 22.71987 36.41642) (xy 22.799058 36.607596)
+				(xy 24.227598 40.259059) (xy 24.03642 40.17987) (xy 24.036412 40.179868) (xy 23.833469 40.1395)
+				(xy 23.833465 40.1395) (xy 23.626535 40.1395) (xy 23.62653 40.1395) (xy 23.423587 40.179868) (xy 23.423579 40.17987)
+				(xy 23.232403 40.259058) (xy 23.060342 40.374024) (xy 22.914024 40.520342) (xy 22.799058 40.692403)
+				(xy 22.71987 40.883579) (xy 22.719868 40.883587) (xy 22.6795 41.08653) (xy 20.5005 41.08653) (xy 20.5005 38.54653)
+				(xy 22.6795 38.54653) (xy 22.6795 38.753469) (xy 22.719868 38.956412) (xy 22.71987 38.95642) (xy 22.782373 39.107316)
+				(xy 22.799059 39.147598) (xy 22.816471 39.173657) (xy 22.914024 39.319657) (xy 23.060342 39.465975)
+				(xy 23.060345 39.465977) (xy 23.232402 39.580941) (xy 23.42358 39.66013) (xy 23.62653 39.700499)
+				(xy 23.626534 39.7005) (xy 23.626535 39.7005) (xy 23.833466 39.7005) (xy 23.833467 39.700499) (xy 24.03642 39.66013)
+				(xy 24.227598 39.580941) (xy 24.399655 39.465977) (xy 24.545977 39.319655) (xy 24.660941 39.147598)
+				(xy 24.74013 38.95642) (xy 24.7805 38.753465) (xy 24.7805 38.546535) (xy 24.74013 38.34358) (xy 24.660941 38.152402)
+				(xy 24.545977 37.980345) (xy 24.545975 37.980342) (xy 24.399657 37.834024) (xy 24.268731 37.746543)
+				(xy 24.227598 37.719059) (xy 24.03642 37.63987) (xy 24.036412 37.639868) (xy 23.833469 37.5995)
+				(xy 23.833465 37.5995) (xy 23.626535 37.5995) (xy 23.62653 37.5995) (xy 23.423587 37.639868) (xy 23.423579 37.63987)
+				(xy 23.232403 37.719058) (xy 23.060342 37.834024) (xy 22.914024 37.980342) (xy 22.799058 38.152403)
+				(xy 22.71987 38.343579) (xy 22.719868 38.343587) (xy 22.6795 38.54653) (xy 20.5005 38.54653) (xy 20.5005 36.00653)
+				(xy 22.6795 36.00653) (xy 22.6795 36.213469) (xy 22.719868 36.416412) (xy 22.71987 36.41642) (xy 22.799058 36.607596)
 				(xy 22.914024 36.779657) (xy 23.060342 36.925975) (xy 23.060345 36.925977) (xy 23.232402 37.040941)
 				(xy 23.42358 37.12013) (xy 23.62653 37.160499) (xy 23.626534 37.1605) (xy 23.626535 37.1605) (xy 23.833466 37.1605)
 				(xy 23.833467 37.160499) (xy 24.03642 37.12013) (xy 24.227598 37.040941) (xy 24.399655 36.925977)
@@ -24009,27 +26451,28 @@
 				(xy 22.914024 41.859657) (xy 23.060342 42.005975) (xy 23.060345 42.005977) (xy 23.232402 42.120941)
 				(xy 23.42358 42.20013) (xy 23.62653 42.240499) (xy 23.626534 42.2405) (xy 23.626535 42.2405) (xy 23.833466 42.2405)
 				(xy 23.833467 42.240499) (xy 24.03642 42.20013) (xy 24.227598 42.120941) (xy 24.399655 42.005977)
-				(xy 24.545977 41.859655) (xy 24.660941 41.687598) (xy 24.74013 41.49642) (xy 24.751353 41.44) (xy 24.763532 41.378773)
-				(xy 24.763537 41.378745) (xy 24.7805 41.293463) (xy 24.7805 41.086536) (xy 24.763537 41.001255)
-				(xy 24.763537 41.001252) (xy 24.751353 40.939999) (xy 25.195884 40.939999) (xy 25.195885 40.94)
-				(xy 25.836988 40.94) (xy 25.804075 40.997007) (xy 25.77 41.124174) (xy 25.77 41.255826) (xy 25.804075 41.382993)
-				(xy 25.836988 41.44) (xy 25.195885 41.44) (xy 25.197085 41.447584) (xy 25.250591 41.612255) (xy 25.329195 41.766524)
-				(xy 25.430967 41.906602) (xy 25.553397 42.029032) (xy 25.693475 42.130804) (xy 25.847744 42.209408)
-				(xy 26.012415 42.262914) (xy 26.012414 42.262914) (xy 26.019999 42.264115) (xy 26.02 42.264114)
-				(xy 26.02 41.623012) (xy 26.077007 41.655925) (xy 26.204174 41.69) (xy 26.335826 41.69) (xy 26.462993 41.655925)
-				(xy 26.52 41.623012) (xy 26.52 42.264115) (xy 26.527584 42.262914) (xy 26.692255 42.209408) (xy 26.846524 42.130804)
-				(xy 26.986602 42.029032) (xy 27.109032 41.906602) (xy 27.210804 41.766524) (xy 27.289408 41.612255)
-				(xy 27.342914 41.447584) (xy 27.344115 41.44) (xy 26.703012 41.44) (xy 26.735925 41.382993) (xy 26.77 41.255826)
-				(xy 26.77 41.124174) (xy 26.735925 40.997007) (xy 26.703012 40.94) (xy 27.344115 40.94) (xy 27.344115 40.939999)
-				(xy 27.342914 40.932415) (xy 27.289408 40.767744) (xy 27.210804 40.613475) (xy 27.109032 40.473397)
-				(xy 26.986602 40.350967) (xy 26.846524 40.249195) (xy 26.692257 40.170591) (xy 26.527589 40.117087)
-				(xy 26.527581 40.117085) (xy 26.52 40.115884) (xy 26.52 40.756988) (xy 26.462993 40.724075) (xy 26.335826 40.69)
-				(xy 26.204174 40.69) (xy 26.077007 40.724075) (xy 26.02 40.756988) (xy 26.02 40.115884) (xy 26.019999 40.115884)
-				(xy 26.012418 40.117085) (xy 26.01241 40.117087) (xy 25.847742 40.170591) (xy 25.693475 40.249195)
-				(xy 25.553397 40.350967) (xy 25.430967 40.473397) (xy 25.329195 40.613475) (xy 25.250591 40.767744)
-				(xy 25.197085 40.932415) (xy 25.195884 40.939999) (xy 24.751353 40.939999) (xy 24.740131 40.883587)
-				(xy 24.74013 40.88358) (xy 24.660941 40.692402) (xy 24.545977 40.520345) (xy 24.545975 40.520342)
-				(xy 24.399657 40.374024) (xy 24.313626 40.316541) (xy 24.227598 40.259059) (xy 24.203784 40.249195)
+				(xy 24.399658 42.005974) (xy 24.414284 41.991349) (xy 24.545974 41.859658) (xy 24.545975 41.859657)
+				(xy 24.545977 41.859655) (xy 24.660941 41.687598) (xy 24.74013 41.49642) (xy 24.7805 41.293465)
+				(xy 24.7805 41.103428) (xy 25.17 41.103428) (xy 25.17 41.276571) (xy 25.197085 41.447584) (xy 25.250592 41.612259)
+				(xy 25.329196 41.766525) (xy 25.333709 41.772736) (xy 25.333709 41.772737) (xy 25.787037 41.319409)
+				(xy 25.804075 41.382993) (xy 25.869901 41.497007) (xy 25.962993 41.590099) (xy 26.077007 41.655925)
+				(xy 26.140589 41.672962) (xy 25.687261 42.126289) (xy 25.687262 42.12629) (xy 25.693471 42.130801)
+				(xy 25.847742 42.209408) (xy 26.012415 42.262914) (xy 26.183429 42.29) (xy 26.356571 42.29) (xy 26.527584 42.262914)
+				(xy 26.692257 42.209408) (xy 26.846525 42.130803) (xy 26.852736 42.126289) (xy 26.852737 42.126289)
+				(xy 26.39941 41.672962) (xy 26.462993 41.655925) (xy 26.577007 41.590099) (xy 26.670099 41.497007)
+				(xy 26.735925 41.382993) (xy 26.752962 41.31941) (xy 27.206289 41.772737) (xy 27.206289 41.772736)
+				(xy 27.210803 41.766525) (xy 27.289408 41.612257) (xy 27.342914 41.447584) (xy 27.37 41.276571)
+				(xy 27.37 41.103428) (xy 27.342914 40.932415) (xy 27.289408 40.767742) (xy 27.210801 40.613471)
+				(xy 27.20629 40.607262) (xy 27.206289 40.607261) (xy 26.752962 41.060589) (xy 26.735925 40.997007)
+				(xy 26.670099 40.882993) (xy 26.577007 40.789901) (xy 26.462993 40.724075) (xy 26.399409 40.707037)
+				(xy 26.852737 40.253709) (xy 26.846525 40.249196) (xy 26.692259 40.170592) (xy 26.527584 40.117085)
+				(xy 26.356571 40.09) (xy 26.183429 40.09) (xy 26.012415 40.117085) (xy 25.84774 40.170592) (xy 25.69348 40.249193)
+				(xy 25.693463 40.249203) (xy 25.687261 40.253708) (xy 25.687261 40.253709) (xy 26.14059 40.707037)
+				(xy 26.077007 40.724075) (xy 25.962993 40.789901) (xy 25.869901 40.882993) (xy 25.804075 40.997007)
+				(xy 25.787037 41.06059) (xy 25.333709 40.607261) (xy 25.333708 40.607261) (xy 25.329203 40.613463)
+				(xy 25.329193 40.61348) (xy 25.250592 40.76774) (xy 25.197085 40.932415) (xy 25.17 41.103428) (xy 24.7805 41.103428)
+				(xy 24.7805 41.086535) (xy 24.74013 40.88358) (xy 24.660941 40.692402) (xy 24.545977 40.520345)
+				(xy 24.545975 40.520342) (xy 24.399657 40.374024) (xy 24.313626 40.316541) (xy 24.227598 40.259059)
 				(xy 24.03642 40.17987) (xy 24.036412 40.179868) (xy 23.833469 40.1395) (xy 23.833465 40.1395) (xy 23.626535 40.1395)
 				(xy 23.62653 40.1395) (xy 23.423587 40.179868) (xy 23.423579 40.17987) (xy 23.232403 40.259058)
 				(xy 23.060342 40.374024) (xy 22.914024 40.520342) (xy 22.799058 40.692403) (xy 22.71987 40.883579)
@@ -27167,12 +29610,12 @@
 				(xy 41.378001 35.266733) (xy 41.348098 35.27912) (xy 41.327951 35.284518) (xy 41.304606 35.290774)
 				(xy 41.272513 35.295) (xy 41.227489 35.295) (xy 41.195393 35.290774) (xy 41.151899 35.279119) (xy 41.121994 35.266732)
 				(xy 41.083001 35.244219) (xy 41.057321 35.224513) (xy 41.025485 35.192677) (xy 41.005779 35.166997)
-				(xy 41.004446 35.164688) (xy 40.983265 35.128003) (xy 40.970878 35.098095) (xy 40.959225 35.054603)
-				(xy 40.959315 35.050793) (xy 40.957529 35.047427) (xy 40.955 35.022511) (xy 40.955 34.977487) (xy 40.959225 34.945395)
-				(xy 40.970879 34.9019) (xy 40.983266 34.871994) (xy 41.005779 34.832998) (xy 41.00903 34.828762)
-				(xy 41.009655 34.826725) (xy 41.012329 34.824462) (xy 41.02548 34.807324) (xy 41.057325 34.775479)
-				(xy 41.082994 34.755781) (xy 41.122004 34.733259) (xy 41.151895 34.720879) (xy 41.195396 34.709223)
-				(xy 41.227483 34.705) (xy 41.272517 34.705)
+				(xy 40.983266 35.128004) (xy 40.970878 35.098095) (xy 40.959225 35.054603) (xy 40.959315 35.050793)
+				(xy 40.957529 35.047427) (xy 40.955 35.022511) (xy 40.955 34.977487) (xy 40.959225 34.945395) (xy 40.970879 34.9019)
+				(xy 40.983266 34.871994) (xy 41.005779 34.832998) (xy 41.00903 34.828762) (xy 41.009655 34.826725)
+				(xy 41.012329 34.824462) (xy 41.02548 34.807324) (xy 41.057325 34.775479) (xy 41.082994 34.755781)
+				(xy 41.122004 34.733259) (xy 41.151895 34.720879) (xy 41.195396 34.709223) (xy 41.227483 34.705)
+				(xy 41.272517 34.705)
 			)
 		)
 		(filled_polygon
@@ -27187,12 +29630,12 @@
 				(xy 43.878001 35.266733) (xy 43.848098 35.27912) (xy 43.827951 35.284518) (xy 43.804606 35.290774)
 				(xy 43.772513 35.295) (xy 43.727489 35.295) (xy 43.695393 35.290774) (xy 43.651899 35.279119) (xy 43.621994 35.266732)
 				(xy 43.583001 35.244219) (xy 43.557321 35.224513) (xy 43.525485 35.192677) (xy 43.505779 35.166997)
-				(xy 43.504446 35.164688) (xy 43.483265 35.128003) (xy 43.470878 35.098095) (xy 43.459225 35.054603)
-				(xy 43.459315 35.050793) (xy 43.457529 35.047427) (xy 43.455 35.022511) (xy 43.455 34.977487) (xy 43.459225 34.945395)
-				(xy 43.470879 34.9019) (xy 43.483266 34.871994) (xy 43.505779 34.832998) (xy 43.50903 34.828762)
-				(xy 43.509655 34.826725) (xy 43.512329 34.824462) (xy 43.52548 34.807324) (xy 43.557325 34.775479)
-				(xy 43.582994 34.755781) (xy 43.622004 34.733259) (xy 43.651895 34.720879) (xy 43.695396 34.709223)
-				(xy 43.727483 34.705) (xy 43.772517 34.705)
+				(xy 43.483266 35.128004) (xy 43.470878 35.098095) (xy 43.459225 35.054603) (xy 43.459315 35.050793)
+				(xy 43.457529 35.047427) (xy 43.455 35.022511) (xy 43.455 34.977487) (xy 43.459225 34.945395) (xy 43.470879 34.9019)
+				(xy 43.483266 34.871994) (xy 43.505779 34.832998) (xy 43.50903 34.828762) (xy 43.509655 34.826725)
+				(xy 43.512329 34.824462) (xy 43.52548 34.807324) (xy 43.557325 34.775479) (xy 43.582994 34.755781)
+				(xy 43.622004 34.733259) (xy 43.651895 34.720879) (xy 43.695396 34.709223) (xy 43.727483 34.705)
+				(xy 43.772517 34.705)
 			)
 		)
 		(filled_polygon
@@ -27207,12 +29650,12 @@
 				(xy 46.378001 35.266733) (xy 46.348098 35.27912) (xy 46.327951 35.284518) (xy 46.304606 35.290774)
 				(xy 46.272513 35.295) (xy 46.227489 35.295) (xy 46.195393 35.290774) (xy 46.151899 35.279119) (xy 46.121994 35.266732)
 				(xy 46.083001 35.244219) (xy 46.057321 35.224513) (xy 46.025485 35.192677) (xy 46.005779 35.166997)
-				(xy 46.004446 35.164688) (xy 45.983265 35.128003) (xy 45.970878 35.098095) (xy 45.959225 35.054603)
-				(xy 45.959315 35.050793) (xy 45.957529 35.047427) (xy 45.955 35.022511) (xy 45.955 34.977487) (xy 45.959225 34.945395)
-				(xy 45.970879 34.9019) (xy 45.983266 34.871994) (xy 46.005779 34.832998) (xy 46.00903 34.828762)
-				(xy 46.009655 34.826725) (xy 46.012329 34.824462) (xy 46.02548 34.807324) (xy 46.057325 34.775479)
-				(xy 46.082994 34.755781) (xy 46.122004 34.733259) (xy 46.151895 34.720879) (xy 46.195396 34.709223)
-				(xy 46.227483 34.705) (xy 46.272517 34.705)
+				(xy 45.983266 35.128004) (xy 45.970878 35.098095) (xy 45.959225 35.054603) (xy 45.959315 35.050793)
+				(xy 45.957529 35.047427) (xy 45.955 35.022511) (xy 45.955 34.977487) (xy 45.959225 34.945395) (xy 45.970879 34.9019)
+				(xy 45.983266 34.871994) (xy 46.005779 34.832998) (xy 46.00903 34.828762) (xy 46.009655 34.826725)
+				(xy 46.012329 34.824462) (xy 46.02548 34.807324) (xy 46.057325 34.775479) (xy 46.082994 34.755781)
+				(xy 46.122004 34.733259) (xy 46.151895 34.720879) (xy 46.195396 34.709223) (xy 46.227483 34.705)
+				(xy 46.272517 34.705)
 			)
 		)
 		(filled_polygon
@@ -27227,12 +29670,12 @@
 				(xy 48.878001 35.266733) (xy 48.848098 35.27912) (xy 48.827951 35.284518) (xy 48.804606 35.290774)
 				(xy 48.772513 35.295) (xy 48.727489 35.295) (xy 48.695393 35.290774) (xy 48.651899 35.279119) (xy 48.621994 35.266732)
 				(xy 48.583001 35.244219) (xy 48.557321 35.224513) (xy 48.525485 35.192677) (xy 48.505779 35.166997)
-				(xy 48.504446 35.164688) (xy 48.483265 35.128003) (xy 48.470878 35.098095) (xy 48.459225 35.054603)
-				(xy 48.459315 35.050793) (xy 48.457529 35.047427) (xy 48.455 35.022511) (xy 48.455 34.977487) (xy 48.459225 34.945395)
-				(xy 48.470879 34.9019) (xy 48.483266 34.871994) (xy 48.505779 34.832998) (xy 48.50903 34.828762)
-				(xy 48.509655 34.826725) (xy 48.512329 34.824462) (xy 48.52548 34.807324) (xy 48.557325 34.775479)
-				(xy 48.582994 34.755781) (xy 48.622004 34.733259) (xy 48.651895 34.720879) (xy 48.695396 34.709223)
-				(xy 48.727483 34.705) (xy 48.772517 34.705)
+				(xy 48.483266 35.128004) (xy 48.470878 35.098095) (xy 48.459225 35.054603) (xy 48.459315 35.050793)
+				(xy 48.457529 35.047427) (xy 48.455 35.022511) (xy 48.455 34.977487) (xy 48.459225 34.945395) (xy 48.470879 34.9019)
+				(xy 48.483266 34.871994) (xy 48.505779 34.832998) (xy 48.50903 34.828762) (xy 48.509655 34.826725)
+				(xy 48.512329 34.824462) (xy 48.52548 34.807324) (xy 48.557325 34.775479) (xy 48.582994 34.755781)
+				(xy 48.622004 34.733259) (xy 48.651895 34.720879) (xy 48.695396 34.709223) (xy 48.727483 34.705)
+				(xy 48.772517 34.705)
 			)
 		)
 		(filled_polygon
@@ -27247,12 +29690,12 @@
 				(xy 51.378001 35.266733) (xy 51.348098 35.27912) (xy 51.327951 35.284518) (xy 51.304606 35.290774)
 				(xy 51.272513 35.295) (xy 51.227489 35.295) (xy 51.195393 35.290774) (xy 51.151899 35.279119) (xy 51.121994 35.266732)
 				(xy 51.083001 35.244219) (xy 51.057321 35.224513) (xy 51.025485 35.192677) (xy 51.005779 35.166997)
-				(xy 51.004446 35.164688) (xy 50.983265 35.128003) (xy 50.970878 35.098095) (xy 50.959225 35.054603)
-				(xy 50.959315 35.050793) (xy 50.957529 35.047427) (xy 50.955 35.022511) (xy 50.955 34.977487) (xy 50.959225 34.945395)
-				(xy 50.970879 34.9019) (xy 50.983266 34.871994) (xy 51.005779 34.832998) (xy 51.00903 34.828762)
-				(xy 51.009655 34.826725) (xy 51.012329 34.824462) (xy 51.02548 34.807324) (xy 51.057325 34.775479)
-				(xy 51.082994 34.755781) (xy 51.122004 34.733259) (xy 51.151895 34.720879) (xy 51.195396 34.709223)
-				(xy 51.227483 34.705) (xy 51.272517 34.705)
+				(xy 50.983266 35.128004) (xy 50.970878 35.098095) (xy 50.959225 35.054603) (xy 50.959315 35.050793)
+				(xy 50.957529 35.047427) (xy 50.955 35.022511) (xy 50.955 34.977487) (xy 50.959225 34.945395) (xy 50.970879 34.9019)
+				(xy 50.983266 34.871994) (xy 51.005779 34.832998) (xy 51.00903 34.828762) (xy 51.009655 34.826725)
+				(xy 51.012329 34.824462) (xy 51.02548 34.807324) (xy 51.057325 34.775479) (xy 51.082994 34.755781)
+				(xy 51.122004 34.733259) (xy 51.151895 34.720879) (xy 51.195396 34.709223) (xy 51.227483 34.705)
+				(xy 51.272517 34.705)
 			)
 		)
 		(filled_polygon
@@ -27267,12 +29710,12 @@
 				(xy 53.878001 35.266733) (xy 53.848098 35.27912) (xy 53.827951 35.284518) (xy 53.804606 35.290774)
 				(xy 53.772513 35.295) (xy 53.727489 35.295) (xy 53.695393 35.290774) (xy 53.651899 35.279119) (xy 53.621994 35.266732)
 				(xy 53.583001 35.244219) (xy 53.557321 35.224513) (xy 53.525485 35.192677) (xy 53.505779 35.166997)
-				(xy 53.504446 35.164688) (xy 53.483265 35.128003) (xy 53.470878 35.098095) (xy 53.459225 35.054603)
-				(xy 53.459315 35.050793) (xy 53.457529 35.047427) (xy 53.455 35.022511) (xy 53.455 34.977487) (xy 53.459225 34.945395)
-				(xy 53.470879 34.9019) (xy 53.483266 34.871994) (xy 53.505779 34.832998) (xy 53.50903 34.828762)
-				(xy 53.509655 34.826725) (xy 53.512329 34.824462) (xy 53.52548 34.807324) (xy 53.557325 34.775479)
-				(xy 53.582994 34.755781) (xy 53.622004 34.733259) (xy 53.651895 34.720879) (xy 53.695396 34.709223)
-				(xy 53.727483 34.705) (xy 53.772517 34.705)
+				(xy 53.483266 35.128004) (xy 53.470878 35.098095) (xy 53.459225 35.054603) (xy 53.459315 35.050793)
+				(xy 53.457529 35.047427) (xy 53.455 35.022511) (xy 53.455 34.977487) (xy 53.459225 34.945395) (xy 53.470879 34.9019)
+				(xy 53.483266 34.871994) (xy 53.505779 34.832998) (xy 53.50903 34.828762) (xy 53.509655 34.826725)
+				(xy 53.512329 34.824462) (xy 53.52548 34.807324) (xy 53.557325 34.775479) (xy 53.582994 34.755781)
+				(xy 53.622004 34.733259) (xy 53.651895 34.720879) (xy 53.695396 34.709223) (xy 53.727483 34.705)
+				(xy 53.772517 34.705)
 			)
 		)
 		(filled_polygon
@@ -27287,12 +29730,12 @@
 				(xy 56.378001 35.266733) (xy 56.348098 35.27912) (xy 56.327951 35.284518) (xy 56.304606 35.290774)
 				(xy 56.272513 35.295) (xy 56.227489 35.295) (xy 56.195393 35.290774) (xy 56.151899 35.279119) (xy 56.121994 35.266732)
 				(xy 56.083001 35.244219) (xy 56.057321 35.224513) (xy 56.025485 35.192677) (xy 56.005779 35.166997)
-				(xy 56.004446 35.164688) (xy 55.983265 35.128003) (xy 55.970878 35.098095) (xy 55.959225 35.054603)
-				(xy 55.959315 35.050793) (xy 55.957529 35.047427) (xy 55.955 35.022511) (xy 55.955 34.977487) (xy 55.959225 34.945395)
-				(xy 55.970879 34.9019) (xy 55.983266 34.871994) (xy 56.005779 34.832998) (xy 56.00903 34.828762)
-				(xy 56.009655 34.826725) (xy 56.012329 34.824462) (xy 56.02548 34.807324) (xy 56.057325 34.775479)
-				(xy 56.082994 34.755781) (xy 56.122004 34.733259) (xy 56.151895 34.720879) (xy 56.195396 34.709223)
-				(xy 56.227483 34.705) (xy 56.272517 34.705)
+				(xy 55.983266 35.128004) (xy 55.970878 35.098095) (xy 55.959225 35.054603) (xy 55.959315 35.050793)
+				(xy 55.957529 35.047427) (xy 55.955 35.022511) (xy 55.955 34.977487) (xy 55.959225 34.945395) (xy 55.970879 34.9019)
+				(xy 55.983266 34.871994) (xy 56.005779 34.832998) (xy 56.00903 34.828762) (xy 56.009655 34.826725)
+				(xy 56.012329 34.824462) (xy 56.02548 34.807324) (xy 56.057325 34.775479) (xy 56.082994 34.755781)
+				(xy 56.122004 34.733259) (xy 56.151895 34.720879) (xy 56.195396 34.709223) (xy 56.227483 34.705)
+				(xy 56.272517 34.705)
 			)
 		)
 		(filled_polygon
@@ -27307,12 +29750,12 @@
 				(xy 58.878001 35.266733) (xy 58.848098 35.27912) (xy 58.827951 35.284518) (xy 58.804606 35.290774)
 				(xy 58.772513 35.295) (xy 58.727489 35.295) (xy 58.695393 35.290774) (xy 58.651899 35.279119) (xy 58.621994 35.266732)
 				(xy 58.583001 35.244219) (xy 58.557321 35.224513) (xy 58.525485 35.192677) (xy 58.505779 35.166997)
-				(xy 58.504446 35.164688) (xy 58.483265 35.128003) (xy 58.470878 35.098095) (xy 58.459225 35.054603)
-				(xy 58.459315 35.050793) (xy 58.457529 35.047427) (xy 58.455 35.022511) (xy 58.455 34.977487) (xy 58.459225 34.945395)
-				(xy 58.470879 34.9019) (xy 58.483266 34.871994) (xy 58.505779 34.832998) (xy 58.50903 34.828762)
-				(xy 58.509655 34.826725) (xy 58.512329 34.824462) (xy 58.52548 34.807324) (xy 58.557325 34.775479)
-				(xy 58.582994 34.755781) (xy 58.622004 34.733259) (xy 58.651895 34.720879) (xy 58.695396 34.709223)
-				(xy 58.727483 34.705) (xy 58.772517 34.705)
+				(xy 58.483266 35.128004) (xy 58.470878 35.098095) (xy 58.459225 35.054603) (xy 58.459315 35.050793)
+				(xy 58.457529 35.047427) (xy 58.455 35.022511) (xy 58.455 34.977487) (xy 58.459225 34.945395) (xy 58.470879 34.9019)
+				(xy 58.483266 34.871994) (xy 58.505779 34.832998) (xy 58.50903 34.828762) (xy 58.509655 34.826725)
+				(xy 58.512329 34.824462) (xy 58.52548 34.807324) (xy 58.557325 34.775479) (xy 58.582994 34.755781)
+				(xy 58.622004 34.733259) (xy 58.651895 34.720879) (xy 58.695396 34.709223) (xy 58.727483 34.705)
+				(xy 58.772517 34.705)
 			)
 		)
 		(filled_polygon
@@ -27327,12 +29770,12 @@
 				(xy 61.378001 35.266733) (xy 61.348098 35.27912) (xy 61.327951 35.284518) (xy 61.304606 35.290774)
 				(xy 61.272513 35.295) (xy 61.227489 35.295) (xy 61.195393 35.290774) (xy 61.151899 35.279119) (xy 61.121994 35.266732)
 				(xy 61.083001 35.244219) (xy 61.057321 35.224513) (xy 61.025485 35.192677) (xy 61.005779 35.166997)
-				(xy 61.004446 35.164688) (xy 60.983265 35.128003) (xy 60.970878 35.098095) (xy 60.959225 35.054603)
-				(xy 60.959315 35.050793) (xy 60.957529 35.047427) (xy 60.955 35.022511) (xy 60.955 34.977487) (xy 60.959225 34.945395)
-				(xy 60.970879 34.9019) (xy 60.983266 34.871994) (xy 61.005779 34.832998) (xy 61.00903 34.828762)
-				(xy 61.009655 34.826725) (xy 61.012329 34.824462) (xy 61.02548 34.807324) (xy 61.057325 34.775479)
-				(xy 61.082994 34.755781) (xy 61.122004 34.733259) (xy 61.151895 34.720879) (xy 61.195396 34.709223)
-				(xy 61.227483 34.705) (xy 61.272517 34.705)
+				(xy 60.983266 35.128004) (xy 60.970878 35.098095) (xy 60.959225 35.054603) (xy 60.959315 35.050793)
+				(xy 60.957529 35.047427) (xy 60.955 35.022511) (xy 60.955 34.977487) (xy 60.959225 34.945395) (xy 60.970879 34.9019)
+				(xy 60.983266 34.871994) (xy 61.005779 34.832998) (xy 61.00903 34.828762) (xy 61.009655 34.826725)
+				(xy 61.012329 34.824462) (xy 61.02548 34.807324) (xy 61.057325 34.775479) (xy 61.082994 34.755781)
+				(xy 61.122004 34.733259) (xy 61.151895 34.720879) (xy 61.195396 34.709223) (xy 61.227483 34.705)
+				(xy 61.272517 34.705)
 			)
 		)
 		(filled_polygon
@@ -29557,208 +32000,216 @@
 				(xy 22.656596 36.367695) (xy 22.710109 36.532394) (xy 22.710157 36.532539) (xy 22.71034 36.532864)
 				(xy 22.788768 36.686788) (xy 22.890586 36.826928) (xy 23.013072 36.949414) (xy 23.153212 37.051232)
 				(xy 23.307555 37.129873) (xy 23.472299 37.183402) (xy 23.557844 37.196951) (xy 23.643385 37.2105)
-				(xy 23.816613 37.2105) (xy 23.816615 37.2105) (xy 23.885047 37.19966) (xy 23.987701 37.183402) (xy 24.152445 37.129873)
-				(xy 24.306788 37.051232) (xy 24.446928 36.949414) (xy 24.569414 36.826928) (xy 24.671232 36.686788)
-				(xy 24.749873 36.532445) (xy 24.803402 36.367701) (xy 24.803401 36.367701) (xy 24.803403 36.367698)
-				(xy 24.804623 36.36) (xy 24.942767 36.36) (xy 24.95324 36.42612) (xy 25.018902 36.628212) (xy 25.018903 36.628215)
-				(xy 25.018904 36.628216) (xy 25.115378 36.817555) (xy 25.240278 36.989465) (xy 25.390534 37.139721)
-				(xy 25.562444 37.264621) (xy 25.751783 37.361095) (xy 25.953876 37.426758) (xy 25.986937 37.431994)
-				(xy 26.019997 37.437231) (xy 26.019999 37.437231) (xy 26.02 37.437231) (xy 26.02 36.56293) (xy 26.023368 36.554798)
-				(xy 26.0315 36.55143) (xy 26.037249 36.55297) (xy 26.077007 36.575925) (xy 26.204174 36.61) (xy 26.335826 36.61)
-				(xy 26.462993 36.575925) (xy 26.50275 36.55297) (xy 26.511476 36.551822) (xy 26.518459 36.55718)
-				(xy 26.52 36.56293) (xy 26.52 37.437231) (xy 26.58128 37.427525) (xy 31.9495 37.427525) (xy 31.9495 37.572474)
-				(xy 31.950605 37.576598) (xy 31.950605 37.576599) (xy 31.987013 37.712477) (xy 31.987017 37.712487)
-				(xy 32.021458 37.772141) (xy 32.043654 37.810586) (xy 32.059491 37.838015) (xy 32.161985 37.940509)
-				(xy 32.287515 38.012984) (xy 32.427525 38.0505) (xy 32.572475 38.0505) (xy 32.712485 38.012984)
-				(xy 32.838015 37.940509) (xy 32.940509 37.838015) (xy 33.012984 37.712485) (xy 33.0505 37.572475)
-				(xy 33.0505 37.427525) (xy 34.4495 37.427525) (xy 34.4495 37.572474) (xy 34.450605 37.576598) (xy 34.450605 37.576599)
-				(xy 34.487013 37.712477) (xy 34.487017 37.712487) (xy 34.521458 37.772141) (xy 34.543654 37.810586)
-				(xy 34.559491 37.838015) (xy 34.661985 37.940509) (xy 34.787515 38.012984) (xy 34.927525 38.0505)
-				(xy 35.072475 38.0505) (xy 35.212485 38.012984) (xy 35.338015 37.940509) (xy 35.440509 37.838015)
-				(xy 35.512984 37.712485) (xy 35.5505 37.572475) (xy 35.5505 37.427525) (xy 39.4495 37.427525) (xy 39.4495 37.572474)
-				(xy 39.450605 37.576598) (xy 39.450605 37.576599) (xy 39.487013 37.712477) (xy 39.487017 37.712487)
-				(xy 39.521458 37.772141) (xy 39.543654 37.810586) (xy 39.559491 37.838015) (xy 39.661985 37.940509)
-				(xy 39.787515 38.012984) (xy 39.927525 38.0505) (xy 40.072475 38.0505) (xy 40.212485 38.012984)
-				(xy 40.338015 37.940509) (xy 40.440509 37.838015) (xy 40.512984 37.712485) (xy 40.5505 37.572475)
-				(xy 40.5505 37.427525) (xy 41.9495 37.427525) (xy 41.9495 37.572474) (xy 41.950605 37.576598) (xy 41.950605 37.576599)
-				(xy 41.987013 37.712477) (xy 41.987017 37.712487) (xy 42.021458 37.772141) (xy 42.043654 37.810586)
-				(xy 42.059491 37.838015) (xy 42.161985 37.940509) (xy 42.287515 38.012984) (xy 42.427525 38.0505)
-				(xy 42.572475 38.0505) (xy 42.712485 38.012984) (xy 42.838015 37.940509) (xy 42.940509 37.838015)
-				(xy 43.012984 37.712485) (xy 43.0505 37.572475) (xy 43.0505 37.427525) (xy 44.4495 37.427525) (xy 44.4495 37.572474)
-				(xy 44.450605 37.576598) (xy 44.450605 37.576599) (xy 44.487013 37.712477) (xy 44.487017 37.712487)
-				(xy 44.521458 37.772141) (xy 44.543654 37.810586) (xy 44.559491 37.838015) (xy 44.661985 37.940509)
-				(xy 44.787515 38.012984) (xy 44.927525 38.0505) (xy 45.072475 38.0505) (xy 45.212485 38.012984)
-				(xy 45.338015 37.940509) (xy 45.440509 37.838015) (xy 45.512984 37.712485) (xy 45.5505 37.572475)
-				(xy 45.5505 37.427525) (xy 46.9495 37.427525) (xy 46.9495 37.572474) (xy 46.950605 37.576598) (xy 46.950605 37.576599)
-				(xy 46.987013 37.712477) (xy 46.987017 37.712487) (xy 47.021458 37.772141) (xy 47.043654 37.810586)
-				(xy 47.059491 37.838015) (xy 47.161985 37.940509) (xy 47.287515 38.012984) (xy 47.427525 38.0505)
-				(xy 47.572475 38.0505) (xy 47.712485 38.012984) (xy 47.838015 37.940509) (xy 47.940509 37.838015)
-				(xy 48.012984 37.712485) (xy 48.0505 37.572475) (xy 48.0505 37.427525) (xy 49.4495 37.427525) (xy 49.4495 37.572474)
-				(xy 49.450605 37.576598) (xy 49.450605 37.576599) (xy 49.487013 37.712477) (xy 49.487017 37.712487)
-				(xy 49.521458 37.772141) (xy 49.543654 37.810586) (xy 49.559491 37.838015) (xy 49.661985 37.940509)
-				(xy 49.787515 38.012984) (xy 49.927525 38.0505) (xy 50.072475 38.0505) (xy 50.212485 38.012984)
-				(xy 50.338015 37.940509) (xy 50.440509 37.838015) (xy 50.512984 37.712485) (xy 50.5505 37.572475)
-				(xy 50.5505 37.427525) (xy 51.9495 37.427525) (xy 51.9495 37.572474) (xy 51.950605 37.576598) (xy 51.950605 37.576599)
-				(xy 51.987013 37.712477) (xy 51.987017 37.712487) (xy 52.021458 37.772141) (xy 52.043654 37.810586)
-				(xy 52.059491 37.838015) (xy 52.161985 37.940509) (xy 52.287515 38.012984) (xy 52.427525 38.0505)
-				(xy 52.572475 38.0505) (xy 52.712485 38.012984) (xy 52.838015 37.940509) (xy 52.940509 37.838015)
-				(xy 53.012984 37.712485) (xy 53.0505 37.572475) (xy 53.0505 37.427525) (xy 54.4495 37.427525) (xy 54.4495 37.572474)
-				(xy 54.450605 37.576598) (xy 54.450605 37.576599) (xy 54.487013 37.712477) (xy 54.487017 37.712487)
-				(xy 54.521458 37.772141) (xy 54.543654 37.810586) (xy 54.559491 37.838015) (xy 54.661985 37.940509)
-				(xy 54.787515 38.012984) (xy 54.927525 38.0505) (xy 55.072475 38.0505) (xy 55.212485 38.012984)
-				(xy 55.338015 37.940509) (xy 55.440509 37.838015) (xy 55.512984 37.712485) (xy 55.5505 37.572475)
-				(xy 55.5505 37.427525) (xy 56.9495 37.427525) (xy 56.9495 37.572474) (xy 56.950605 37.576598) (xy 56.950605 37.576599)
-				(xy 56.987013 37.712477) (xy 56.987017 37.712487) (xy 57.021458 37.772141) (xy 57.043654 37.810586)
-				(xy 57.059491 37.838015) (xy 57.161985 37.940509) (xy 57.287515 38.012984) (xy 57.427525 38.0505)
-				(xy 57.572475 38.0505) (xy 57.712485 38.012984) (xy 57.838015 37.940509) (xy 57.940509 37.838015)
-				(xy 58.012984 37.712485) (xy 58.0505 37.572475) (xy 58.0505 37.427525) (xy 59.4495 37.427525) (xy 59.4495 37.572474)
-				(xy 59.450605 37.576598) (xy 59.450605 37.576599) (xy 59.487013 37.712477) (xy 59.487017 37.712487)
-				(xy 59.521458 37.772141) (xy 59.543654 37.810586) (xy 59.559491 37.838015) (xy 59.661985 37.940509)
-				(xy 59.787515 38.012984) (xy 59.927525 38.0505) (xy 60.072475 38.0505) (xy 60.212485 38.012984)
-				(xy 60.338015 37.940509) (xy 60.440509 37.838015) (xy 60.512984 37.712485) (xy 60.5505 37.572475)
-				(xy 60.5505 37.427525) (xy 60.512984 37.287515) (xy 60.440509 37.161985) (xy 60.338015 37.059491)
-				(xy 60.338014 37.05949) (xy 60.338013 37.059489) (xy 60.219138 36.990857) (xy 60.217148 36.988264)
-				(xy 60.072475 36.9495) (xy 59.927525 36.9495) (xy 59.787521 36.987013) (xy 59.787511 36.987017)
-				(xy 59.661985 37.059489) (xy 59.559489 37.161985) (xy 59.487017 37.287511) (xy 59.487013 37.287521)
-				(xy 59.4673 37.361095) (xy 59.4495 37.427525) (xy 58.0505 37.427525) (xy 58.012984 37.287515) (xy 57.940509 37.161985)
-				(xy 57.838015 37.059491) (xy 57.838014 37.05949) (xy 57.838013 37.059489) (xy 57.719138 36.990857)
-				(xy 57.717148 36.988264) (xy 57.572475 36.9495) (xy 57.427525 36.9495) (xy 57.287521 36.987013)
-				(xy 57.287511 36.987017) (xy 57.161985 37.059489) (xy 57.059489 37.161985) (xy 56.987017 37.287511)
-				(xy 56.987013 37.287521) (xy 56.9673 37.361095) (xy 56.9495 37.427525) (xy 55.5505 37.427525) (xy 55.512984 37.287515)
-				(xy 55.440509 37.161985) (xy 55.338015 37.059491) (xy 55.338014 37.05949) (xy 55.338013 37.059489)
-				(xy 55.219138 36.990857) (xy 55.217148 36.988264) (xy 55.072475 36.9495) (xy 54.927525 36.9495)
-				(xy 54.787521 36.987013) (xy 54.787511 36.987017) (xy 54.661985 37.059489) (xy 54.559489 37.161985)
-				(xy 54.487017 37.287511) (xy 54.487013 37.287521) (xy 54.4673 37.361095) (xy 54.4495 37.427525)
-				(xy 53.0505 37.427525) (xy 53.012984 37.287515) (xy 52.940509 37.161985) (xy 52.838015 37.059491)
-				(xy 52.838014 37.05949) (xy 52.838013 37.059489) (xy 52.719138 36.990857) (xy 52.717148 36.988264)
-				(xy 52.572475 36.9495) (xy 52.427525 36.9495) (xy 52.287521 36.987013) (xy 52.287511 36.987017)
-				(xy 52.161985 37.059489) (xy 52.059489 37.161985) (xy 51.987017 37.287511) (xy 51.987013 37.287521)
-				(xy 51.9673 37.361095) (xy 51.9495 37.427525) (xy 50.5505 37.427525) (xy 50.512984 37.287515) (xy 50.440509 37.161985)
-				(xy 50.338015 37.059491) (xy 50.338014 37.05949) (xy 50.338013 37.059489) (xy 50.219138 36.990857)
-				(xy 50.217148 36.988264) (xy 50.072475 36.9495) (xy 49.927525 36.9495) (xy 49.787521 36.987013)
-				(xy 49.787511 36.987017) (xy 49.661985 37.059489) (xy 49.559489 37.161985) (xy 49.487017 37.287511)
-				(xy 49.487013 37.287521) (xy 49.4673 37.361095) (xy 49.4495 37.427525) (xy 48.0505 37.427525) (xy 48.012984 37.287515)
-				(xy 47.940509 37.161985) (xy 47.838015 37.059491) (xy 47.838014 37.05949) (xy 47.838013 37.059489)
-				(xy 47.719138 36.990857) (xy 47.717148 36.988264) (xy 47.572475 36.9495) (xy 47.427525 36.9495)
-				(xy 47.287521 36.987013) (xy 47.287511 36.987017) (xy 47.161985 37.059489) (xy 47.059489 37.161985)
-				(xy 46.987017 37.287511) (xy 46.987013 37.287521) (xy 46.9673 37.361095) (xy 46.9495 37.427525)
-				(xy 45.5505 37.427525) (xy 45.512984 37.287515) (xy 45.440509 37.161985) (xy 45.338015 37.059491)
-				(xy 45.338014 37.05949) (xy 45.338013 37.059489) (xy 45.219138 36.990857) (xy 45.217148 36.988264)
-				(xy 45.072475 36.9495) (xy 44.927525 36.9495) (xy 44.787521 36.987013) (xy 44.787511 36.987017)
-				(xy 44.661985 37.059489) (xy 44.559489 37.161985) (xy 44.487017 37.287511) (xy 44.487013 37.287521)
-				(xy 44.4673 37.361095) (xy 44.4495 37.427525) (xy 43.0505 37.427525) (xy 43.012984 37.287515) (xy 42.940509 37.161985)
-				(xy 42.838015 37.059491) (xy 42.838014 37.05949) (xy 42.838013 37.059489) (xy 42.719138 36.990857)
-				(xy 42.717148 36.988264) (xy 42.572475 36.9495) (xy 42.427525 36.9495) (xy 42.287521 36.987013)
-				(xy 42.287511 36.987017) (xy 42.161985 37.059489) (xy 42.059489 37.161985) (xy 41.987017 37.287511)
-				(xy 41.987013 37.287521) (xy 41.9673 37.361095) (xy 41.9495 37.427525) (xy 40.5505 37.427525) (xy 40.512984 37.287515)
-				(xy 40.440509 37.161985) (xy 40.338015 37.059491) (xy 40.338014 37.05949) (xy 40.338013 37.059489)
-				(xy 40.219138 36.990857) (xy 40.217148 36.988264) (xy 40.072475 36.9495) (xy 39.927525 36.9495)
-				(xy 39.787521 36.987013) (xy 39.787511 36.987017) (xy 39.661985 37.059489) (xy 39.559489 37.161985)
-				(xy 39.487017 37.287511) (xy 39.487013 37.287521) (xy 39.4673 37.361095) (xy 39.4495 37.427525)
-				(xy 35.5505 37.427525) (xy 35.512984 37.287515) (xy 35.440509 37.161985) (xy 35.338015 37.059491)
-				(xy 35.338014 37.05949) (xy 35.338013 37.059489) (xy 35.219138 36.990857) (xy 35.217148 36.988264)
-				(xy 35.072475 36.9495) (xy 34.927525 36.9495) (xy 34.787521 36.987013) (xy 34.787511 36.987017)
-				(xy 34.661985 37.059489) (xy 34.559489 37.161985) (xy 34.487017 37.287511) (xy 34.487013 37.287521)
-				(xy 34.4673 37.361095) (xy 34.4495 37.427525) (xy 33.0505 37.427525) (xy 33.012984 37.287515) (xy 32.940509 37.161985)
-				(xy 32.838015 37.059491) (xy 32.838014 37.05949) (xy 32.838013 37.059489) (xy 32.719138 36.990857)
-				(xy 32.717148 36.988264) (xy 32.572475 36.9495) (xy 32.427525 36.9495) (xy 32.287521 36.987013)
-				(xy 32.287511 36.987017) (xy 32.161985 37.059489) (xy 32.059489 37.161985) (xy 31.987017 37.287511)
-				(xy 31.987013 37.287521) (xy 31.9673 37.361095) (xy 31.9495 37.427525) (xy 26.58128 37.427525) (xy 26.586123 37.426758)
-				(xy 26.619748 37.415834) (xy 26.788216 37.361095) (xy 26.977555 37.264621) (xy 27.149465 37.139721)
-				(xy 27.299721 36.989465) (xy 27.424621 36.817555) (xy 27.521095 36.628216) (xy 27.586758 36.426123)
-				(xy 27.597231 36.36) (xy 26.72293 36.36) (xy 26.714798 36.356632) (xy 26.71143 36.3485) (xy 26.712971 36.34275)
-				(xy 26.735925 36.302993) (xy 26.77 36.175826) (xy 26.77 36.044174) (xy 26.735925 35.917007) (xy 26.71297 35.877249)
-				(xy 26.711822 35.868524) (xy 26.71718 35.861541) (xy 26.72293 35.86) (xy 27.59723 35.86) (xy 27.597231 35.86)
-				(xy 27.597231 35.859999) (xy 27.586758 35.793876) (xy 27.521095 35.591783) (xy 27.424621 35.402444)
-				(xy 27.299721 35.230534) (xy 27.149465 35.080278) (xy 26.977555 34.955378) (xy 26.976675 34.954929)
-				(xy 26.941524 34.937018) (xy 26.941521 34.937018) (xy 26.92289 34.927525) (xy 40.6995 34.927525)
-				(xy 40.6995 35.072475) (xy 40.737016 35.212485) (xy 40.809491 35.338015) (xy 40.911985 35.440509)
-				(xy 41.037515 35.512984) (xy 41.177525 35.5505) (xy 41.322475 35.5505) (xy 41.462485 35.512984)
-				(xy 41.588015 35.440509) (xy 41.690509 35.338015) (xy 41.762984 35.212485) (xy 41.8005 35.072475)
-				(xy 41.8005 34.927525) (xy 43.1995 34.927525) (xy 43.1995 35.072475) (xy 43.237016 35.212485) (xy 43.309491 35.338015)
-				(xy 43.411985 35.440509) (xy 43.537515 35.512984) (xy 43.677525 35.5505) (xy 43.822475 35.5505)
-				(xy 43.962485 35.512984) (xy 44.088015 35.440509) (xy 44.190509 35.338015) (xy 44.262984 35.212485)
-				(xy 44.3005 35.072475) (xy 44.3005 34.927525) (xy 45.6995 34.927525) (xy 45.6995 35.072475) (xy 45.737016 35.212485)
-				(xy 45.809491 35.338015) (xy 45.911985 35.440509) (xy 46.037515 35.512984) (xy 46.177525 35.5505)
-				(xy 46.322475 35.5505) (xy 46.462485 35.512984) (xy 46.588015 35.440509) (xy 46.690509 35.338015)
-				(xy 46.762984 35.212485) (xy 46.8005 35.072475) (xy 46.8005 34.927525) (xy 48.1995 34.927525) (xy 48.1995 35.072475)
-				(xy 48.237016 35.212485) (xy 48.309491 35.338015) (xy 48.411985 35.440509) (xy 48.537515 35.512984)
-				(xy 48.677525 35.5505) (xy 48.822475 35.5505) (xy 48.962485 35.512984) (xy 49.088015 35.440509)
-				(xy 49.190509 35.338015) (xy 49.262984 35.212485) (xy 49.3005 35.072475) (xy 49.3005 34.927525)
-				(xy 50.6995 34.927525) (xy 50.6995 35.072475) (xy 50.737016 35.212485) (xy 50.809491 35.338015)
-				(xy 50.911985 35.440509) (xy 51.037515 35.512984) (xy 51.177525 35.5505) (xy 51.322475 35.5505)
-				(xy 51.462485 35.512984) (xy 51.588015 35.440509) (xy 51.690509 35.338015) (xy 51.762984 35.212485)
-				(xy 51.8005 35.072475) (xy 51.8005 34.927525) (xy 53.1995 34.927525) (xy 53.1995 35.072475) (xy 53.237016 35.212485)
-				(xy 53.309491 35.338015) (xy 53.411985 35.440509) (xy 53.537515 35.512984) (xy 53.677525 35.5505)
-				(xy 53.822475 35.5505) (xy 53.962485 35.512984) (xy 54.088015 35.440509) (xy 54.190509 35.338015)
-				(xy 54.262984 35.212485) (xy 54.3005 35.072475) (xy 54.3005 34.927525) (xy 55.6995 34.927525) (xy 55.6995 35.072475)
-				(xy 55.737016 35.212485) (xy 55.809491 35.338015) (xy 55.911985 35.440509) (xy 56.037515 35.512984)
-				(xy 56.177525 35.5505) (xy 56.322475 35.5505) (xy 56.462485 35.512984) (xy 56.588015 35.440509)
-				(xy 56.690509 35.338015) (xy 56.762984 35.212485) (xy 56.8005 35.072475) (xy 56.8005 34.927525)
-				(xy 58.1995 34.927525) (xy 58.1995 35.072475) (xy 58.237016 35.212485) (xy 58.309491 35.338015)
-				(xy 58.411985 35.440509) (xy 58.537515 35.512984) (xy 58.677525 35.5505) (xy 58.822475 35.5505)
-				(xy 58.962485 35.512984) (xy 59.088015 35.440509) (xy 59.190509 35.338015) (xy 59.262984 35.212485)
-				(xy 59.3005 35.072475) (xy 59.3005 34.927525) (xy 60.6995 34.927525) (xy 60.6995 35.072475) (xy 60.737016 35.212485)
-				(xy 60.809491 35.338015) (xy 60.911985 35.440509) (xy 61.037515 35.512984) (xy 61.177525 35.5505)
-				(xy 61.322475 35.5505) (xy 61.462485 35.512984) (xy 61.588015 35.440509) (xy 61.690509 35.338015)
-				(xy 61.762984 35.212485) (xy 61.8005 35.072475) (xy 61.8005 34.927525) (xy 61.762984 34.787515)
-				(xy 61.690509 34.661985) (xy 61.588015 34.559491) (xy 61.588014 34.55949) (xy 61.588013 34.559489)
-				(xy 61.469138 34.490857) (xy 61.467148 34.488264) (xy 61.322475 34.4495) (xy 61.177525 34.4495)
-				(xy 61.037521 34.487013) (xy 61.037511 34.487017) (xy 60.911985 34.559489) (xy 60.809489 34.661985)
-				(xy 60.737017 34.787511) (xy 60.737013 34.787521) (xy 60.717888 34.858902) (xy 60.717887 34.858904)
-				(xy 60.6995 34.927525) (xy 59.3005 34.927525) (xy 59.262984 34.787515) (xy 59.190509 34.661985)
-				(xy 59.088015 34.559491) (xy 59.088014 34.55949) (xy 59.088013 34.559489) (xy 58.969138 34.490857)
-				(xy 58.967148 34.488264) (xy 58.822475 34.4495) (xy 58.677525 34.4495) (xy 58.537521 34.487013)
-				(xy 58.537511 34.487017) (xy 58.411985 34.559489) (xy 58.309489 34.661985) (xy 58.237017 34.787511)
-				(xy 58.237013 34.787521) (xy 58.217888 34.858902) (xy 58.217887 34.858904) (xy 58.1995 34.927525)
-				(xy 56.8005 34.927525) (xy 56.762984 34.787515) (xy 56.690509 34.661985) (xy 56.588015 34.559491)
-				(xy 56.588014 34.55949) (xy 56.588013 34.559489) (xy 56.469138 34.490857) (xy 56.467148 34.488264)
-				(xy 56.322475 34.4495) (xy 56.177525 34.4495) (xy 56.037521 34.487013) (xy 56.037511 34.487017)
-				(xy 55.911985 34.559489) (xy 55.809489 34.661985) (xy 55.737017 34.787511) (xy 55.737013 34.787521)
-				(xy 55.717888 34.858902) (xy 55.717887 34.858904) (xy 55.6995 34.927525) (xy 54.3005 34.927525)
-				(xy 54.262984 34.787515) (xy 54.190509 34.661985) (xy 54.088015 34.559491) (xy 54.088014 34.55949)
-				(xy 54.088013 34.559489) (xy 53.969138 34.490857) (xy 53.967148 34.488264) (xy 53.822475 34.4495)
-				(xy 53.677525 34.4495) (xy 53.537521 34.487013) (xy 53.537511 34.487017) (xy 53.411985 34.559489)
-				(xy 53.309489 34.661985) (xy 53.237017 34.787511) (xy 53.237013 34.787521) (xy 53.217888 34.858902)
-				(xy 53.217887 34.858904) (xy 53.1995 34.927525) (xy 51.8005 34.927525) (xy 51.762984 34.787515)
-				(xy 51.690509 34.661985) (xy 51.588015 34.559491) (xy 51.588014 34.55949) (xy 51.588013 34.559489)
-				(xy 51.469138 34.490857) (xy 51.467148 34.488264) (xy 51.322475 34.4495) (xy 51.177525 34.4495)
-				(xy 51.037521 34.487013) (xy 51.037511 34.487017) (xy 50.911985 34.559489) (xy 50.809489 34.661985)
-				(xy 50.737017 34.787511) (xy 50.737013 34.787521) (xy 50.717888 34.858902) (xy 50.717887 34.858904)
-				(xy 50.6995 34.927525) (xy 49.3005 34.927525) (xy 49.262984 34.787515) (xy 49.190509 34.661985)
-				(xy 49.088015 34.559491) (xy 49.088014 34.55949) (xy 49.088013 34.559489) (xy 48.969138 34.490857)
-				(xy 48.967148 34.488264) (xy 48.822475 34.4495) (xy 48.677525 34.4495) (xy 48.537521 34.487013)
-				(xy 48.537511 34.487017) (xy 48.411985 34.559489) (xy 48.309489 34.661985) (xy 48.237017 34.787511)
-				(xy 48.237013 34.787521) (xy 48.217888 34.858902) (xy 48.217887 34.858904) (xy 48.1995 34.927525)
-				(xy 46.8005 34.927525) (xy 46.762984 34.787515) (xy 46.690509 34.661985) (xy 46.588015 34.559491)
-				(xy 46.588014 34.55949) (xy 46.588013 34.559489) (xy 46.469138 34.490857) (xy 46.467148 34.488264)
-				(xy 46.322475 34.4495) (xy 46.177525 34.4495) (xy 46.037521 34.487013) (xy 46.037511 34.487017)
-				(xy 45.911985 34.559489) (xy 45.809489 34.661985) (xy 45.737017 34.787511) (xy 45.737013 34.787521)
-				(xy 45.717888 34.858902) (xy 45.717887 34.858904) (xy 45.6995 34.927525) (xy 44.3005 34.927525)
-				(xy 44.262984 34.787515) (xy 44.190509 34.661985) (xy 44.088015 34.559491) (xy 44.088014 34.55949)
-				(xy 44.088013 34.559489) (xy 43.969138 34.490857) (xy 43.967148 34.488264) (xy 43.822475 34.4495)
-				(xy 43.677525 34.4495) (xy 43.537521 34.487013) (xy 43.537511 34.487017) (xy 43.411985 34.559489)
-				(xy 43.309489 34.661985) (xy 43.237017 34.787511) (xy 43.237013 34.787521) (xy 43.217888 34.858902)
-				(xy 43.217887 34.858904) (xy 43.1995 34.927525) (xy 41.8005 34.927525) (xy 41.762984 34.787515)
-				(xy 41.690509 34.661985) (xy 41.588015 34.559491) (xy 41.588014 34.55949) (xy 41.588013 34.559489)
-				(xy 41.469138 34.490857) (xy 41.467148 34.488264) (xy 41.322475 34.4495) (xy 41.177525 34.4495)
-				(xy 41.037521 34.487013) (xy 41.037511 34.487017) (xy 40.911985 34.559489) (xy 40.809489 34.661985)
-				(xy 40.737017 34.787511) (xy 40.737013 34.787521) (xy 40.717888 34.858902) (xy 40.717887 34.858904)
-				(xy 40.6995 34.927525) (xy 26.92289 34.927525) (xy 26.788212 34.858902) (xy 26.58612 34.79324) (xy 26.52 34.782766)
-				(xy 26.52 35.657069) (xy 26.516632 35.665201) (xy 26.5085 35.668569) (xy 26.50275 35.667028) (xy 26.462991 35.644074)
-				(xy 26.462992 35.644074) (xy 26.335826 35.61) (xy 26.204174 35.61) (xy 26.077008 35.644074) (xy 26.03725 35.667028)
-				(xy 26.028523 35.668177) (xy 26.021541 35.662819) (xy 26.02 35.657069) (xy 26.02 34.782768) (xy 26.02 34.782767)
-				(xy 26.019999 34.782767) (xy 26.019997 34.782767) (xy 25.953878 34.79324) (xy 25.751786 34.858902)
-				(xy 25.660794 34.905265) (xy 25.562444 34.955378) (xy 25.390534 35.080278) (xy 25.240278 35.230534)
-				(xy 25.115378 35.402444) (xy 25.095983 35.440509) (xy 25.018902 35.591786) (xy 24.95324 35.793878)
-				(xy 24.943987 35.852301) (xy 24.942768 35.859999) (xy 24.942769 35.86) (xy 25.81707 35.86) (xy 25.825202 35.863368)
-				(xy 25.82857 35.8715) (xy 25.827029 35.87725) (xy 25.804074 35.917008) (xy 25.77 36.044174) (xy 25.77 36.175825)
-				(xy 25.804074 36.302991) (xy 25.827029 36.34275) (xy 25.828178 36.351476) (xy 25.82282 36.358459)
-				(xy 25.81707 36.36) (xy 24.942767 36.36) (xy 24.804623 36.36) (xy 24.805452 36.354764) (xy 24.8305 36.196613)
-				(xy 24.8305 36.023386) (xy 24.805452 35.865236) (xy 24.803403 35.852301) (xy 24.750011 35.68798)
-				(xy 24.74989 35.687549) (xy 24.749673 35.687163) (xy 24.740199 35.668569) (xy 24.671232 35.533212)
-				(xy 24.569414 35.393072) (xy 24.446928 35.270586) (xy 24.306788 35.168768) (xy 24.152864 35.09034)
-				(xy 24.152539 35.090157) (xy 24.152439 35.090124) (xy 23.987695 35.036596) (xy 23.816615 35.0095)
+				(xy 23.816613 37.2105) (xy 23.816614 37.2105) (xy 23.819678 37.210014) (xy 23.822744 37.209529)
+				(xy 23.895177 37.198056) (xy 23.987701 37.183402) (xy 24.152445 37.129873) (xy 24.306788 37.051232)
+				(xy 24.446928 36.949414) (xy 24.569414 36.826928) (xy 24.671232 36.686788) (xy 24.749873 36.532445)
+				(xy 24.803402 36.367701) (xy 24.823722 36.239407) (xy 24.8305 36.196613) (xy 24.8305 36.023383)
+				(xy 24.827604 36.0051) (xy 24.827603 36.005094) (xy 24.82739 36.003747) (xy 24.92 36.003747) (xy 24.92 36.216251)
+				(xy 24.95324 36.42612) (xy 25.018902 36.628212) (xy 25.018903 36.628215) (xy 25.018904 36.628216)
+				(xy 25.115377 36.817552) (xy 25.154729 36.871715) (xy 25.772952 36.25349) (xy 25.781083 36.250123)
+				(xy 25.789215 36.253491) (xy 25.792191 36.258646) (xy 25.804074 36.302992) (xy 25.841431 36.367695)
+				(xy 25.869901 36.417007) (xy 25.962993 36.510099) (xy 26.077007 36.575925) (xy 26.121348 36.587806)
+				(xy 26.128331 36.593164) (xy 26.12948 36.60189) (xy 26.126504 36.607046) (xy 25.603679 37.129873)
+				(xy 25.508283 37.225269) (xy 25.562447 37.264622) (xy 25.751783 37.361095) (xy 25.953876 37.426758)
+				(xy 26.058813 37.443379) (xy 26.163749 37.46) (xy 26.376249 37.46) (xy 26.376251 37.46) (xy 26.516165 37.437838)
+				(xy 26.58128 37.427525) (xy 31.9495 37.427525) (xy 31.9495 37.572474) (xy 31.950605 37.576598) (xy 31.950605 37.576599)
+				(xy 31.987013 37.712477) (xy 31.987017 37.712487) (xy 32.021458 37.772141) (xy 32.043654 37.810586)
+				(xy 32.059491 37.838015) (xy 32.161985 37.940509) (xy 32.287515 38.012984) (xy 32.427525 38.0505)
+				(xy 32.572475 38.0505) (xy 32.712485 38.012984) (xy 32.838015 37.940509) (xy 32.940509 37.838015)
+				(xy 33.012984 37.712485) (xy 33.0505 37.572475) (xy 33.0505 37.427525) (xy 34.4495 37.427525) (xy 34.4495 37.572474)
+				(xy 34.450605 37.576598) (xy 34.450605 37.576599) (xy 34.487013 37.712477) (xy 34.487017 37.712487)
+				(xy 34.521458 37.772141) (xy 34.543654 37.810586) (xy 34.559491 37.838015) (xy 34.661985 37.940509)
+				(xy 34.787515 38.012984) (xy 34.927525 38.0505) (xy 35.072475 38.0505) (xy 35.212485 38.012984)
+				(xy 35.338015 37.940509) (xy 35.440509 37.838015) (xy 35.512984 37.712485) (xy 35.5505 37.572475)
+				(xy 35.5505 37.427525) (xy 39.4495 37.427525) (xy 39.4495 37.572474) (xy 39.450605 37.576598) (xy 39.450605 37.576599)
+				(xy 39.487013 37.712477) (xy 39.487017 37.712487) (xy 39.521458 37.772141) (xy 39.543654 37.810586)
+				(xy 39.559491 37.838015) (xy 39.661985 37.940509) (xy 39.787515 38.012984) (xy 39.927525 38.0505)
+				(xy 40.072475 38.0505) (xy 40.212485 38.012984) (xy 40.338015 37.940509) (xy 40.440509 37.838015)
+				(xy 40.512984 37.712485) (xy 40.5505 37.572475) (xy 40.5505 37.427525) (xy 41.9495 37.427525) (xy 41.9495 37.572474)
+				(xy 41.950605 37.576598) (xy 41.950605 37.576599) (xy 41.987013 37.712477) (xy 41.987017 37.712487)
+				(xy 42.021458 37.772141) (xy 42.043654 37.810586) (xy 42.059491 37.838015) (xy 42.161985 37.940509)
+				(xy 42.287515 38.012984) (xy 42.427525 38.0505) (xy 42.572475 38.0505) (xy 42.712485 38.012984)
+				(xy 42.838015 37.940509) (xy 42.940509 37.838015) (xy 43.012984 37.712485) (xy 43.0505 37.572475)
+				(xy 43.0505 37.427525) (xy 44.4495 37.427525) (xy 44.4495 37.572474) (xy 44.450605 37.576598) (xy 44.450605 37.576599)
+				(xy 44.487013 37.712477) (xy 44.487017 37.712487) (xy 44.521458 37.772141) (xy 44.543654 37.810586)
+				(xy 44.559491 37.838015) (xy 44.661985 37.940509) (xy 44.787515 38.012984) (xy 44.927525 38.0505)
+				(xy 45.072475 38.0505) (xy 45.212485 38.012984) (xy 45.338015 37.940509) (xy 45.440509 37.838015)
+				(xy 45.512984 37.712485) (xy 45.5505 37.572475) (xy 45.5505 37.427525) (xy 46.9495 37.427525) (xy 46.9495 37.572474)
+				(xy 46.950605 37.576598) (xy 46.950605 37.576599) (xy 46.987013 37.712477) (xy 46.987017 37.712487)
+				(xy 47.021458 37.772141) (xy 47.043654 37.810586) (xy 47.059491 37.838015) (xy 47.161985 37.940509)
+				(xy 47.287515 38.012984) (xy 47.427525 38.0505) (xy 47.572475 38.0505) (xy 47.712485 38.012984)
+				(xy 47.838015 37.940509) (xy 47.940509 37.838015) (xy 48.012984 37.712485) (xy 48.0505 37.572475)
+				(xy 48.0505 37.427525) (xy 49.4495 37.427525) (xy 49.4495 37.572474) (xy 49.450605 37.576598) (xy 49.450605 37.576599)
+				(xy 49.487013 37.712477) (xy 49.487017 37.712487) (xy 49.521458 37.772141) (xy 49.543654 37.810586)
+				(xy 49.559491 37.838015) (xy 49.661985 37.940509) (xy 49.787515 38.012984) (xy 49.927525 38.0505)
+				(xy 50.072475 38.0505) (xy 50.212485 38.012984) (xy 50.338015 37.940509) (xy 50.440509 37.838015)
+				(xy 50.512984 37.712485) (xy 50.5505 37.572475) (xy 50.5505 37.427525) (xy 51.9495 37.427525) (xy 51.9495 37.572474)
+				(xy 51.950605 37.576598) (xy 51.950605 37.576599) (xy 51.987013 37.712477) (xy 51.987017 37.712487)
+				(xy 52.021458 37.772141) (xy 52.043654 37.810586) (xy 52.059491 37.838015) (xy 52.161985 37.940509)
+				(xy 52.287515 38.012984) (xy 52.427525 38.0505) (xy 52.572475 38.0505) (xy 52.712485 38.012984)
+				(xy 52.838015 37.940509) (xy 52.940509 37.838015) (xy 53.012984 37.712485) (xy 53.0505 37.572475)
+				(xy 53.0505 37.427525) (xy 54.4495 37.427525) (xy 54.4495 37.572474) (xy 54.450605 37.576598) (xy 54.450605 37.576599)
+				(xy 54.487013 37.712477) (xy 54.487017 37.712487) (xy 54.521458 37.772141) (xy 54.543654 37.810586)
+				(xy 54.559491 37.838015) (xy 54.661985 37.940509) (xy 54.787515 38.012984) (xy 54.927525 38.0505)
+				(xy 55.072475 38.0505) (xy 55.212485 38.012984) (xy 55.338015 37.940509) (xy 55.440509 37.838015)
+				(xy 55.512984 37.712485) (xy 55.5505 37.572475) (xy 55.5505 37.427525) (xy 56.9495 37.427525) (xy 56.9495 37.572474)
+				(xy 56.950605 37.576598) (xy 56.950605 37.576599) (xy 56.987013 37.712477) (xy 56.987017 37.712487)
+				(xy 57.021458 37.772141) (xy 57.043654 37.810586) (xy 57.059491 37.838015) (xy 57.161985 37.940509)
+				(xy 57.287515 38.012984) (xy 57.427525 38.0505) (xy 57.572475 38.0505) (xy 57.712485 38.012984)
+				(xy 57.838015 37.940509) (xy 57.940509 37.838015) (xy 58.012984 37.712485) (xy 58.0505 37.572475)
+				(xy 58.0505 37.427525) (xy 59.4495 37.427525) (xy 59.4495 37.572474) (xy 59.450605 37.576598) (xy 59.450605 37.576599)
+				(xy 59.487013 37.712477) (xy 59.487017 37.712487) (xy 59.521458 37.772141) (xy 59.543654 37.810586)
+				(xy 59.559491 37.838015) (xy 59.661985 37.940509) (xy 59.787515 38.012984) (xy 59.927525 38.0505)
+				(xy 60.072475 38.0505) (xy 60.212485 38.012984) (xy 60.338015 37.940509) (xy 60.440509 37.838015)
+				(xy 60.512984 37.712485) (xy 60.5505 37.572475) (xy 60.5505 37.427525) (xy 60.512984 37.287515)
+				(xy 60.440509 37.161985) (xy 60.338015 37.059491) (xy 60.338014 37.05949) (xy 60.338013 37.059489)
+				(xy 60.219138 36.990857) (xy 60.217148 36.988264) (xy 60.072475 36.9495) (xy 59.927525 36.9495)
+				(xy 59.787521 36.987013) (xy 59.787511 36.987017) (xy 59.661985 37.059489) (xy 59.559489 37.161985)
+				(xy 59.487017 37.287511) (xy 59.487013 37.287521) (xy 59.4673 37.361095) (xy 59.4495 37.427525)
+				(xy 58.0505 37.427525) (xy 58.012984 37.287515) (xy 57.940509 37.161985) (xy 57.838015 37.059491)
+				(xy 57.838014 37.05949) (xy 57.838013 37.059489) (xy 57.719138 36.990857) (xy 57.717148 36.988264)
+				(xy 57.572475 36.9495) (xy 57.427525 36.9495) (xy 57.287521 36.987013) (xy 57.287511 36.987017)
+				(xy 57.161985 37.059489) (xy 57.059489 37.161985) (xy 56.987017 37.287511) (xy 56.987013 37.287521)
+				(xy 56.9673 37.361095) (xy 56.9495 37.427525) (xy 55.5505 37.427525) (xy 55.512984 37.287515) (xy 55.440509 37.161985)
+				(xy 55.338015 37.059491) (xy 55.338014 37.05949) (xy 55.338013 37.059489) (xy 55.219138 36.990857)
+				(xy 55.217148 36.988264) (xy 55.072475 36.9495) (xy 54.927525 36.9495) (xy 54.787521 36.987013)
+				(xy 54.787511 36.987017) (xy 54.661985 37.059489) (xy 54.559489 37.161985) (xy 54.487017 37.287511)
+				(xy 54.487013 37.287521) (xy 54.4673 37.361095) (xy 54.4495 37.427525) (xy 53.0505 37.427525) (xy 53.012984 37.287515)
+				(xy 52.940509 37.161985) (xy 52.838015 37.059491) (xy 52.838014 37.05949) (xy 52.838013 37.059489)
+				(xy 52.719138 36.990857) (xy 52.717148 36.988264) (xy 52.572475 36.9495) (xy 52.427525 36.9495)
+				(xy 52.287521 36.987013) (xy 52.287511 36.987017) (xy 52.161985 37.059489) (xy 52.059489 37.161985)
+				(xy 51.987017 37.287511) (xy 51.987013 37.287521) (xy 51.9673 37.361095) (xy 51.9495 37.427525)
+				(xy 50.5505 37.427525) (xy 50.512984 37.287515) (xy 50.440509 37.161985) (xy 50.338015 37.059491)
+				(xy 50.338014 37.05949) (xy 50.338013 37.059489) (xy 50.219138 36.990857) (xy 50.217148 36.988264)
+				(xy 50.072475 36.9495) (xy 49.927525 36.9495) (xy 49.787521 36.987013) (xy 49.787511 36.987017)
+				(xy 49.661985 37.059489) (xy 49.559489 37.161985) (xy 49.487017 37.287511) (xy 49.487013 37.287521)
+				(xy 49.4673 37.361095) (xy 49.4495 37.427525) (xy 48.0505 37.427525) (xy 48.012984 37.287515) (xy 47.940509 37.161985)
+				(xy 47.838015 37.059491) (xy 47.838014 37.05949) (xy 47.838013 37.059489) (xy 47.719138 36.990857)
+				(xy 47.717148 36.988264) (xy 47.572475 36.9495) (xy 47.427525 36.9495) (xy 47.287521 36.987013)
+				(xy 47.287511 36.987017) (xy 47.161985 37.059489) (xy 47.059489 37.161985) (xy 46.987017 37.287511)
+				(xy 46.987013 37.287521) (xy 46.9673 37.361095) (xy 46.9495 37.427525) (xy 45.5505 37.427525) (xy 45.512984 37.287515)
+				(xy 45.440509 37.161985) (xy 45.338015 37.059491) (xy 45.338014 37.05949) (xy 45.338013 37.059489)
+				(xy 45.219138 36.990857) (xy 45.217148 36.988264) (xy 45.072475 36.9495) (xy 44.927525 36.9495)
+				(xy 44.787521 36.987013) (xy 44.787511 36.987017) (xy 44.661985 37.059489) (xy 44.559489 37.161985)
+				(xy 44.487017 37.287511) (xy 44.487013 37.287521) (xy 44.4673 37.361095) (xy 44.4495 37.427525)
+				(xy 43.0505 37.427525) (xy 43.012984 37.287515) (xy 42.940509 37.161985) (xy 42.838015 37.059491)
+				(xy 42.838014 37.05949) (xy 42.838013 37.059489) (xy 42.719138 36.990857) (xy 42.717148 36.988264)
+				(xy 42.572475 36.9495) (xy 42.427525 36.9495) (xy 42.287521 36.987013) (xy 42.287511 36.987017)
+				(xy 42.161985 37.059489) (xy 42.059489 37.161985) (xy 41.987017 37.287511) (xy 41.987013 37.287521)
+				(xy 41.9673 37.361095) (xy 41.9495 37.427525) (xy 40.5505 37.427525) (xy 40.512984 37.287515) (xy 40.440509 37.161985)
+				(xy 40.338015 37.059491) (xy 40.338014 37.05949) (xy 40.338013 37.059489) (xy 40.219138 36.990857)
+				(xy 40.217148 36.988264) (xy 40.072475 36.9495) (xy 39.927525 36.9495) (xy 39.787521 36.987013)
+				(xy 39.787511 36.987017) (xy 39.661985 37.059489) (xy 39.559489 37.161985) (xy 39.487017 37.287511)
+				(xy 39.487013 37.287521) (xy 39.4673 37.361095) (xy 39.4495 37.427525) (xy 35.5505 37.427525) (xy 35.512984 37.287515)
+				(xy 35.440509 37.161985) (xy 35.338015 37.059491) (xy 35.338014 37.05949) (xy 35.338013 37.059489)
+				(xy 35.219138 36.990857) (xy 35.217148 36.988264) (xy 35.072475 36.9495) (xy 34.927525 36.9495)
+				(xy 34.787521 36.987013) (xy 34.787511 36.987017) (xy 34.661985 37.059489) (xy 34.559489 37.161985)
+				(xy 34.487017 37.287511) (xy 34.487013 37.287521) (xy 34.4673 37.361095) (xy 34.4495 37.427525)
+				(xy 33.0505 37.427525) (xy 33.012984 37.287515) (xy 32.940509 37.161985) (xy 32.838015 37.059491)
+				(xy 32.838014 37.05949) (xy 32.838013 37.059489) (xy 32.719138 36.990857) (xy 32.717148 36.988264)
+				(xy 32.572475 36.9495) (xy 32.427525 36.9495) (xy 32.287521 36.987013) (xy 32.287511 36.987017)
+				(xy 32.161985 37.059489) (xy 32.059489 37.161985) (xy 31.987017 37.287511) (xy 31.987013 37.287521)
+				(xy 31.9673 37.361095) (xy 31.9495 37.427525) (xy 26.58128 37.427525) (xy 26.586123 37.426758) (xy 26.619748 37.415834)
+				(xy 26.788216 37.361095) (xy 26.977552 37.264622) (xy 27.031715 37.225269) (xy 26.413492 36.607046)
+				(xy 26.410124 36.598914) (xy 26.413492 36.590782) (xy 26.418645 36.587807) (xy 26.462993 36.575925)
+				(xy 26.577007 36.510099) (xy 26.670099 36.417007) (xy 26.735925 36.302993) (xy 26.747807 36.258646)
+				(xy 26.753164 36.251665) (xy 26.76189 36.250516) (xy 26.767046 36.253492) (xy 27.385269 36.871715)
+				(xy 27.424622 36.817552) (xy 27.521095 36.628216) (xy 27.586758 36.426123) (xy 27.606703 36.300198)
+				(xy 27.62 36.216251) (xy 27.62 36.003747) (xy 27.586758 35.793878) (xy 27.586758 35.793876) (xy 27.521095 35.591783)
+				(xy 27.424622 35.402447) (xy 27.385269 35.348283) (xy 27.385268 35.348284) (xy 26.767046 35.966504)
+				(xy 26.758914 35.969872) (xy 26.750782 35.966504) (xy 26.747806 35.961348) (xy 26.735925 35.917008)
+				(xy 26.735925 35.917007) (xy 26.670099 35.802993) (xy 26.577007 35.709901) (xy 26.577006 35.7099)
+				(xy 26.462992 35.644074) (xy 26.418646 35.632191) (xy 26.411664 35.626833) (xy 26.410515 35.618106)
+				(xy 26.413489 35.612953) (xy 27.031715 34.994729) (xy 26.977552 34.955377) (xy 26.977551 34.955376)
+				(xy 26.977549 34.955375) (xy 26.977542 34.955371) (xy 26.941524 34.937018) (xy 26.941521 34.937018)
+				(xy 26.92289 34.927525) (xy 40.6995 34.927525) (xy 40.6995 35.072475) (xy 40.737016 35.212485) (xy 40.809491 35.338015)
+				(xy 40.911985 35.440509) (xy 41.037515 35.512984) (xy 41.177525 35.5505) (xy 41.322475 35.5505)
+				(xy 41.462485 35.512984) (xy 41.588015 35.440509) (xy 41.690509 35.338015) (xy 41.762984 35.212485)
+				(xy 41.8005 35.072475) (xy 41.8005 34.927525) (xy 43.1995 34.927525) (xy 43.1995 35.072475) (xy 43.237016 35.212485)
+				(xy 43.309491 35.338015) (xy 43.411985 35.440509) (xy 43.537515 35.512984) (xy 43.677525 35.5505)
+				(xy 43.822475 35.5505) (xy 43.962485 35.512984) (xy 44.088015 35.440509) (xy 44.190509 35.338015)
+				(xy 44.262984 35.212485) (xy 44.3005 35.072475) (xy 44.3005 34.927525) (xy 45.6995 34.927525) (xy 45.6995 35.072475)
+				(xy 45.737016 35.212485) (xy 45.809491 35.338015) (xy 45.911985 35.440509) (xy 46.037515 35.512984)
+				(xy 46.177525 35.5505) (xy 46.322475 35.5505) (xy 46.462485 35.512984) (xy 46.588015 35.440509)
+				(xy 46.690509 35.338015) (xy 46.762984 35.212485) (xy 46.8005 35.072475) (xy 46.8005 34.927525)
+				(xy 48.1995 34.927525) (xy 48.1995 35.072475) (xy 48.237016 35.212485) (xy 48.309491 35.338015)
+				(xy 48.411985 35.440509) (xy 48.537515 35.512984) (xy 48.677525 35.5505) (xy 48.822475 35.5505)
+				(xy 48.962485 35.512984) (xy 49.088015 35.440509) (xy 49.190509 35.338015) (xy 49.262984 35.212485)
+				(xy 49.3005 35.072475) (xy 49.3005 34.927525) (xy 50.6995 34.927525) (xy 50.6995 35.072475) (xy 50.737016 35.212485)
+				(xy 50.809491 35.338015) (xy 50.911985 35.440509) (xy 51.037515 35.512984) (xy 51.177525 35.5505)
+				(xy 51.322475 35.5505) (xy 51.462485 35.512984) (xy 51.588015 35.440509) (xy 51.690509 35.338015)
+				(xy 51.762984 35.212485) (xy 51.8005 35.072475) (xy 51.8005 34.927525) (xy 53.1995 34.927525) (xy 53.1995 35.072475)
+				(xy 53.237016 35.212485) (xy 53.309491 35.338015) (xy 53.411985 35.440509) (xy 53.537515 35.512984)
+				(xy 53.677525 35.5505) (xy 53.822475 35.5505) (xy 53.962485 35.512984) (xy 54.088015 35.440509)
+				(xy 54.190509 35.338015) (xy 54.262984 35.212485) (xy 54.3005 35.072475) (xy 54.3005 34.927525)
+				(xy 55.6995 34.927525) (xy 55.6995 35.072475) (xy 55.737016 35.212485) (xy 55.809491 35.338015)
+				(xy 55.911985 35.440509) (xy 56.037515 35.512984) (xy 56.177525 35.5505) (xy 56.322475 35.5505)
+				(xy 56.462485 35.512984) (xy 56.588015 35.440509) (xy 56.690509 35.338015) (xy 56.762984 35.212485)
+				(xy 56.8005 35.072475) (xy 56.8005 34.927525) (xy 58.1995 34.927525) (xy 58.1995 35.072475) (xy 58.237016 35.212485)
+				(xy 58.309491 35.338015) (xy 58.411985 35.440509) (xy 58.537515 35.512984) (xy 58.677525 35.5505)
+				(xy 58.822475 35.5505) (xy 58.962485 35.512984) (xy 59.088015 35.440509) (xy 59.190509 35.338015)
+				(xy 59.262984 35.212485) (xy 59.3005 35.072475) (xy 59.3005 34.927525) (xy 60.6995 34.927525) (xy 60.6995 35.072475)
+				(xy 60.737016 35.212485) (xy 60.809491 35.338015) (xy 60.911985 35.440509) (xy 61.037515 35.512984)
+				(xy 61.177525 35.5505) (xy 61.322475 35.5505) (xy 61.462485 35.512984) (xy 61.588015 35.440509)
+				(xy 61.690509 35.338015) (xy 61.762984 35.212485) (xy 61.8005 35.072475) (xy 61.8005 34.927525)
+				(xy 61.762984 34.787515) (xy 61.690509 34.661985) (xy 61.588015 34.559491) (xy 61.588014 34.55949)
+				(xy 61.588013 34.559489) (xy 61.469138 34.490857) (xy 61.467148 34.488264) (xy 61.322475 34.4495)
+				(xy 61.177525 34.4495) (xy 61.037521 34.487013) (xy 61.037511 34.487017) (xy 60.911985 34.559489)
+				(xy 60.809489 34.661985) (xy 60.737017 34.787511) (xy 60.737013 34.787521) (xy 60.717888 34.858902)
+				(xy 60.717887 34.858904) (xy 60.6995 34.927525) (xy 59.3005 34.927525) (xy 59.262984 34.787515)
+				(xy 59.190509 34.661985) (xy 59.088015 34.559491) (xy 59.088014 34.55949) (xy 59.088013 34.559489)
+				(xy 58.969138 34.490857) (xy 58.967148 34.488264) (xy 58.822475 34.4495) (xy 58.677525 34.4495)
+				(xy 58.537521 34.487013) (xy 58.537511 34.487017) (xy 58.411985 34.559489) (xy 58.309489 34.661985)
+				(xy 58.237017 34.787511) (xy 58.237013 34.787521) (xy 58.217888 34.858902) (xy 58.217887 34.858904)
+				(xy 58.1995 34.927525) (xy 56.8005 34.927525) (xy 56.762984 34.787515) (xy 56.690509 34.661985)
+				(xy 56.588015 34.559491) (xy 56.588014 34.55949) (xy 56.588013 34.559489) (xy 56.469138 34.490857)
+				(xy 56.467148 34.488264) (xy 56.322475 34.4495) (xy 56.177525 34.4495) (xy 56.037521 34.487013)
+				(xy 56.037511 34.487017) (xy 55.911985 34.559489) (xy 55.809489 34.661985) (xy 55.737017 34.787511)
+				(xy 55.737013 34.787521) (xy 55.717888 34.858902) (xy 55.717887 34.858904) (xy 55.6995 34.927525)
+				(xy 54.3005 34.927525) (xy 54.262984 34.787515) (xy 54.190509 34.661985) (xy 54.088015 34.559491)
+				(xy 54.088014 34.55949) (xy 54.088013 34.559489) (xy 53.969138 34.490857) (xy 53.967148 34.488264)
+				(xy 53.822475 34.4495) (xy 53.677525 34.4495) (xy 53.537521 34.487013) (xy 53.537511 34.487017)
+				(xy 53.411985 34.559489) (xy 53.309489 34.661985) (xy 53.237017 34.787511) (xy 53.237013 34.787521)
+				(xy 53.217888 34.858902) (xy 53.217887 34.858904) (xy 53.1995 34.927525) (xy 51.8005 34.927525)
+				(xy 51.762984 34.787515) (xy 51.690509 34.661985) (xy 51.588015 34.559491) (xy 51.588014 34.55949)
+				(xy 51.588013 34.559489) (xy 51.469138 34.490857) (xy 51.467148 34.488264) (xy 51.322475 34.4495)
+				(xy 51.177525 34.4495) (xy 51.037521 34.487013) (xy 51.037511 34.487017) (xy 50.911985 34.559489)
+				(xy 50.809489 34.661985) (xy 50.737017 34.787511) (xy 50.737013 34.787521) (xy 50.717888 34.858902)
+				(xy 50.717887 34.858904) (xy 50.6995 34.927525) (xy 49.3005 34.927525) (xy 49.262984 34.787515)
+				(xy 49.190509 34.661985) (xy 49.088015 34.559491) (xy 49.088014 34.55949) (xy 49.088013 34.559489)
+				(xy 48.969138 34.490857) (xy 48.967148 34.488264) (xy 48.822475 34.4495) (xy 48.677525 34.4495)
+				(xy 48.537521 34.487013) (xy 48.537511 34.487017) (xy 48.411985 34.559489) (xy 48.309489 34.661985)
+				(xy 48.237017 34.787511) (xy 48.237013 34.787521) (xy 48.217888 34.858902) (xy 48.217887 34.858904)
+				(xy 48.1995 34.927525) (xy 46.8005 34.927525) (xy 46.762984 34.787515) (xy 46.690509 34.661985)
+				(xy 46.588015 34.559491) (xy 46.588014 34.55949) (xy 46.588013 34.559489) (xy 46.469138 34.490857)
+				(xy 46.467148 34.488264) (xy 46.322475 34.4495) (xy 46.177525 34.4495) (xy 46.037521 34.487013)
+				(xy 46.037511 34.487017) (xy 45.911985 34.559489) (xy 45.809489 34.661985) (xy 45.737017 34.787511)
+				(xy 45.737013 34.787521) (xy 45.717888 34.858902) (xy 45.717887 34.858904) (xy 45.6995 34.927525)
+				(xy 44.3005 34.927525) (xy 44.262984 34.787515) (xy 44.190509 34.661985) (xy 44.088015 34.559491)
+				(xy 44.088014 34.55949) (xy 44.088013 34.559489) (xy 43.969138 34.490857) (xy 43.967148 34.488264)
+				(xy 43.822475 34.4495) (xy 43.677525 34.4495) (xy 43.537521 34.487013) (xy 43.537511 34.487017)
+				(xy 43.411985 34.559489) (xy 43.309489 34.661985) (xy 43.237017 34.787511) (xy 43.237013 34.787521)
+				(xy 43.217888 34.858902) (xy 43.217887 34.858904) (xy 43.1995 34.927525) (xy 41.8005 34.927525)
+				(xy 41.762984 34.787515) (xy 41.690509 34.661985) (xy 41.588015 34.559491) (xy 41.588014 34.55949)
+				(xy 41.588013 34.559489) (xy 41.469138 34.490857) (xy 41.467148 34.488264) (xy 41.322475 34.4495)
+				(xy 41.177525 34.4495) (xy 41.037521 34.487013) (xy 41.037511 34.487017) (xy 40.911985 34.559489)
+				(xy 40.809489 34.661985) (xy 40.737017 34.787511) (xy 40.737013 34.787521) (xy 40.717888 34.858902)
+				(xy 40.717887 34.858904) (xy 40.6995 34.927525) (xy 26.92289 34.927525) (xy 26.788212 34.858902)
+				(xy 26.58612 34.79324) (xy 26.376251 34.76) (xy 26.376249 34.76) (xy 26.163751 34.76) (xy 26.163749 34.76)
+				(xy 25.953878 34.79324) (xy 25.751786 34.858902) (xy 25.655156 34.908138) (xy 25.562441 34.95538)
+				(xy 25.562438 34.955381) (xy 25.562436 34.955383) (xy 25.511305 34.992532) (xy 25.508862 34.993325)
+				(xy 25.508281 34.994727) (xy 25.508282 34.994728) (xy 25.508281 34.994728) (xy 25.851568 35.338014)
+				(xy 26.126506 35.612952) (xy 26.129874 35.621084) (xy 26.126506 35.629216) (xy 26.121351 35.632192)
+				(xy 26.077007 35.644074) (xy 25.962993 35.7099) (xy 25.8699 35.802993) (xy 25.804074 35.917007)
+				(xy 25.792192 35.961351) (xy 25.786834 35.968333) (xy 25.778107 35.969482) (xy 25.772952 35.966506)
+				(xy 25.494001 35.687555) (xy 25.154728 35.348281) (xy 25.154728 35.348282) (xy 25.154727 35.348281)
+				(xy 25.153325 35.348862) (xy 25.152532 35.351304) (xy 25.115383 35.402436) (xy 25.115381 35.402438)
+				(xy 25.11538 35.402441) (xy 25.095983 35.440509) (xy 25.018902 35.591786) (xy 24.95324 35.793878)
+				(xy 24.92 36.003747) (xy 24.82739 36.003747) (xy 24.803544 35.853197) (xy 24.803543 35.853191) (xy 24.803543 35.853192)
+				(xy 24.803402 35.852301) (xy 24.803402 35.852299) (xy 24.787381 35.802993) (xy 24.749874 35.687558)
+				(xy 24.749873 35.687557) (xy 24.749873 35.687555) (xy 24.671232 35.533212) (xy 24.569414 35.393072)
+				(xy 24.446928 35.270586) (xy 24.306788 35.168768) (xy 24.152864 35.09034) (xy 24.152539 35.090157)
+				(xy 24.152439 35.090124) (xy 23.987695 35.036596) (xy 23.822738 35.01047) (xy 23.816615 35.0095)
 				(xy 23.816613 35.0095) (xy 23.816611 35.0095) (xy 23.643389 35.0095) (xy 23.643387 35.0095) (xy 23.643385 35.0095)
 				(xy 23.472303 35.036596) (xy 23.307561 35.090123) (xy 23.153208 35.16877) (xy 23.013072 35.270586)
 				(xy 22.890586 35.393072) (xy 22.78877 35.533208) (xy 22.710123 35.687561) (xy 22.656596 35.852303)
