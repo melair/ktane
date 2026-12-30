@@ -5,9 +5,12 @@
 	(uuid "844f72e4-eeab-4fdc-b3b1-a9900658b458")
 	(paper "A3")
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x03"
+		(symbol "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 1.016)
+				(offset 0.254)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -15,27 +18,29 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "Conn_01x03"
-				(at 0 -5.08 0)
+			(property "Value" "100nF"
+				(at 0.254 -2.032 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -57,7 +62,18 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "0.1uF 16V X7R 0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "IPN" "CAP-000001"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -68,7 +84,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "connector"
+			(property "InvenTree" "71"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -79,7 +95,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "Package" "0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,7 +106,213 @@
 					)
 				)
 			)
-			(symbol "Conn_01x03_1_1"
+			(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Capacitor_SMD:C_0603_1608Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CAP-000001 - 0.1uF 16V X7R 0603 ()_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CAP-000001 - 0.1uF 16V X7R 0603 ()_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "InvenTree:CON-000002 - JST PH 3POS 2MM SMD ()"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "JST PH 3P"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Connector_JST:JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "JST PH 3POS 2MM SMD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "IPN" "CON-000002"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "InvenTree" "27"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "KiCad Footprint" "Connector_JST:JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part URL" "https://inventree.home.alastria.net/web/part/27/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector_JST:JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CON-000002 - JST PH 3POS 2MM SMD ()_1_1"
 				(rectangle
 					(start -1.27 3.81)
 					(end 1.27 -3.81)
@@ -192,163 +414,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Small"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.254 1.778 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Small"
-				(at 0.254 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "capacitor cap"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Small_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.3302)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_Small_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "KTANE:WS2812B-6028"
+		(symbol "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)"
 			(pin_names
 				(offset 0.254)
 			)
@@ -403,7 +469,7 @@
 					(justify left top)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -414,7 +480,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "RGB LED NeoPixel Nano addressable"
+			(property "IPN" "LED-000007"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -425,7 +491,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED*WS2812*-2020_PLCC4*"
+			(property "InvenTree" "150"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -436,7 +502,51 @@
 					)
 				)
 			)
-			(symbol "WS2812B-6028_0_0"
+			(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "WS2812B-6028"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)_0_0"
 				(text "RGB"
 					(at 2.286 -4.191 0)
 					(effects
@@ -446,7 +556,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B-6028_0_1"
+			(symbol "LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)_0_1"
 				(polyline
 					(pts
 						(xy 1.27 -2.54) (xy 1.778 -2.54)
@@ -543,7 +653,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B-6028_1_1"
+			(symbol "LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)_1_1"
 				(pin power_in line
 					(at 0 -7.62 90)
 					(length 2.54)
@@ -4154,7 +4264,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 52.07 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -4166,7 +4276,7 @@
 		(fields_autoplaced yes)
 		(uuid "061c3953-50aa-4ba4-a498-7d3fc29da976")
 		(property "Reference" "C26"
-			(at 54.61 50.8062 0)
+			(at 54.61 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4176,8 +4286,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 54.61 53.3462 0)
+		(property "Value" "100nF"
+			(at 54.61 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4209,7 +4319,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 52.07 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 52.07 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 52.07 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 52.07 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 52.07 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4403,7 +4557,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 179.07 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -4457,7 +4611,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 179.07 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 179.07 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 179.07 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 179.07 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 179.07 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -4469,6 +4667,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 179.07 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 179.07 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -4501,7 +4710,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 96.52 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -4555,7 +4764,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 96.52 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 96.52 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 96.52 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 96.52 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 96.52 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4567,6 +4820,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 96.52 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 96.52 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4677,7 +4941,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 173.99 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -4689,7 +4953,7 @@
 		(fields_autoplaced yes)
 		(uuid "12c42bcb-a023-4bc5-b17e-3a64871a103d")
 		(property "Reference" "C14"
-			(at 176.53 25.4062 0)
+			(at 176.53 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4699,8 +4963,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 176.53 27.9462 0)
+		(property "Value" "100nF"
+			(at 176.53 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4732,7 +4996,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 173.99 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 173.99 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 173.99 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 173.99 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 173.99 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -4794,13 +5102,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 41.91 36.83 0)
+			(at 44.45 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -4951,13 +5260,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 41.91 62.23 0)
+			(at 44.45 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -5162,7 +5472,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 265.43 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -5174,7 +5484,7 @@
 		(fields_autoplaced yes)
 		(uuid "19a382dc-29f7-4988-a62c-84c983b3c666")
 		(property "Reference" "C23"
-			(at 267.97 25.4062 0)
+			(at 267.97 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5184,8 +5494,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 267.97 27.9462 0)
+		(property "Value" "100nF"
+			(at 267.97 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5217,7 +5527,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 265.43 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 265.43 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 265.43 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 265.43 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 265.43 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5645,7 +5999,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 41.91 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -5657,7 +6011,7 @@
 		(fields_autoplaced yes)
 		(uuid "1b98e1f1-6945-462c-92c5-fc05aeac7453")
 		(property "Reference" "C1"
-			(at 44.45 25.4062 0)
+			(at 44.45 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5667,8 +6021,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 44.45 27.9462 0)
+		(property "Value" "100nF"
+			(at 44.45 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5700,7 +6054,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 41.91 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 41.91 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 41.91 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 41.91 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 41.91 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5738,7 +6136,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 162.56 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -5792,7 +6190,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 162.56 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 162.56 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 162.56 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 162.56 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 162.56 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5804,6 +6246,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 162.56 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 162.56 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5914,7 +6367,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 204.47 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -5926,7 +6379,7 @@
 		(fields_autoplaced yes)
 		(uuid "21587f49-0c2e-4f09-94d6-c924f2d41722")
 		(property "Reference" "C17"
-			(at 207.01 25.4062 0)
+			(at 207.01 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5936,8 +6389,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 207.01 27.9462 0)
+		(property "Value" "100nF"
+			(at 207.01 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5969,7 +6422,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 204.47 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 204.47 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 204.47 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 204.47 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 204.47 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -6397,7 +6894,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 96.52 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -6451,7 +6948,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 96.52 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 96.52 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 96.52 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 96.52 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 96.52 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -6463,6 +7004,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 96.52 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 96.52 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -6582,7 +7134,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 102.87 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -6594,7 +7146,7 @@
 		(fields_autoplaced yes)
 		(uuid "2f414168-b3fd-43c9-b461-cae6ce5323f8")
 		(property "Reference" "C31"
-			(at 105.41 50.8062 0)
+			(at 105.41 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6604,8 +7156,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 105.41 53.3462 0)
+		(property "Value" "100nF"
+			(at 105.41 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6637,7 +7189,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 102.87 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 102.87 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 102.87 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 102.87 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 102.87 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6840,7 +7436,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 194.31 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -6852,7 +7448,7 @@
 		(fields_autoplaced yes)
 		(uuid "303c8a8a-7a05-4c2a-831b-0c78eeb531c8")
 		(property "Reference" "C40"
-			(at 196.85 50.8062 0)
+			(at 196.85 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6862,8 +7458,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 196.85 53.3462 0)
+		(property "Value" "100nF"
+			(at 196.85 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6895,7 +7491,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 194.31 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 194.31 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 194.31 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 194.31 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 194.31 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7011,7 +7651,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 194.31 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -7023,7 +7663,7 @@
 		(fields_autoplaced yes)
 		(uuid "31cdcae3-7ca0-474c-9998-e5e1714bc5c9")
 		(property "Reference" "C16"
-			(at 196.85 25.4062 0)
+			(at 196.85 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7033,8 +7673,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 196.85 27.9462 0)
+		(property "Value" "100nF"
+			(at 196.85 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7066,7 +7706,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 194.31 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 194.31 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 194.31 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 194.31 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 194.31 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -7260,7 +7944,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 255.27 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -7272,7 +7956,7 @@
 		(fields_autoplaced yes)
 		(uuid "32a63705-6103-4643-a914-c85e5e9e0a6a")
 		(property "Reference" "C22"
-			(at 257.81 25.4062 0)
+			(at 257.81 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7282,8 +7966,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 257.81 27.9462 0)
+		(property "Value" "100nF"
+			(at 257.81 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7315,7 +7999,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 255.27 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 255.27 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 255.27 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 255.27 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 255.27 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -7752,7 +8480,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 82.55 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -7764,7 +8492,7 @@
 		(fields_autoplaced yes)
 		(uuid "3851b4c8-d4c3-41bf-aa23-5b8cee8aa27e")
 		(property "Reference" "C5"
-			(at 85.09 25.4062 0)
+			(at 85.09 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7774,8 +8502,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 85.09 27.9462 0)
+		(property "Value" "100nF"
+			(at 85.09 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7807,7 +8535,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 82.55 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 82.55 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 82.55 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 82.55 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 82.55 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -7923,7 +8695,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 245.11 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -7977,7 +8749,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 245.11 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 245.11 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 245.11 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 245.11 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 245.11 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7989,6 +8805,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 245.11 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 245.11 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8099,7 +8926,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 162.56 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -8153,7 +8980,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 162.56 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 162.56 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 162.56 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 162.56 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 162.56 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8165,6 +9036,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 162.56 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 162.56 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8197,7 +9079,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 102.87 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -8209,7 +9091,7 @@
 		(fields_autoplaced yes)
 		(uuid "3ed13af5-0ef3-4a1c-a166-53defc34d968")
 		(property "Reference" "C7"
-			(at 105.41 25.4062 0)
+			(at 105.41 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8219,8 +9101,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 105.41 27.9462 0)
+		(property "Value" "100nF"
+			(at 105.41 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8252,7 +9134,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 102.87 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 102.87 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 102.87 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 102.87 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 102.87 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8290,7 +9216,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 30.48 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -8344,7 +9270,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 30.48 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 30.48 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 30.48 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 30.48 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 30.48 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8356,6 +9326,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 30.48 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 30.48 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8544,7 +9525,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 214.63 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -8556,7 +9537,7 @@
 		(fields_autoplaced yes)
 		(uuid "4241858e-efe6-4775-87f4-6a62ba2453fd")
 		(property "Reference" "C42"
-			(at 217.17 50.8062 0)
+			(at 217.17 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8566,8 +9547,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 217.17 53.3462 0)
+		(property "Value" "100nF"
+			(at 217.17 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8599,7 +9580,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 214.63 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 214.63 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 214.63 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 214.63 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 214.63 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8637,7 +9662,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 129.54 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -8691,7 +9716,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 129.54 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 129.54 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 129.54 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 129.54 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 129.54 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8703,6 +9772,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 129.54 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 129.54 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8813,7 +9893,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 327.66 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -8867,7 +9947,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 327.66 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 327.66 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 327.66 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 327.66 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 327.66 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8879,6 +10003,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 327.66 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 327.66 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8989,7 +10124,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 228.6 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -9043,7 +10178,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 228.6 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 228.6 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 228.6 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 228.6 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 228.6 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9055,6 +10234,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 228.6 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 228.6 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9165,7 +10355,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 113.03 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -9219,7 +10409,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 113.03 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 113.03 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 113.03 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 113.03 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 113.03 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -9231,6 +10465,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 113.03 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 113.03 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -9341,7 +10586,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 46.99 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -9395,7 +10640,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 46.99 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 46.99 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 46.99 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 46.99 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 46.99 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9407,6 +10696,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 46.99 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 46.99 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9517,7 +10817,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 245.11 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -9571,7 +10871,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 245.11 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 245.11 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 245.11 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 245.11 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 245.11 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -9583,6 +10927,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 245.11 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 245.11 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -9693,7 +11048,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 143.51 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -9705,7 +11060,7 @@
 		(fields_autoplaced yes)
 		(uuid "5322ada9-21b6-41b0-ae60-62ecc786f246")
 		(property "Reference" "C11"
-			(at 146.05 25.4062 0)
+			(at 146.05 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9715,8 +11070,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 146.05 27.9462 0)
+		(property "Value" "100nF"
+			(at 146.05 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9748,7 +11103,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 143.51 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 143.51 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 143.51 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 143.51 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 143.51 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -9942,7 +11341,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 184.15 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -9954,7 +11353,7 @@
 		(fields_autoplaced yes)
 		(uuid "55d33681-9f1b-45a9-8ace-4cf1cf352a45")
 		(property "Reference" "C39"
-			(at 186.69 50.8062 0)
+			(at 186.69 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9964,8 +11363,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 186.69 53.3462 0)
+		(property "Value" "100nF"
+			(at 186.69 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9997,7 +11396,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 184.15 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 184.15 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 184.15 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 184.15 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 184.15 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10113,7 +11556,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 204.47 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -10125,7 +11568,7 @@
 		(fields_autoplaced yes)
 		(uuid "560bab6b-3a42-48fa-b87f-dfecda27c97f")
 		(property "Reference" "C41"
-			(at 207.01 50.8062 0)
+			(at 207.01 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10135,8 +11578,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 207.01 53.3462 0)
+		(property "Value" "100nF"
+			(at 207.01 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10168,7 +11611,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 204.47 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 204.47 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 204.47 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 204.47 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 204.47 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10362,7 +11849,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 123.19 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -10374,7 +11861,7 @@
 		(fields_autoplaced yes)
 		(uuid "56ffe390-1f72-46b4-8988-561165587b46")
 		(property "Reference" "C33"
-			(at 125.73 50.8062 0)
+			(at 125.73 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10384,8 +11871,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 125.73 53.3462 0)
+		(property "Value" "100nF"
+			(at 125.73 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10417,7 +11904,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 123.19 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 123.19 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 123.19 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 123.19 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 123.19 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10533,7 +12064,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 133.35 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -10545,7 +12076,7 @@
 		(fields_autoplaced yes)
 		(uuid "5d8ebec7-3718-4b12-8a1c-515582c4e03c")
 		(property "Reference" "C10"
-			(at 135.89 25.4062 0)
+			(at 135.89 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10555,8 +12086,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 135.89 27.9462 0)
+		(property "Value" "100nF"
+			(at 135.89 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10588,7 +12119,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 133.35 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 133.35 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 133.35 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 133.35 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 133.35 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10704,7 +12279,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
+		(lib_id "InvenTree:CON-000002 - JST PH 3POS 2MM SMD ()")
 		(at 19.05 27.94 0)
 		(mirror y)
 		(unit 1)
@@ -10758,7 +12333,40 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "JST PH 3POS 2MM SMD"
+			(at 19.05 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CON-000002"
+			(at 19.05 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "27"
+			(at 19.05 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/27/"
 			(at 19.05 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -10802,6 +12410,17 @@
 				)
 			)
 		)
+		(property "KiCad Footprint" "Connector_JST:JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical"
+			(at 19.05 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4d00425b-781e-4edc-8bff-d53a0e1466d9")
 		)
@@ -10821,7 +12440,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 153.67 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -10833,7 +12452,7 @@
 		(fields_autoplaced yes)
 		(uuid "5f931d07-07f9-4a08-ad20-3eb20ab51837")
 		(property "Reference" "C12"
-			(at 156.21 25.4062 0)
+			(at 156.21 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10843,8 +12462,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 156.21 27.9462 0)
+		(property "Value" "100nF"
+			(at 156.21 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10876,7 +12495,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 153.67 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 153.67 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 153.67 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 153.67 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 153.67 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11148,7 +12811,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 46.99 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -11202,7 +12865,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 46.99 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 46.99 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 46.99 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 46.99 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 46.99 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -11214,6 +12921,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 46.99 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 46.99 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -11246,7 +12964,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 393.7 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -11300,7 +13018,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 393.7 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 393.7 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 393.7 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 393.7 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 393.7 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -11312,6 +13074,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 393.7 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 393.7 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -11344,7 +13117,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 92.71 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -11356,7 +13129,7 @@
 		(fields_autoplaced yes)
 		(uuid "6ead84ec-c222-4864-9ede-78f9cb985404")
 		(property "Reference" "C6"
-			(at 95.25 25.4062 0)
+			(at 95.25 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11366,8 +13139,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 95.25 27.9462 0)
+		(property "Value" "100nF"
+			(at 95.25 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11399,7 +13172,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 92.71 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 92.71 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 92.71 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 92.71 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 92.71 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11593,7 +13410,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 245.11 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -11605,7 +13422,7 @@
 		(fields_autoplaced yes)
 		(uuid "710affbe-6c16-43c9-a858-bf7b11b622e8")
 		(property "Reference" "C45"
-			(at 247.65 50.8062 0)
+			(at 247.65 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11615,8 +13432,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 247.65 53.3462 0)
+		(property "Value" "100nF"
+			(at 247.65 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11648,7 +13465,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 245.11 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 245.11 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 245.11 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 245.11 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 245.11 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11920,7 +13781,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 143.51 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -11932,7 +13793,7 @@
 		(fields_autoplaced yes)
 		(uuid "79582b63-dc0e-48e1-ab68-4ed42c75f3a0")
 		(property "Reference" "C35"
-			(at 146.05 50.8062 0)
+			(at 146.05 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11942,8 +13803,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 146.05 53.3462 0)
+		(property "Value" "100nF"
+			(at 146.05 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11975,7 +13836,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 143.51 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 143.51 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 143.51 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 143.51 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 143.51 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -12247,7 +14152,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 377.19 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -12301,7 +14206,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 377.19 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 377.19 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 377.19 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 377.19 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 377.19 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -12313,6 +14262,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 377.19 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 377.19 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -12423,7 +14383,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 255.27 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -12435,7 +14395,7 @@
 		(fields_autoplaced yes)
 		(uuid "80454295-df07-47c0-a776-72c01dc1470f")
 		(property "Reference" "C46"
-			(at 257.81 50.8062 0)
+			(at 257.81 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12445,8 +14405,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 257.81 53.3462 0)
+		(property "Value" "100nF"
+			(at 257.81 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12478,7 +14438,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 255.27 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 255.27 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 255.27 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 255.27 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 255.27 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -12594,7 +14598,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 30.48 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -12648,7 +14652,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 30.48 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 30.48 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 30.48 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 30.48 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 30.48 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -12660,6 +14708,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 30.48 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 30.48 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -12692,7 +14751,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 30.48 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -12746,7 +14805,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 30.48 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 30.48 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 30.48 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 30.48 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 30.48 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12758,6 +14861,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 30.48 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 30.48 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12868,7 +14982,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 195.58 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -12922,7 +15036,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 195.58 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 195.58 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 195.58 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 195.58 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 195.58 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -12934,6 +15092,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 195.58 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 195.58 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -12966,7 +15135,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 62.23 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -12978,7 +15147,7 @@
 		(fields_autoplaced yes)
 		(uuid "8b375fa2-91eb-45ee-9af9-45151b9b1e67")
 		(property "Reference" "C27"
-			(at 64.77 50.8062 0)
+			(at 64.77 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12988,8 +15157,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 64.77 53.3462 0)
+		(property "Value" "100nF"
+			(at 64.77 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13021,7 +15190,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 62.23 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 62.23 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 62.23 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 62.23 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 62.23 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13059,7 +15272,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 212.09 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -13113,7 +15326,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 212.09 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 212.09 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 212.09 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 212.09 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 212.09 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -13125,6 +15382,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 212.09 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 212.09 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -13258,13 +15526,14 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 41.91 41.91 0)
+			(at 44.45 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -13313,7 +15582,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 163.83 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -13325,7 +15594,7 @@
 		(fields_autoplaced yes)
 		(uuid "8ed160a7-c83f-4284-924b-d612d88c2e17")
 		(property "Reference" "C13"
-			(at 166.37 25.4062 0)
+			(at 166.37 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13335,8 +15604,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 166.37 27.9462 0)
+		(property "Value" "100nF"
+			(at 166.37 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13368,7 +15637,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 163.83 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 163.83 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 163.83 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 163.83 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 163.83 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -13562,7 +15875,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 224.79 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -13574,7 +15887,7 @@
 		(fields_autoplaced yes)
 		(uuid "946aacd8-4d99-4000-b11c-ed17ad4fe03a")
 		(property "Reference" "C43"
-			(at 227.33 50.8062 0)
+			(at 227.33 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13584,8 +15897,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 227.33 53.3462 0)
+		(property "Value" "100nF"
+			(at 227.33 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13617,7 +15930,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 224.79 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 224.79 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 224.79 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 224.79 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 224.79 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13733,7 +16090,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 146.05 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -13787,7 +16144,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 146.05 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 146.05 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 146.05 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 146.05 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 146.05 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -13799,6 +16200,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 146.05 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 146.05 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -13831,7 +16243,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 92.71 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -13843,7 +16255,7 @@
 		(fields_autoplaced yes)
 		(uuid "9843ea0a-6dab-4b64-b5f0-960979a520e3")
 		(property "Reference" "C30"
-			(at 95.25 50.8062 0)
+			(at 95.25 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13853,8 +16265,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 95.25 53.3462 0)
+		(property "Value" "100nF"
+			(at 95.25 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13886,7 +16298,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 92.71 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 92.71 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 92.71 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 92.71 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 92.71 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -14080,7 +16536,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 377.19 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -14134,7 +16590,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 377.19 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 377.19 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 377.19 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 377.19 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 377.19 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14146,6 +16646,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 377.19 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 377.19 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14178,7 +16689,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 80.01 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -14232,7 +16743,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 80.01 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 80.01 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 80.01 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 80.01 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 80.01 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -14244,6 +16799,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 80.01 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 80.01 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -14354,7 +16920,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 265.43 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -14366,7 +16932,7 @@
 		(fields_autoplaced yes)
 		(uuid "9fdca237-aef3-48b9-a10b-650263caee81")
 		(property "Reference" "C47"
-			(at 267.97 50.8062 0)
+			(at 267.97 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14376,8 +16942,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 267.97 53.3462 0)
+		(property "Value" "100nF"
+			(at 267.97 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14409,7 +16975,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 265.43 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 265.43 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 265.43 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 265.43 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 265.43 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -14447,7 +17057,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 123.19 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -14459,7 +17069,7 @@
 		(fields_autoplaced yes)
 		(uuid "a49fbdb8-f914-4432-a7f0-78e326819778")
 		(property "Reference" "C9"
-			(at 125.73 25.4062 0)
+			(at 125.73 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14469,8 +17079,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 125.73 27.9462 0)
+		(property "Value" "100nF"
+			(at 125.73 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14502,7 +17112,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 123.19 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 123.19 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 123.19 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 123.19 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 123.19 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -14540,7 +17194,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 195.58 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -14594,7 +17248,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 195.58 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 195.58 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 195.58 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 195.58 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 195.58 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14606,6 +17304,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 195.58 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 195.58 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14716,7 +17425,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 344.17 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -14770,7 +17479,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 344.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 344.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 344.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 344.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 344.17 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14782,6 +17535,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 344.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 344.17 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -15048,7 +17812,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 163.83 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -15060,7 +17824,7 @@
 		(fields_autoplaced yes)
 		(uuid "ad969633-e1fd-4ef0-87fc-bfa5c7db17fa")
 		(property "Reference" "C37"
-			(at 166.37 50.8062 0)
+			(at 166.37 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15070,8 +17834,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 166.37 53.3462 0)
+		(property "Value" "100nF"
+			(at 166.37 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15103,7 +17867,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 163.83 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 163.83 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 163.83 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 163.83 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 163.83 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -15141,7 +17949,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 41.91 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -15162,7 +17970,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 44.45 53.3462 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15195,7 +18003,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 41.91 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 41.91 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 41.91 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 41.91 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 41.91 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -15467,7 +18319,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 133.35 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -15479,7 +18331,7 @@
 		(fields_autoplaced yes)
 		(uuid "b44f6459-8288-4064-9edd-45f31b280e28")
 		(property "Reference" "C34"
-			(at 135.89 50.8062 0)
+			(at 135.89 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15489,8 +18341,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 135.89 53.3462 0)
+		(property "Value" "100nF"
+			(at 135.89 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15522,7 +18374,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 133.35 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 133.35 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 133.35 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 133.35 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 133.35 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -15560,7 +18456,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 113.03 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -15572,7 +18468,7 @@
 		(fields_autoplaced yes)
 		(uuid "b5e62494-f472-4a91-b1e2-bcacd147f50c")
 		(property "Reference" "C8"
-			(at 115.57 25.4062 0)
+			(at 115.57 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15582,8 +18478,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 115.57 27.9462 0)
+		(property "Value" "100nF"
+			(at 115.57 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15615,7 +18511,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 113.03 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 113.03 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 113.03 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 113.03 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 113.03 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -15731,7 +18671,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 52.07 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -15743,7 +18683,7 @@
 		(fields_autoplaced yes)
 		(uuid "b9728e0d-b733-4bd1-947e-e4242ae72891")
 		(property "Reference" "C2"
-			(at 54.61 25.4062 0)
+			(at 54.61 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15753,8 +18693,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 54.61 27.9462 0)
+		(property "Value" "100nF"
+			(at 54.61 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15786,7 +18726,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 52.07 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 52.07 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 52.07 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 52.07 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 52.07 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -15824,7 +18808,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 245.11 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -15836,7 +18820,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba91fdc8-9367-4643-b3f3-5e703758c609")
 		(property "Reference" "C21"
-			(at 247.65 25.4062 0)
+			(at 247.65 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15846,8 +18830,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 247.65 27.9462 0)
+		(property "Value" "100nF"
+			(at 247.65 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15879,7 +18863,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 245.11 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 245.11 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 245.11 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 245.11 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 245.11 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -15917,7 +18945,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 311.15 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -15971,7 +18999,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 311.15 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 311.15 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 311.15 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 311.15 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 311.15 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -15983,6 +19055,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 311.15 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 311.15 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16015,7 +19098,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 146.05 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -16069,7 +19152,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 146.05 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 146.05 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 146.05 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 146.05 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 146.05 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16081,6 +19208,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 146.05 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 146.05 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16191,7 +19329,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 113.03 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -16245,7 +19383,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 113.03 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 113.03 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 113.03 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 113.03 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 113.03 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16257,6 +19439,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 113.03 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 113.03 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16367,7 +19560,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 63.5 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -16421,7 +19614,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 63.5 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 63.5 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 63.5 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 63.5 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 63.5 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16433,6 +19670,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 63.5 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 63.5 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16543,7 +19791,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 72.39 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -16555,7 +19803,7 @@
 		(fields_autoplaced yes)
 		(uuid "c37498ec-cd9e-4b42-993b-3cba26b872a1")
 		(property "Reference" "C28"
-			(at 74.93 50.8062 0)
+			(at 74.93 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16565,8 +19813,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 74.93 53.3462 0)
+		(property "Value" "100nF"
+			(at 74.93 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16598,7 +19846,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 72.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 72.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 72.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 72.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 72.39 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -16659,13 +19951,14 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 41.91 16.51 0)
+			(at 44.45 20.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -16714,7 +20007,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 173.99 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -16726,7 +20019,7 @@
 		(fields_autoplaced yes)
 		(uuid "c3fc0459-3971-4e7b-96ce-dacf4bb981e9")
 		(property "Reference" "C38"
-			(at 176.53 50.8062 0)
+			(at 176.53 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16736,8 +20029,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 176.53 53.3462 0)
+		(property "Value" "100nF"
+			(at 176.53 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16769,7 +20062,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 173.99 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 173.99 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 173.99 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 173.99 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 173.99 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -16807,7 +20144,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 214.63 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -16819,7 +20156,7 @@
 		(fields_autoplaced yes)
 		(uuid "c4466599-e215-4af3-ae8e-52bfe8046ddb")
 		(property "Reference" "C18"
-			(at 217.17 25.4062 0)
+			(at 217.17 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16829,8 +20166,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 217.17 27.9462 0)
+		(property "Value" "100nF"
+			(at 217.17 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16862,7 +20199,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 214.63 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -16900,7 +20281,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 113.03 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -16912,7 +20293,7 @@
 		(fields_autoplaced yes)
 		(uuid "c5b64e7e-2f5e-4caf-9be4-a9cdf852c322")
 		(property "Reference" "C32"
-			(at 115.57 50.8062 0)
+			(at 115.57 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16922,8 +20303,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 115.57 53.3462 0)
+		(property "Value" "100nF"
+			(at 115.57 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16955,7 +20336,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 113.03 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 113.03 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 113.03 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 113.03 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 113.03 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -17071,7 +20496,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 63.5 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -17125,7 +20550,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 63.5 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 63.5 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 63.5 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 63.5 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 63.5 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -17137,6 +20606,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 63.5 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 63.5 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -17247,7 +20727,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 278.13 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -17301,7 +20781,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 278.13 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 278.13 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 278.13 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 278.13 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 278.13 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17313,6 +20837,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 278.13 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 278.13 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17423,7 +20958,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 275.59 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -17435,7 +20970,7 @@
 		(fields_autoplaced yes)
 		(uuid "cd68be61-0aa7-4821-ac8f-e795c292a768")
 		(property "Reference" "C24"
-			(at 278.13 25.4062 0)
+			(at 278.13 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17445,8 +20980,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 278.13 27.9462 0)
+		(property "Value" "100nF"
+			(at 278.13 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17478,7 +21013,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 275.59 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 275.59 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 275.59 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 275.59 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 275.59 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -17603,7 +21182,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 80.01 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -17657,7 +21236,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 80.01 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 80.01 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 80.01 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 80.01 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 80.01 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17669,6 +21292,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 80.01 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 80.01 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17701,7 +21335,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 294.64 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -17755,7 +21389,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 294.64 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 294.64 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 294.64 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 294.64 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 294.64 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17767,6 +21445,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 294.64 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 294.64 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17799,7 +21488,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 129.54 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -17853,7 +21542,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 129.54 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 129.54 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 129.54 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 129.54 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 129.54 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17865,6 +21598,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 129.54 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 129.54 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17897,7 +21641,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 360.68 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -17951,7 +21695,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 360.68 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 360.68 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 360.68 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 360.68 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 360.68 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -17963,6 +21751,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 360.68 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 360.68 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -17995,7 +21794,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 224.79 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -18007,7 +21806,7 @@
 		(fields_autoplaced yes)
 		(uuid "d8bbd373-8e46-45bf-89fc-0bf68b2c12f4")
 		(property "Reference" "C19"
-			(at 227.33 25.4062 0)
+			(at 227.33 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18017,8 +21816,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 227.33 27.9462 0)
+		(property "Value" "100nF"
+			(at 227.33 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18050,7 +21849,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 224.79 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 224.79 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 224.79 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 224.79 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 224.79 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -18166,7 +22009,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 179.07 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -18220,7 +22063,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 179.07 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 179.07 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 179.07 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 179.07 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 179.07 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -18232,6 +22119,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 179.07 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 179.07 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -18342,7 +22240,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 278.13 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -18396,7 +22294,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 278.13 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 278.13 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 278.13 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 278.13 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 278.13 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -18408,6 +22350,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 278.13 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 278.13 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -18596,7 +22549,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 261.62 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -18650,7 +22603,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 261.62 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 261.62 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 261.62 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 261.62 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 261.62 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -18662,6 +22659,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 261.62 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 261.62 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -18694,7 +22702,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 311.15 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -18748,7 +22756,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 311.15 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 311.15 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 311.15 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 311.15 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 311.15 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -18760,6 +22812,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 311.15 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 311.15 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -18792,7 +22855,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 72.39 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -18804,7 +22867,7 @@
 		(fields_autoplaced yes)
 		(uuid "e2a7081c-24ed-4200-84e4-f512803d414c")
 		(property "Reference" "C4"
-			(at 74.93 25.4062 0)
+			(at 74.93 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18814,8 +22877,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 74.93 27.9462 0)
+		(property "Value" "100nF"
+			(at 74.93 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18847,7 +22910,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 72.39 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 72.39 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 72.39 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 72.39 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 72.39 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -18885,7 +22992,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 212.09 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -18939,7 +23046,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 212.09 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 212.09 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 212.09 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 212.09 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 212.09 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -18951,6 +23102,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 212.09 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 212.09 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -18983,7 +23145,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 62.23 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -18995,7 +23157,7 @@
 		(fields_autoplaced yes)
 		(uuid "e56fb682-2d66-4587-abe5-e2704a0c329e")
 		(property "Reference" "C3"
-			(at 64.77 25.4062 0)
+			(at 64.77 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19005,8 +23167,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 64.77 27.9462 0)
+		(property "Value" "100nF"
+			(at 64.77 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19038,7 +23200,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 62.23 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 62.23 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 62.23 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 62.23 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 62.23 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -19154,7 +23360,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 344.17 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -19208,7 +23414,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 344.17 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 344.17 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 344.17 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 344.17 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 344.17 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -19220,6 +23470,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 344.17 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 344.17 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -19330,7 +23591,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 234.95 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -19342,7 +23603,7 @@
 		(fields_autoplaced yes)
 		(uuid "ea089ced-08fc-4dbe-aba9-6a8b5ec8be32")
 		(property "Reference" "C44"
-			(at 237.49 50.8062 0)
+			(at 237.49 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19352,8 +23613,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 237.49 53.3462 0)
+		(property "Value" "100nF"
+			(at 237.49 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19385,7 +23646,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 234.95 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 234.95 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 234.95 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 234.95 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 234.95 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -19813,7 +24118,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 393.7 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -19867,7 +24172,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 393.7 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 393.7 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 393.7 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 393.7 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 393.7 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -19879,6 +24228,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 393.7 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 393.7 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -19911,7 +24271,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 184.15 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -19923,7 +24283,7 @@
 		(fields_autoplaced yes)
 		(uuid "f168176c-b638-468f-a94c-2306261957f1")
 		(property "Reference" "C15"
-			(at 186.69 25.4062 0)
+			(at 186.69 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19933,8 +24293,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 186.69 27.9462 0)
+		(property "Value" "100nF"
+			(at 186.69 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19966,7 +24326,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 184.15 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 184.15 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 184.15 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 184.15 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 184.15 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -20004,7 +24408,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 234.95 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -20016,7 +24420,7 @@
 		(fields_autoplaced yes)
 		(uuid "f1abfd72-5f49-4a65-bf29-2d0d3baafe0e")
 		(property "Reference" "C20"
-			(at 237.49 25.4062 0)
+			(at 237.49 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20026,8 +24430,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 237.49 27.9462 0)
+		(property "Value" "100nF"
+			(at 237.49 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20059,7 +24463,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 234.95 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 234.95 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 234.95 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 234.95 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 234.95 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -20097,7 +24545,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 82.55 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -20109,7 +24557,7 @@
 		(fields_autoplaced yes)
 		(uuid "f1c04731-4626-4ebc-b4b2-31abe180704d")
 		(property "Reference" "C29"
-			(at 85.09 50.8062 0)
+			(at 85.09 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20119,8 +24567,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 85.09 53.3462 0)
+		(property "Value" "100nF"
+			(at 85.09 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20152,7 +24600,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 82.55 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 82.55 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 82.55 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 82.55 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 82.55 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -20268,7 +24760,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 261.62 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -20322,7 +24814,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 261.62 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 261.62 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 261.62 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 261.62 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 261.62 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -20334,6 +24870,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 261.62 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 261.62 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -20366,7 +24913,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()")
 		(at 153.67 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -20378,7 +24925,7 @@
 		(fields_autoplaced yes)
 		(uuid "f6a54223-b10d-4266-ad40-ee53c825a74e")
 		(property "Reference" "C36"
-			(at 156.21 50.8062 0)
+			(at 156.21 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20388,8 +24935,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 156.21 53.3462 0)
+		(property "Value" "100nF"
+			(at 156.21 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20421,7 +24968,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
+			(at 153.67 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 153.67 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 153.67 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 153.67 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 153.67 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -20459,7 +25050,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 327.66 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -20513,7 +25104,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 327.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 327.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 327.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 327.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 327.66 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -20525,6 +25160,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 327.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 327.66 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -20635,7 +25281,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 360.68 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -20689,7 +25335,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 360.68 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 360.68 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 360.68 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 360.68 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 360.68 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -20701,6 +25391,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 360.68 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 360.68 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -20811,7 +25512,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 294.64 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -20865,7 +25566,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 294.64 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 294.64 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 294.64 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 294.64 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 294.64 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -20877,6 +25622,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 294.64 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 294.64 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -21143,7 +25899,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KTANE:WS2812B-6028")
+		(lib_id "InvenTree:LED-000007 - WS2812B-6028 (Addressable RGB LED, reverse-mount 6028, 4-pin)")
 		(at 228.6 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -21197,7 +25953,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Addressable RGB LED, reverse-mount 6028, 4-pin"
+			(at 228.6 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-6028"
+			(at 228.6 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000007"
+			(at 228.6 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "150"
+			(at 228.6 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
 			(at 228.6 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -21209,6 +26009,17 @@
 			)
 		)
 		(property "DIGIKEY" "STOCK/AliExpress"
+			(at 228.6 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 228.6 128.27 0)
 			(hide yes)
 			(show_name no)
