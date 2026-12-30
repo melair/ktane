@@ -186,11 +186,44 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
+		(property "Description" "JST PH 3POS 2MM SMD"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7cbde36f-ba33-4e75-b60b-3abae1fb22be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/27/"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bd47bd7-dd75-4232-9b11-684a110ec1ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "27"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5183c43-b8eb-4149-9636-de163e3578c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CON-000002"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d40552bc-7ea4-48e8-a3c4-57d5a4831959")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -235,7 +268,20 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "KiCad Footprint" "Connector_JST:JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2112eb18-34e0-4201-ac71-9a7e8055633a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector_JST:JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical")
 		(path "/98ba69e0-1a41-4c56-9480-c4c14f26c053")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -1105,7 +1151,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1µF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "5c99ca6a-2062-4568-abde-16c1d8c5e56e")
@@ -1127,11 +1173,66 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "1uF 6.3V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "90b767d2-b232-454b-b423-eaa2fce5ff6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/86/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aca44a6d-348d-46df-85e0-b6cff6ddd40d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "86"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e79e0359-3549-44c3-8092-6d9959185bd5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000016"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb85014a-ba01-42c2-931f-34d57aef46b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89b8db00-4909-4e3d-ae6b-e3703a62ee99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "1276-1024-1-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dde7636-132a-491d-916a-0dadbb18f1f9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1150,7 +1251,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/95580fd5-6e13-4a45-a612-acacb7976aba")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -1263,7 +1364,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1µF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "8702411a-e912-41d7-980c-50b35cab502a")
@@ -1285,11 +1386,66 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "1uF 6.3V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cf85e811-dc8f-47bb-b549-2d981a556d0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/86/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc8792a8-9916-4135-b9a3-accf09a999f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "86"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e13d6e6a-61b1-4e7e-b7dd-40c868d03fcc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000016"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a279996-9a77-48a3-9bfc-15cad4273f65")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d9556c7b-f1a5-4454-93ab-091dd3d9f625")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "1276-1024-1-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee8cf026-1964-44a1-aa1d-e154c88f689f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1308,7 +1464,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/6c6efad3-e743-487a-9e5b-0d2fcdf3dd5f")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -1422,7 +1578,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "4.7kΩ"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "73e5a739-3bf4-4863-8c3b-12b2428fad8f")
@@ -1444,11 +1600,55 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "4.7KΩ 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3df8ff7e-523e-4302-847f-02f91b19d72c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/64/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2955523-a885-495c-8cb2-de9f42844fcb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "64"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c688ffa0-1160-4e3f-bdfb-3d3b38786b8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "RES-000013"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89380b47-eafb-455c-af37-1fb243fe63f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be79d1f7-424f-47fd-a6c7-9464df796600")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1493,7 +1693,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/8c6e1102-5588-43d4-9587-7e6cd6192611")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -1606,7 +1806,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "d4cbe504-0da1-4c5f-9973-47ab92052f05")
@@ -1628,11 +1828,66 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eb916b4f-6d96-4f94-b394-b9621b4918ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fea6b5f9-83b9-44c5-bce7-619e3996cafe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d423be5-c87b-413c-8225-ff7f8011a7d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bf4aa74-4ba5-44ff-b8fc-825cd4a9d937")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bc101b7-c28f-4f5f-ad79-5744fa344e46")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "1276-1005-1-ND"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b3143f3-9f5e-4c29-a609-da5fd1f8379e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1651,7 +1906,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/7c3f4dde-af8b-46fd-b2d2-6d9570a95161")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -1764,7 +2019,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1µF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "afee7fc4-9b64-41bf-929e-011efb67e13e")
@@ -1786,11 +2041,66 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "1uF 6.3V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3957a6e3-a265-4c4f-9533-6584bc990a73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/86/"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54c0da62-bc8a-4ee1-83e7-e016783bd551")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "86"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f811812-91df-45ca-a936-1004db4bb563")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000016"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "340e52f6-6218-4a91-93fd-894af1866ff3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d0ff246-4f27-4be5-9c71-a761b0d5d967")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "1276-1024-1-ND"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "907022e7-d111-420d-994c-98dd32d7cc45")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1809,7 +2119,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/02091cc3-8bc7-4ece-a484-575a3c1fc8b6")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -1922,7 +2232,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "2a2549a7-589b-46e4-9f62-82ab7c984b4d")
@@ -1944,11 +2254,66 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "10c75ed9-5e0a-4903-846b-18d52fc6b925")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2459a98e-dcd1-42c4-9b41-fff007cc0597")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cfbbff9-fc2e-4356-9d15-7f1572b66df1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0450466-dfab-456a-bab0-f4d39db93093")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "604f95dc-c402-42e6-a61e-27df2e75cdf4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "1276-1005-1-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b89f0511-859a-48a5-807c-3d51eeb24439")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1967,7 +2332,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/0b75fd1f-819b-4b71-9a15-ecb714620617")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -2096,7 +2461,7 @@
 				(justify right)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Sullins%20PDFs/SFH11-PxxC-Dxx-ST-xx%2011160-C.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2108,7 +2473,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "2x08 2.54mm Vertical Keyed Receptacle"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2120,7 +2485,43 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK"
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/128/"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1d65d30-6ad2-486e-a344-5581239c6430")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "128"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eec9f4ef-be3e-4e14-986e-ba0227458551")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CON-000019"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d9339e26-093a-428b-ab2c-8367cddb46bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DIGIKEY" "S9196-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2664,7 +3065,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "4.7kΩ"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "a4cb0e59-4289-4ad2-b584-4dac17ed2311")
@@ -2686,11 +3087,55 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "4.7KΩ 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5ed136fb-f45c-4d8c-bab8-4a280515c103")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/64/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be787e98-ea6f-445c-b191-34f3972686d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "64"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9ca3038-b3fa-432e-9577-6b8e6bfde960")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "RES-000013"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d552db1-4dfc-4706-8977-e4845d879b56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a83ac7a-2176-4de8-869c-9087f096ae2c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2735,7 +3180,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/3bf899e4-208e-44f9-8354-51035ab2def5")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -2848,7 +3293,7 @@
 				)
 			)
 		)
-		(property "Value" "47uF"
+		(property "Value" "47µF"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "7f688dea-79d9-46f8-ad2e-93bf80517f6f")
@@ -2870,11 +3315,55 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "47uF 6.3V X5R 0805"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "13bb67e2-f736-46e3-8b6c-7245e568c1ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/139/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2ff8088-3fe0-4089-a416-7b307c36aa64")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "139"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bb515e9-da94-4789-8497-9195921c7684")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000028"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "992758d8-f8cb-4ad5-9f08-cf52190e06d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aabcfb4b-0d10-4669-9352-0d8e557d76d4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2906,7 +3395,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0805_2012Metric")
 		(path "/4da11fd6-388a-43b1-b632-c84aecba8587")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -3019,7 +3508,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1µF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "f56a92e7-1055-4abf-ab1c-644a9356d659")
@@ -3041,11 +3530,66 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "1uF 6.3V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c4e01770-4c31-456b-89c5-dacdfd1a640c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/86/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af021aab-4594-4847-b3ba-2098fb26ccf9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "86"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13fb827a-2af1-47ef-aa2e-e0f58cacefdc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000016"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c6b6083-0e91-4953-b23b-9c515d7cd64e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "297ed6d8-8ef6-422e-9522-f11731651a1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "1276-1024-1-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bea5ea07-b195-41b7-bd0f-1e2a2a3ffed1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3064,7 +3608,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/b75281dd-1232-4268-9014-2c2d7f914263")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -3177,7 +3721,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "aaeaf107-2726-42e0-8f49-d7862789d16a")
@@ -3199,11 +3743,66 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "63adadea-6782-4dc3-9c27-d23ce9d65005")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d269b72-4eab-4946-a58d-6c828317dd72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a6e17b9-7e46-400b-92a9-3258aea2ffc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2dd068cf-a697-4fba-9487-b3e37b6e098c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82b36a9d-88f3-475d-bd79-3b4f32a96320")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "1276-1005-1-ND"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b63270ac-f924-48d4-915a-44582508a4ab")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3222,7 +3821,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/ed3d4113-c376-49c3-a51e-e4e21ba05336")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -3335,7 +3934,7 @@
 				)
 			)
 		)
-		(property "Value" "47uF"
+		(property "Value" "47µF"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "c0e6431a-2c7a-42f6-8e30-9a027cb29f07")
@@ -3357,11 +3956,55 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "47uF 6.3V X5R 0805"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fc434fea-d841-4c2d-aed7-31e85e9adef2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/139/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7b373f6-cfe5-462b-b48b-79bedae850b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "139"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b838c86-be13-4731-a0b7-0577f907c5c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000028"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e9473e6-e8f0-41a8-93af-f44633aa8db5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba5bd49c-8281-4baf-84e1-ae4576f750d6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3393,7 +4036,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0805_2012Metric")
 		(path "/22b47e6e-cfef-494a-b965-dafd2e31923a")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -3506,7 +4149,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10µF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "bdd49e46-3a81-479c-99b8-0c9ddc56f654")
@@ -3528,11 +4171,66 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "10uF 10V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "130eeb45-ac96-4e2f-83dd-b245513d6c04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/100/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "409fcd31-6d6c-4827-8b37-a9826bb1e85f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "100"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f611e1ef-18ed-4ed4-8b4c-4a02ab0efbfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000022"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19ff2ba9-6607-46e9-9487-98fd1707d788")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c6863d0-d0e9-4762-a488-b163907bae66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "490-GRM188Z71A106KA73DCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c0bfbda-abdb-47fe-bab1-1cf7bd70b935")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3551,7 +4249,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/9036d8c0-3d33-49b6-80f1-5df13651edad")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -3665,7 +4363,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "4.7kΩ"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "a3f7eb9b-f99d-45fa-acc5-5761419e04a5")
@@ -3687,11 +4385,55 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "4.7KΩ 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3d4b2369-891e-4a39-a326-6f1e582d4081")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/64/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c9f5aad-3813-4144-9131-941dce080743")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "64"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d5a8353-a4e5-4a99-84a2-10cbe441dc36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "RES-000013"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "146fa8db-6087-46c9-ac5a-c1ba2c50b4c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "121c5754-8d05-4431-9710-3e5f741ce4ce")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3736,7 +4478,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/9cb1c0cf-fecc-4b8b-9454-9b39d4317d1d")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -3849,7 +4591,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "9c37ce31-70ae-4667-aad9-c47344dbf555")
@@ -3871,11 +4613,66 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e72a558b-4e35-4748-94b8-17f53c0e4bbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bea0c4c1-9c89-4566-b939-3c24dd3b6f59")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "443f1713-d52f-43f9-a1de-8ba5579dc2cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ff46787-7229-4545-8ab0-efe2981677fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72cc8f97-ff1f-462e-a25d-b83fc74bca77")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "1276-1005-1-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ffe336d8-9e3d-4673-b083-479d6b239ec1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3894,7 +4691,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/5d798f04-b535-4453-b782-b7ef6c907f14")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -4030,11 +4827,44 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
+		(property "Description" "JST PH 3POS 2MM SMD"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f96ebc05-a07e-46a3-af53-8b9c4bf2540a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/27/"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26049e5e-533f-4f3c-9aaf-03811c4a49ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "27"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9f6982f-d272-4319-9227-24598010e278")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CON-000002"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "976a5485-2902-4277-8001-7d34d0d60108")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4079,7 +4909,20 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "KiCad Footprint" "Connector_JST:JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20376a4c-147b-4ac4-ba40-01028bc5c5f8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector_JST:JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical")
 		(path "/e4af55f4-f4de-4196-bb78-4a27abd21aa0")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -4531,11 +5374,55 @@
 				)
 			)
 		)
-		(property "Description" "Low capacitance bidirectional double ESD protection diode"
+		(property "Description" "3.3V Standoff 14V Clamp at 12A Dual Bidirectional ESD Diode SOT-23"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "04319f5f-3ab0-42f8-8583-a2bccd338e1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "1727-PESD3V3S2BTRCT-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ccae261-ef2e-4c17-b454-566bd454640c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/140/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c889abd-ba9a-47d5-a2e2-82022f37aa9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "140"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd18bf97-88f7-4768-84b5-2251ea06ae73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "TVS-000006"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "033133d7-e458-48cc-a1fa-fc09af24daca")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4554,7 +5441,20 @@
 				)
 			)
 		)
-		(property ki_fp_filters "D*SOD?882")
+		(property "KiCad Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2b0e402-374d-4201-8cc3-932f6faa1a36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Package_TO_SOT_SMD:SOT-23")
 		(path "/5558bdf7-3d89-42b8-9f6d-ff15786acc16")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -4891,7 +5791,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "e57e333e-571a-414a-91fb-51f2b6882a7c")
@@ -4913,11 +5813,66 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b72952b6-d3ba-46c1-8c53-07ba526c60ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c075e47f-d2ad-4ced-8dea-47d373a8186f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f681b1c9-210d-4e73-885a-2aae7816e627")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed501cc8-adf0-4792-b567-73530d7c66e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ac3400d-d52c-4ae3-b0ff-e2d0e23d85ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "1276-1005-1-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "718e8933-4f4a-4b74-948d-377c9ef22d57")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4936,7 +5891,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/d447d163-b096-492a-8a37-eebd2c993a9e")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -5072,11 +6027,44 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
+		(property "Description" "JST PH 2POS 2MM SMD"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4087f7cd-592c-4917-84ee-5095a1f9c3aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/26/"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62156c98-10a7-4aec-92f8-efe01bc062e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "26"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0df3ec7b-b959-4506-9bb8-62c527caeb99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CON-000001"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "506befc0-761e-41d6-93d8-d6c1841a4e0f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5121,7 +6109,20 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "KiCad Footprint" "Connector_JST:JST_PH_B2B-PH-SM4-TB_1x02-1MP_P2.00mm_Vertical"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8beb3d3-3698-4786-a8cc-d3a3d1e01d44")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector_JST:JST_PH_B2B-PH-SM4-TB_1x02-1MP_P2.00mm_Vertical")
 		(path "/4a960f42-d20b-4ed0-820d-1c41e4975dda")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -5530,7 +6531,7 @@
 				)
 			)
 		)
-		(property "Value" "TLV320DAC32"
+		(property "Value" "TLV320DAC32IRHBR"
 			(at 0 3.8 90)
 			(layer "F.Fab")
 			(uuid "4dea2eee-fded-4f62-9d40-65d284ede53f")
@@ -5552,11 +6553,55 @@
 				)
 			)
 		)
-		(property "Description" "LOW POWER STEREO AUDIO DAC FOR PORTABLE AUDIO/TELEPHONY"
+		(property "Description" "DAC 24 b 96k I2C, Serial 32-VQFN (5x5)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cbbdc791-c7d6-4fb8-955f-6939eedb1c0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/47/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb240c74-fded-4d63-828d-df1377d28df3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "47"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "609b4b65-19da-4bc5-9920-f59a0f6905c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "IC-000027"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ccad42e-307b-4f73-b5c7-e87c36cb75bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "296-50548-1-ND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba201aa4-fe95-4ed9-8dc1-1583518a9652")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5575,6 +6620,20 @@
 				)
 			)
 		)
+		(property "KiCad Footprint" "Package_DFN_QFN:VQFN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm_ThermalVias"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26ab6578-765e-4826-933e-82b2164e94e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Package_DFN_QFN:VQFN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm_ThermalVias")
 		(path "/889c071c-a605-4a9d-9577-4228fabdab07")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -6422,7 +7481,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "4.7kΩ"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "274dd41b-61e1-4572-8e0d-1f409168f2b0")
@@ -6444,11 +7503,55 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "4.7KΩ 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "af5c310a-7b44-42c8-9eb6-7abc0e36bb9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/64/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af7cb450-f316-414d-afb5-d3d782fdd601")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "64"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc830ac9-81a7-4bb4-b437-948aa26947eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "RES-000013"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91ac7e76-f390-4fa7-ac60-ad7bfce85a31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f52c3338-68f3-46a1-a6ed-68f07e3dd480")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6493,7 +7596,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/141c559f-523a-4c95-ab80-f64b1ccab23f")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
@@ -6607,7 +7710,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "4.7kΩ"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "1dcf68c8-083f-436a-833b-9a0682e0286f")
@@ -6629,11 +7732,55 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "4.7KΩ 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8e8ce65c-a76f-4431-bdfd-7c8ecd0103eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/64/"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6da7036-2f0f-4131-8960-f1f0343665a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "64"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb73d71a-4383-42ee-bd96-a0ad6d0e365e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "RES-000013"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f5781c6-1e78-459c-9dde-e6f719c3a9a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17988fb4-c684-41a9-8280-2a20f91f5a20")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6678,7 +7825,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/474fe0bd-0cb8-4689-b904-2b3cef377a65")
 		(sheetname "/")
 		(sheetfile "LocalAudio.kicad_sch")
