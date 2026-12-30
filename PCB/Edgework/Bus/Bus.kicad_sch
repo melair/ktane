@@ -2582,17 +2582,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 110.49 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "d6ffa983-0525-449a-bee1-0a84c5c33a3a")
 		)
@@ -2665,17 +2654,6 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 22.86 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 22.86 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2795,17 +2773,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/67/"
-			(at 68.58 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P120HCT-ND"
 			(at 68.58 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3290,17 +3257,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 22.86 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "Bus"
 				(path "/08e34f69-4388-4e8d-ab0d-4bb429b357cf"
@@ -3398,17 +3354,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/109/"
-			(at 78.74 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK"
 			(at 78.74 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3729,17 +3674,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
-			(at 158.75 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a425cce9-f2ee-4677-a322-03081265a34d")
 		)
@@ -3810,17 +3744,6 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 34.29 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK"
 			(at 34.29 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4182,17 +4105,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/13/"
-			(at 133.35 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "24FC01T-I/OTCT-ND"
 			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4574,17 +4486,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
-			(at 168.91 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
 			(at 168.91 30.48 0)
 			(hide yes)
 			(show_name no)

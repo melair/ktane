@@ -4705,17 +4705,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/ALIEXPRESS"
-			(at 29.21 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
 			(at 29.21 118.11 0)
 			(hide yes)
@@ -4830,17 +4819,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/104/"
-			(at 52.07 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/Toby"
 			(at 52.07 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5009,17 +4987,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/24/"
-			(at 66.04 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CDSOT23-T24CANCT-ND"
 			(at 66.04 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -5322,17 +5289,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/104/"
-			(at 123.19 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/Toby"
 			(at 123.19 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5751,17 +5707,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "P120HCT-ND"
-			(at 31.75 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "b21a2777-be0a-4a2b-9898-3e935e6f2cba")
 		)
@@ -6108,17 +6053,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CM1293A-04SOOSCT-ND"
-			(at 241.3 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "Package_TO_SOT_SMD:SC-74-6_1.55x2.9mm_P0.95mm"
 			(at 241.3 44.45 0)
 			(hide yes)
@@ -6334,17 +6268,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CM1293A-04SOOSCT-ND"
-			(at 185.42 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "Package_TO_SOT_SMD:SC-74-6_1.55x2.9mm_P0.95mm"
 			(at 185.42 44.45 0)
 			(hide yes)
@@ -6473,17 +6396,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/105/"
-			(at 85.09 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/ALIEXPRESS"
 			(at 85.09 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7084,17 +6996,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/Toby"
-			(at 97.79 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:PinHeader_2x05_P2.54mm_VerticalAndHorizontal_Centered"
 			(at 97.79 82.55 0)
 			(hide yes)
@@ -7233,17 +7134,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/103/"
-			(at 41.91 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/Toby"
 			(at 41.91 82.55 0)
 			(hide yes)
 			(show_name no)

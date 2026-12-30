@@ -3918,17 +3918,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 215.9 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "0a033ea8-fb01-4806-8c06-749dfcd46961")
 		)
@@ -4616,17 +4605,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "P51.0KHCT-ND"
-			(at 119.38 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "f0f17617-ad4b-4b58-a632-f5e290c15ac3")
 		)
@@ -4697,17 +4675,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 215.9 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 215.9 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4841,17 +4808,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
-			(at 80.01 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "06335dbc-9731-473b-9dee-fdde504a6cdb")
 		)
@@ -4932,17 +4888,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 215.9 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "ed1e0ff6-0cbc-4961-8169-157e200b643a")
 		)
@@ -5010,17 +4955,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 215.9 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 215.9 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5133,17 +5067,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/6/"
-			(at 139.7 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "296-25789-1-ND"
 			(at 139.7 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5461,17 +5384,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 215.9 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 215.9 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6164,17 +6076,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 104.14 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "ba87d570-3bd3-4099-95fa-1d78f95b3a5a")
 		)
@@ -6245,17 +6146,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 215.9 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 215.9 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6389,17 +6279,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "P2.00KHCT-ND"
-			(at 119.38 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "51655155-9b4e-4b0e-950a-9871b20ffa69")
 		)
@@ -6471,17 +6350,6 @@
 			)
 		)
 		(property "Description" "Digital Potentiometer 50k Ohm 1 Circuit 257 Taps I2C Interface 8-MSOP"
-			(at 99.06 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "MCP4561T-503E/MSCT-ND"
 			(at 99.06 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6624,17 +6492,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 215.9 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 215.9 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -6928,17 +6785,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 62.23 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "91fff55b-8636-4425-8fd0-5c990f79b5fd")
 		)
@@ -7009,17 +6855,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 215.9 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 215.9 85.09 0)
 			(hide yes)
 			(show_name no)

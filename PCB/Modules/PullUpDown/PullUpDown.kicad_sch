@@ -3530,17 +3530,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "S9171-ND"
-			(at 96.52 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical-Centered"
 			(at 96.52 41.91 0)
 			(hide yes)
@@ -3774,17 +3763,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/128/"
-			(at 48.26 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "S9196-ND"
 			(at 48.26 49.53 0)
 			(hide yes)
 			(show_name no)

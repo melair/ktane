@@ -9288,17 +9288,6 @@
 				)
 			)
 		)
-		(property "MOUSER" " 595-TAS5733LDCAR "
-			(at 334.01 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:HTSSOP-48_6.1x12.5mm_P0.5mm_EP_3.6x6.4"
 			(at 334.01 147.32 0)
 			(hide yes)
@@ -9576,28 +9565,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 287.02 157.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-2079-1-ND"
-			(at 287.02 157.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a53df169-08f2-40de-b521-71230f01363f")
 		)
@@ -9715,28 +9682,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/82/"
-			(at 322.58 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 322.58 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-CL10B104KB8NNNLCT-ND"
 			(at 322.58 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -10027,28 +9972,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 269.24 120.65 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-2087-1-ND"
-			(at 269.24 120.65 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "3db9d5cc-c9d5-47a6-b160-e63fd5371641")
 		)
@@ -10252,28 +10175,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 287.02 143.51 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-2079-1-ND"
-			(at 287.02 143.51 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "617503bf-f596-4e7b-9491-05717b814875")
 		)
@@ -10389,28 +10290,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/64/"
-			(at 274.32 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 274.32 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P4.70KHCT-ND"
 			(at 274.32 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -10544,39 +10423,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1078-1-ND"
-			(at 356.87 143.51 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" ""
-			(at 356.87 143.51 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 356.87 143.51 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "18cca49a-748d-4c96-9bde-ec0da50cd53f")
 		)
@@ -10682,28 +10528,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/26/"
-			(at 391.16 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 391.16 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "455-B2B-PH-SM4-TBCT-ND"
 			(at 391.16 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10841,39 +10665,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/73/"
-			(at 373.38 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-7009-1-ND"
-			(at 373.38 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" ""
-			(at 373.38 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
 			(at 373.38 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -11153,28 +10944,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "553-BWVS00808040150M00CT-ND"
-			(at 367.03 143.51 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 367.03 143.51 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "Inductor_SMD:L_APV_ANR8040"
 			(at 367.03 143.51 0)
 			(hide yes)
@@ -11312,28 +11081,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 256.54 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P4.70KHCT-ND"
-			(at 256.54 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "8b1a2227-0bcf-4a8c-84ee-705280b111e7")
 		)
@@ -11460,28 +11207,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 289.56 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "PCE3839CT-ND"
-			(at 289.56 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "bdbe5303-e51a-4648-8598-19ffc24ab656")
 		)
@@ -11597,28 +11322,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/53/"
 			(at 271.78 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 271.78 157.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P470HCT-ND"
-			(at 271.78 157.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11832,28 +11535,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 302.26 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-CL10B104KB8NNNLCT-ND"
-			(at 302.26 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "e918ed45-8b20-42a8-8987-063aabcf05ea")
 		)
@@ -11970,28 +11651,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
-			(at 257.81 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 257.81 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
 			(at 257.81 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -12127,28 +11786,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 279.4 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1098-1-ND"
-			(at 279.4 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "c20666d6-da0c-4113-a255-f9b7a459117d")
 		)
@@ -12231,17 +11868,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 36.83 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Sim.Device" ""
 			(at 36.83 243.84 0)
 			(hide yes)
@@ -12254,17 +11880,6 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 36.83 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
 			(at 36.83 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -12384,28 +11999,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/53/"
 			(at 271.78 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 271.78 143.51 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P470HCT-ND"
-			(at 271.78 143.51 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12606,28 +12199,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "ALIEXPRESS/STOCK"
-			(at 337.82 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 337.82 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
 			(at 337.82 63.5 0)
 			(hide yes)
@@ -12765,28 +12336,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 203.2 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P4.70KHCT-ND"
-			(at 203.2 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "cf2b2d1e-338c-45a2-a920-7756f661a74f")
 		)
@@ -12869,17 +12418,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 36.83 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Sim.Device" ""
 			(at 36.83 237.49 0)
 			(hide yes)
@@ -12892,17 +12430,6 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 36.83 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
 			(at 36.83 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -13012,28 +12539,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/2/"
-			(at 275.59 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "31-DMN2310U-7CT-ND"
-			(at 275.59 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
 			(at 275.59 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -13163,28 +12668,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/26/"
-			(at 391.16 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 391.16 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "455-B2B-PH-SM4-TBCT-ND"
 			(at 391.16 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -13332,28 +12815,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 274.32 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 274.32 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "2242052f-fd7f-4f20-ae05-be7a4d72d0ea")
 		)
@@ -13458,28 +12919,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/92/"
 			(at 367.03 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "553-BWVS00808040150M00CT-ND"
-			(at 367.03 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 367.03 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13704,28 +13143,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 269.24 125.73 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 269.24 125.73 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "77d230bd-5a2f-490b-9149-c6bf88931884")
 		)
@@ -13841,28 +13258,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/76/"
 			(at 308.61 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 308.61 193.04 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-6530-1-ND"
-			(at 308.61 193.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13988,28 +13383,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/58/"
-			(at 360.68 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 360.68 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P18.0KHCT-ND"
 			(at 360.68 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -14224,28 +13597,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 247.65 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P4.70KHCT-ND"
-			(at 247.65 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "57161ae6-96ab-49dc-9aae-118f4097e6a1")
 		)
@@ -14362,39 +13713,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/73/"
-			(at 373.38 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-7009-1-ND"
-			(at 373.38 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" ""
-			(at 373.38 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
 			(at 373.38 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -14531,28 +13849,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 288.29 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-2087-1-ND"
-			(at 288.29 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a0df2120-456b-4b7e-bd83-1d3eb9c9d2fd")
 		)
@@ -14667,39 +13963,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/77/"
 			(at 356.87 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1078-1-ND"
-			(at 356.87 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" ""
-			(at 356.87 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 356.87 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14988,39 +14251,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1009-1-ND"
-			(at 356.87 128.27 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" ""
-			(at 356.87 128.27 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 356.87 128.27 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "9f23c547-ac65-4a09-9173-d0c1c8f84538")
 		)
@@ -15138,28 +14368,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/89/"
-			(at 335.28 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 335.28 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "PCE3839CT-ND"
 			(at 335.28 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -15450,28 +14658,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 265.43 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P4.70KHCT-ND"
-			(at 265.43 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "49c65aeb-bb5c-4d9d-87ca-c36e96d47213")
 		)
@@ -15664,28 +14850,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "4518-SI2307ACT-ND"
-			(at 309.88 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 309.88 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 309.88 63.5 0)
 			(hide yes)
@@ -15804,28 +14968,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/92/"
 			(at 367.03 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "553-BWVS00808040150M00CT-ND"
-			(at 367.03 128.27 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 367.03 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15972,28 +15114,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 287.02 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
-			(at 287.02 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "41202a8d-8f76-4e12-9292-bf9dbe41db66")
 		)
@@ -16098,28 +15218,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/92/"
 			(at 367.03 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "553-BWVS00808040150M00CT-ND"
-			(at 367.03 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 367.03 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16653,28 +15751,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 262.89 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-2087-1-ND"
-			(at 262.89 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a24bd5c3-144c-4892-a4e0-9544ab7ac909")
 		)
@@ -16790,28 +15866,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/67/"
 			(at 298.45 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 298.45 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P120HCT-ND"
-			(at 298.45 63.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16947,28 +16001,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 220.98 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P4.70KHCT-ND"
-			(at 220.98 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "cff90b4c-3e6e-4f23-bedc-572a2204b55f")
 		)
@@ -17051,17 +16083,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 36.83 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Sim.Device" ""
 			(at 36.83 231.14 0)
 			(hide yes)
@@ -17074,17 +16095,6 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 36.83 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
 			(at 36.83 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -17282,39 +16292,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/73/"
-			(at 373.38 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-7009-1-ND"
-			(at 373.38 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" ""
-			(at 373.38 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
 			(at 373.38 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -17527,28 +16504,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 289.56 125.73 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 289.56 125.73 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "9d2b2d78-bebe-4ae9-9864-ab4a192a21e9")
 		)
@@ -17675,39 +16630,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-7009-1-ND"
-			(at 373.38 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" ""
-			(at 373.38 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 373.38 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "1e9ab7be-6a7e-4249-9470-687cff2b35d7")
 		)
@@ -17790,17 +16712,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 36.83 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Sim.Device" ""
 			(at 36.83 224.79 0)
 			(hide yes)
@@ -17813,17 +16724,6 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 36.83 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
 			(at 36.83 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -17942,39 +16842,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/74/"
 			(at 356.87 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1009-1-ND"
-			(at 356.87 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" ""
-			(at 356.87 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 356.87 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18179,28 +17046,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
 			(at 299.72 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 299.72 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 299.72 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18565,28 +17410,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 265.43 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P120HCT-ND"
-			(at 265.43 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "4ce893f5-7bd4-482e-bb51-736e96c9bb9f")
 		)
@@ -18703,28 +17526,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/79/"
 			(at 279.4 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 279.4 149.86 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1098-1-ND"
-			(at 279.4 149.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19083,28 +17884,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 143.51 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "ALIEXPRESS/STOCK"
-			(at 143.51 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered"
 			(at 143.51 132.08 0)
 			(hide yes)
@@ -19367,28 +18146,6 @@
 				)
 			)
 		)
-		(property "MOUSER" ""
-			(at 299.72 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 299.72 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "4cf82fda-d08a-4ca6-a907-751d1f37b3e0")
 		)
@@ -19505,28 +18262,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/64/"
-			(at 212.09 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER" ""
-			(at 212.09 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P4.70KHCT-ND"
 			(at 212.09 198.12 0)
 			(hide yes)
 			(show_name no)

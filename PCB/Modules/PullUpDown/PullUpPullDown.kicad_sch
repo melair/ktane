@@ -2714,17 +2714,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "10-ERJ-H3G0R00VCT-ND"
-			(at 121.92 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "555636ea-661a-431f-bcc7-f762f184882b")
 		)
@@ -2858,17 +2847,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/20/"
-			(at 58.42 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "DMG2301L-7DICT-ND"
 			(at 58.42 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3025,17 +3003,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/2/"
-			(at 58.42 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "31-DMN2310U-7CT-ND"
 			(at 58.42 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3423,17 +3390,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
-			(at 30.48 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "7e96ff36-bd8b-4f1c-ac89-f85a899e5a6f")
 		)
@@ -3577,17 +3533,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
-			(at 30.48 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
 			(at 30.48 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3749,17 +3694,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "P120HCT-ND"
-			(at 45.72 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "747c9458-04a2-424c-8df3-1151349bd047")
 		)
@@ -3902,17 +3836,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/69/"
 			(at 53.34 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "10-ERJ-H3G0R00VCT-ND"
-			(at 53.34 31.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4504,17 +4427,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "10-ERJ-H3G0R00VCT-ND"
-			(at 68.58 31.75 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "dbe53534-a5ed-4745-a2d4-b70371b97c2e")
 		)
@@ -4648,17 +4560,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/18/"
-			(at 91.44 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "D1213A-01SO-7DICT-ND"
 			(at 91.44 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4825,17 +4726,6 @@
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/69/"
 			(at 57.15 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "10-ERJ-H3G0R00VCT-ND"
-			(at 57.15 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

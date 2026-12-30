@@ -3582,17 +3582,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CKN12220-1-ND"
-			(at 101.6 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Sim.Device" ""
 			(at 101.6 34.29 0)
 			(hide yes)
@@ -3991,17 +3980,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 88.9 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Sim.Device" ""
 			(at 88.9 39.37 0)
 			(hide yes)
@@ -4139,17 +4117,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 163.83 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4452,17 +4419,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
-			(at 88.9 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
 			(at 88.9 29.21 0)
 			(hide yes)
 			(show_name no)

@@ -5918,17 +5918,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 92.71 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "8d9943a0-30e0-4fcc-926f-acf21b5b98b5")
 		)
@@ -6044,17 +6033,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
-			(at 35.56 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
 			(at 35.56 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6190,17 +6168,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 35.56 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "5ef84500-5c7e-46eb-af36-7dbd32237ad7")
 		)
@@ -6271,17 +6238,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 266.7 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 266.7 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6394,17 +6350,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/17/"
-			(at 182.88 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CM1293A-04SOOSCT-ND"
 			(at 182.88 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6906,17 +6851,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 309.88 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "648c54c6-631b-4d7f-95e0-6fdbe6d34ff6")
 		)
@@ -6984,17 +6918,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 290.83 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 290.83 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7161,17 +7084,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 309.88 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "aa8c718c-cc67-4b17-a2f7-51120c9643d4")
 		)
@@ -7316,17 +7228,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 233.68 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 233.68 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7492,17 +7393,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 266.7 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "cd265bd7-4a69-45ec-87e6-445e3806b122")
 		)
@@ -7570,17 +7460,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 233.68 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 233.68 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7746,17 +7625,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 290.83 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "d750b445-8616-4582-85c0-d90f0696ee4d")
 		)
@@ -7826,17 +7694,6 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 344.17 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 344.17 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -7921,17 +7778,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 309.88 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "07c6527b-58d4-45e1-a82e-e09e6dc07a26")
 		)
@@ -7999,17 +7845,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 266.7 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 266.7 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -8252,17 +8087,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 233.68 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "7237316f-6d4d-401b-abaa-f7e29460496d")
 		)
@@ -8330,17 +8154,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 266.7 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 266.7 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8428,17 +8241,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 233.68 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "beedf1a3-4b6c-44db-bed1-f133d9d3c972")
 		)
@@ -8516,17 +8318,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 290.83 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "52254e38-c463-4bf0-8412-639957e96669")
 		)
@@ -8594,17 +8385,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 233.68 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 233.68 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -8727,17 +8507,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/84/"
-			(at 104.14 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-2087-1-ND"
 			(at 104.14 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8873,17 +8642,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/110/"
-			(at 177.8 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 177.8 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -9115,17 +8873,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 250.19 -1.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 250.19 -1.27 0)
 			(hide yes)
 			(show_name no)
@@ -9453,17 +9200,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 344.17 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "Widget"
 				(path "/54591a7f-b6c5-4ebf-9cf1-e545fe53609d"
@@ -9528,17 +9264,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 233.68 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 233.68 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -9618,17 +9343,6 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 344.17 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 344.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9758,17 +9472,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
-			(at 316.23 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a425cce9-f2ee-4677-a322-03081265a34d")
 		)
@@ -9839,17 +9542,6 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 165.1 -16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 165.1 -16.51 0)
 			(hide yes)
 			(show_name no)
@@ -10188,17 +9880,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 309.88 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "7a66b929-3474-42e7-9ea8-2df4afb4461e")
 		)
@@ -10266,17 +9947,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 233.68 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 233.68 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -10389,17 +10059,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/4/"
-			(at 294.64 10.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "296-THVD1420DRLRCT-ND"
 			(at 294.64 10.16 0)
 			(hide yes)
 			(show_name no)
@@ -10704,17 +10363,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/3/"
-			(at 83.82 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "497-STM32G070KBT6-ND"
 			(at 83.82 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -11034,17 +10682,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1948-1-ND"
-			(at 128.27 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Sim.Device" ""
 			(at 128.27 151.13 0)
 			(hide yes)
@@ -11137,17 +10774,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 233.68 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 233.68 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11391,17 +11017,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 344.17 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "Widget"
 				(path "/54591a7f-b6c5-4ebf-9cf1-e545fe53609d"
@@ -11511,17 +11126,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
-			(at 326.39 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
 			(at 326.39 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11647,17 +11251,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/88/"
-			(at 140.97 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1948-1-ND"
 			(at 140.97 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -11847,17 +11440,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 233.68 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "05e1b51f-b864-458c-91ab-d954c6d1d0e1")
 		)
@@ -11925,17 +11507,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 233.68 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 233.68 127 0)
 			(hide yes)
 			(show_name no)
@@ -12181,17 +11752,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 290.83 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a86d9dfa-4b60-49c5-8abb-361cc51412b9")
 		)
@@ -12259,17 +11819,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 233.68 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 233.68 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -12424,17 +11973,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 233.68 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 233.68 102.87 0)
 			(hide yes)
 			(show_name no)

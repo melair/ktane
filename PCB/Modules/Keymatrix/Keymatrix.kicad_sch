@@ -6088,17 +6088,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 195.58 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 195.58 105.41 0)
 			(hide yes)
@@ -6237,17 +6226,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 195.58 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 195.58 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6406,17 +6384,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 147.32 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 147.32 120.65 0)
 			(hide yes)
@@ -6555,17 +6522,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 50.8 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 50.8 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -6846,17 +6802,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 147.32 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 147.32 118.11 0)
 			(hide yes)
@@ -6995,17 +6940,6 @@
 			)
 		)
 		(property "Description" "1 Circuit IC Switch 8-to-1 120Ohm 16-DHVQFN (2.5x3.5)"
-			(at 127 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1727-6049-1-ND"
 			(at 127 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7174,17 +7108,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 99.06 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 99.06 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7465,17 +7388,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 243.84 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 243.84 115.57 0)
 			(hide yes)
@@ -7625,17 +7537,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
-			(at 30.48 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Package" "0603"
 			(at 30.48 97.79 0)
 			(hide yes)
@@ -7752,17 +7653,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 99.06 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 99.06 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -7921,17 +7811,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 50.8 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 50.8 120.65 0)
 			(hide yes)
@@ -8070,17 +7949,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 243.84 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 243.84 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8240,17 +8108,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
-			(at 223.52 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Package" "0603"
 			(at 223.52 97.79 0)
 			(hide yes)
@@ -8367,17 +8224,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 99.06 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 99.06 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8536,17 +8382,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 195.58 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 195.58 107.95 0)
 			(hide yes)
@@ -8685,17 +8520,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 50.8 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 50.8 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -8933,17 +8757,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 195.58 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 195.58 110.49 0)
 			(hide yes)
@@ -9093,17 +8906,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
-			(at 127 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Package" "0603"
 			(at 127 97.79 0)
 			(hide yes)
@@ -9220,17 +9022,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 243.84 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 243.84 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9466,17 +9257,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 243.84 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 243.84 113.03 0)
 			(hide yes)
@@ -9615,17 +9395,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 243.84 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 243.84 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -9814,17 +9583,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "S9196-ND"
-			(at 46.99 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Sim.Device" ""
 			(at 46.99 48.26 0)
 			(hide yes)
@@ -9961,17 +9719,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 243.84 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 243.84 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -10130,17 +9877,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 195.58 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 195.58 113.03 0)
 			(hide yes)
@@ -10279,17 +10015,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 243.84 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 243.84 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -10606,17 +10331,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 50.8 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 50.8 110.49 0)
 			(hide yes)
@@ -10755,17 +10469,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 99.06 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 99.06 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10924,17 +10627,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 99.06 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 99.06 110.49 0)
 			(hide yes)
@@ -11073,17 +10765,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 147.32 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 147.32 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -11526,17 +11207,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 99.06 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 99.06 115.57 0)
 			(hide yes)
@@ -11675,17 +11345,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 147.32 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 147.32 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11844,17 +11503,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 147.32 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 147.32 113.03 0)
 			(hide yes)
@@ -11993,17 +11641,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 147.32 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 147.32 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -12162,17 +11799,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 50.8 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 50.8 107.95 0)
 			(hide yes)
@@ -12311,17 +11937,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 147.32 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 147.32 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -12480,17 +12095,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 50.8 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 50.8 118.11 0)
 			(hide yes)
@@ -12629,17 +12233,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 195.58 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 195.58 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -12920,17 +12513,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 99.06 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 99.06 120.65 0)
 			(hide yes)
@@ -13069,17 +12651,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 147.32 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 147.32 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -13229,17 +12800,6 @@
 			)
 		)
 		(property "Description" "10KΩ 1% 0.1W 0603"
-			(at 175.26 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
 			(at 175.26 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -13610,17 +13170,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 50.8 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 50.8 105.41 0)
 			(hide yes)
@@ -13848,17 +13397,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 99.06 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 99.06 113.03 0)
 			(hide yes)
@@ -14008,17 +13546,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "P10.0KHCT-ND"
-			(at 78.74 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Package" "0603"
 			(at 78.74 97.79 0)
 			(hide yes)
@@ -14135,17 +13662,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 195.58 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 195.58 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -14304,17 +13820,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
-			(at 243.84 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "DIO-000002"
 			(at 243.84 102.87 0)
 			(hide yes)
@@ -14453,17 +13958,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 195.58 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 195.58 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14691,17 +14185,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 200mA 0603"
-			(at 50.8 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "CD0603-B0240RCT-ND"
 			(at 50.8 102.87 0)
 			(hide yes)
 			(show_name no)

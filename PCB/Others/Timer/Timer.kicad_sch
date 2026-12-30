@@ -4377,17 +4377,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 52.07 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "a4adc4cd-5432-45c4-90a0-12b4eae3d995")
 		)
@@ -4669,17 +4658,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 179.07 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 179.07 128.27 0)
 			(hide yes)
@@ -4812,17 +4790,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 96.52 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 96.52 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5044,17 +5011,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 173.99 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 173.99 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5585,17 +5541,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 265.43 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "5cbbff4e-ba26-4756-a653-d03be4bd97a4")
 		)
@@ -6112,17 +6057,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 41.91 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "b2fdf837-331c-4434-9b95-7706c208bae4")
 		)
@@ -6238,17 +6172,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 162.56 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 162.56 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6470,17 +6393,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 204.47 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 204.47 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -7006,17 +6918,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 96.52 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 96.52 128.27 0)
 			(hide yes)
@@ -7106,17 +7007,6 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 342.9 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 342.9 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7237,17 +7127,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 102.87 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 102.87 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7418,17 +7297,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 342.9 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "Timer"
 				(path "/844f72e4-eeab-4fdc-b3b1-a9900658b458"
@@ -7539,17 +7407,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 194.31 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 194.31 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7754,17 +7611,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 194.31 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 194.31 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8047,17 +7893,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 255.27 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 255.27 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8384,17 +8219,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "NONE"
-			(at 342.9 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "Timer"
 				(path "/844f72e4-eeab-4fdc-b3b1-a9900658b458"
@@ -8583,17 +8407,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 82.55 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 82.55 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8797,17 +8610,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 245.11 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 245.11 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9038,17 +8840,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 162.56 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 162.56 128.27 0)
 			(hide yes)
@@ -9192,17 +8983,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 102.87 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "3edc8e5e-6c20-41a3-a517-ef1731378640")
 		)
@@ -9318,17 +9098,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 30.48 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 30.48 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9638,17 +9407,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 214.63 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "dba767b9-d4b3-415b-9268-8b1900bd92a8")
 		)
@@ -9764,17 +9522,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 129.54 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 129.54 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10005,17 +9752,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 327.66 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 327.66 102.87 0)
 			(hide yes)
@@ -10226,17 +9962,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 228.6 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 228.6 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10467,17 +10192,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 113.03 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 113.03 128.27 0)
 			(hide yes)
@@ -10688,17 +10402,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 46.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 46.99 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10929,17 +10632,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 245.11 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 245.11 128.27 0)
 			(hide yes)
@@ -11151,17 +10843,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 143.51 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 143.51 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11454,17 +11135,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 184.15 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "61692b6b-c8e1-490d-bcb8-c4f42a85d828")
 		)
@@ -11659,17 +11329,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 204.47 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 204.47 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11962,17 +11621,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 123.19 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "91a5ce20-e75c-4d29-abe8-18a9c335c2b4")
 		)
@@ -12177,17 +11825,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 133.35 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "1c8cae06-116f-4170-a302-d9606a9edc94")
 		)
@@ -12380,17 +12017,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "455-B3B-PH-SM4-TBCT-ND"
-			(at 19.05 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Sim.Device" ""
 			(at 19.05 27.94 0)
 			(hide yes)
@@ -12543,17 +12169,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 153.67 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 153.67 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12923,17 +12538,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 46.99 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 46.99 128.27 0)
 			(hide yes)
@@ -13066,17 +12670,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 393.7 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 393.7 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -13220,17 +12813,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 92.71 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 92.71 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -13513,17 +13095,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 245.11 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 245.11 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13894,17 +13465,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 143.51 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "92f5f8d0-34d9-4453-8b29-e8bf9235f674")
 		)
@@ -14264,17 +13824,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 377.19 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 377.19 128.27 0)
 			(hide yes)
@@ -14496,17 +14045,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 255.27 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "d56174b4-ce2f-4384-bfca-9749eb19ddf4")
 		)
@@ -14710,17 +14248,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 30.48 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 30.48 128.27 0)
 			(hide yes)
@@ -14853,17 +14380,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 30.48 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 30.48 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -15094,17 +14610,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 195.58 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 195.58 128.27 0)
 			(hide yes)
@@ -15248,17 +14753,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 62.23 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "575fd6e3-066a-448f-9d4e-5c1d2a694fa8")
 		)
@@ -15374,17 +14868,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 212.09 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 212.09 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -15695,17 +15178,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 163.83 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "03d3b88c-a047-4d43-83d7-6890f6226ac6")
 		)
@@ -15988,17 +15460,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 224.79 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "e23d77bd-84fd-4a70-ab7f-db6e1eb8f7b3")
 		)
@@ -16202,17 +15663,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 146.05 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 146.05 128.27 0)
 			(hide yes)
@@ -16346,17 +15796,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 92.71 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 92.71 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -16648,17 +16087,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 377.19 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 377.19 102.87 0)
 			(hide yes)
@@ -16791,17 +16219,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 80.01 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 80.01 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -17033,17 +16450,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 265.43 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "c80aa6c3-6da4-4a25-af1f-d0d387f75306")
 		)
@@ -17170,17 +16576,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 123.19 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "d5f9debe-e5d8-4cc9-9367-523ebe929918")
 		)
@@ -17296,17 +16691,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 195.58 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 195.58 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17527,17 +16911,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 344.17 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 344.17 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17925,17 +17298,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 163.83 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "794922b0-9415-47d9-92c2-1ae9e63f0bc5")
 		)
@@ -18051,17 +17413,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 41.91 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 41.91 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -18432,17 +17783,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 133.35 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "32af896e-d754-45c2-8ce1-2ea31034627e")
 		)
@@ -18559,17 +17899,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 113.03 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 113.03 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -18784,17 +18113,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 52.07 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "7407334d-41ba-471a-a9b6-e4d6de89adb5")
 		)
@@ -18921,17 +18239,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 245.11 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "8d068bdf-9bf1-4153-a822-39fc15efc5ad")
 		)
@@ -19047,17 +18354,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 311.15 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 311.15 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -19200,17 +18496,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 146.05 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 146.05 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -19441,17 +18726,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 113.03 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 113.03 102.87 0)
 			(hide yes)
@@ -19662,17 +18936,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 63.5 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 63.5 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -19904,17 +19167,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 72.39 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "3665562e-f82a-4f57-a4de-dffd39daee90")
 		)
@@ -20120,17 +19372,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 173.99 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "8fe92437-6137-4bf6-b779-f7b73ee28e7e")
 		)
@@ -20257,17 +19498,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 214.63 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "ac312d74-fe2d-4b16-85be-394a71be4248")
 		)
@@ -20384,17 +19614,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 113.03 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 113.03 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -20598,17 +19817,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 63.5 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 63.5 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -20829,17 +20037,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 278.13 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 278.13 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -21071,17 +20268,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 275.59 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "76a6980e-b8fa-41c4-91c0-f990211b68b2")
 		)
@@ -21154,17 +20340,6 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 342.9 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "NONE"
 			(at 342.9 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -21284,17 +20459,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 80.01 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 80.01 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -21447,17 +20611,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 294.64 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 294.64 102.87 0)
 			(hide yes)
@@ -21590,17 +20743,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 129.54 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 129.54 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -21753,17 +20895,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 360.68 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 360.68 128.27 0)
 			(hide yes)
@@ -21897,17 +21028,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 224.79 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 224.79 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -22111,17 +21231,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 179.07 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 179.07 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -22342,17 +21451,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 278.13 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 278.13 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -22661,17 +21759,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 261.62 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 261.62 102.87 0)
 			(hide yes)
@@ -22804,17 +21891,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 311.15 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 311.15 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -22968,17 +22044,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 72.39 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "bd622980-be13-4ef2-9aba-2db233059741")
 		)
@@ -23094,17 +22159,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 212.09 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 212.09 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -23248,17 +22302,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 62.23 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 62.23 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -23462,17 +22505,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 344.17 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 344.17 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -23694,17 +22726,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 234.95 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 234.95 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -24230,17 +23251,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 393.7 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 393.7 102.87 0)
 			(hide yes)
@@ -24384,17 +23394,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 184.15 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "960e44da-36e8-4207-bcc4-557607207ae6")
 		)
@@ -24521,17 +23520,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 234.95 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "87b55f78-7845-48f1-8e73-b2d38f3b3bd3")
 		)
@@ -24648,17 +23636,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
-			(at 82.55 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "1276-1005-1-ND"
 			(at 82.55 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -24872,17 +23849,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 261.62 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 261.62 128.27 0)
 			(hide yes)
@@ -25026,17 +23992,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "1276-1005-1-ND"
-			(at 153.67 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "8b68cbe8-2eb6-4d32-9f6b-bd4910692c9d")
 		)
@@ -25152,17 +24107,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 327.66 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 327.66 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -25393,17 +24337,6 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "STOCK/AliExpress"
-			(at 360.68 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "KiCad Footprint" "KTANE:LED_RGB_SMD_6028_2.8x3.5mm_Square"
 			(at 360.68 102.87 0)
 			(hide yes)
@@ -25614,17 +24547,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 294.64 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 294.64 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -26001,17 +24923,6 @@
 			)
 		)
 		(property "Part URL" "https://inventree.home.alastria.net/web/part/150/"
-			(at 228.6 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DIGIKEY" "STOCK/AliExpress"
 			(at 228.6 128.27 0)
 			(hide yes)
 			(show_name no)
