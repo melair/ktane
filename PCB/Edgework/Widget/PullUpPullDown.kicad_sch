@@ -527,7 +527,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "InvenTree:TRN-000001 - DMN2310U-7 (N-Channel Enhance FET 24V SOT-23-3)"
+		(symbol "InvenTree:TRN-000001 - DMN2310U-7 (N-Channel Enhance FET 20V SOT-23-3)"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -581,7 +581,7 @@
 					)
 				)
 			)
-			(property "Description" "N-Channel Enhance FET 24V SOT-23-3"
+			(property "Description" "N-Channel Enhance FET 20V SOT-23-3"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -647,7 +647,7 @@
 					)
 				)
 			)
-			(symbol "TRN-000001 - DMN2310U-7 (N-Channel Enhance FET 24V SOT-23-3)_0_1"
+			(symbol "TRN-000001 - DMN2310U-7 (N-Channel Enhance FET 20V SOT-23-3)_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -814,7 +814,7 @@
 					)
 				)
 			)
-			(symbol "TRN-000001 - DMN2310U-7 (N-Channel Enhance FET 24V SOT-23-3)_1_1"
+			(symbol "TRN-000001 - DMN2310U-7 (N-Channel Enhance FET 20V SOT-23-3)_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -2905,7 +2905,7 @@
 		)
 	)
 	(symbol
-		(lib_id "InvenTree:TRN-000001 - DMN2310U-7 (N-Channel Enhance FET 24V SOT-23-3)")
+		(lib_id "InvenTree:TRN-000001 - DMN2310U-7 (N-Channel Enhance FET 20V SOT-23-3)")
 		(at 59.69 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -2959,7 +2959,7 @@
 				)
 			)
 		)
-		(property "Description" "N-Channel Enhance FET 24V SOT-23-3"
+		(property "Description" "N-Channel Enhance FET 20V SOT-23-3"
 			(at 59.69 58.42 0)
 			(hide yes)
 			(show_name no)

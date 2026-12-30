@@ -10954,7 +10954,7 @@
 				)
 			)
 		)
-		(property "Description" "N-Channel Enhance FET 24V SOT-23-3"
+		(property "Description" "N-Channel Enhance FET 20V SOT-23-3"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13610,7 +13610,7 @@
 				)
 			)
 		)
-		(property "Description" "N-Channel Enhance FET 24V SOT-23-3"
+		(property "Description" "N-Channel Enhance FET 20V SOT-23-3"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
