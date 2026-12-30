@@ -2705,7 +2705,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "InvenTree:CON-000016 - 2x08 2.54mm Vertical IDC Header ()"
+		(symbol "KTANE:Submodule"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2722,7 +2722,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "2x08 2.54mm Vertical IDC Header"
+			(property "Value" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2732,7 +2732,7 @@
 					)
 				)
 			)
-			(property "Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered"
+			(property "Footprint" "KTANE:KTANE Submodule Connector V2 - Short"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2754,7 +2754,7 @@
 					)
 				)
 			)
-			(property "Description" "2x08 2.54mm Vertical IDC Header"
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2765,62 +2765,7 @@
 					)
 				)
 			)
-			(property "IPN" "CON-000016"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "InvenTree" "113"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "KiCad Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part URL" "https://inventree.home.alastria.net/web/part/113/"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CON-000016 - 2x08 2.54mm Vertical IDC Header ()_0_1"
+			(symbol "Submodule_0_1"
 				(rectangle
 					(start -11.43 19.05)
 					(end 11.43 -20.32)
@@ -2833,7 +2778,7 @@
 					)
 				)
 			)
-			(symbol "CON-000016 - 2x08 2.54mm Vertical IDC Header ()_1_1"
+			(symbol "Submodule_1_1"
 				(pin input line
 					(at -13.97 -11.43 0)
 					(length 2.54)
@@ -19282,7 +19227,7 @@
 		)
 	)
 	(symbol
-		(lib_id "InvenTree:CON-000016 - 2x08 2.54mm Vertical IDC Header ()")
+		(lib_id "KTANE:Submodule")
 		(at 45.72 49.53 0)
 		(unit 1)
 		(body_style 1)

@@ -150,6 +150,14 @@
 			(outputdirectory "")
 		)
 	)
+	(variants
+		(variant
+			(name "Chassis")
+		)
+		(variant
+			(name "Module")
+		)
+	)
 	(footprint "MountingHole:MountingHole_4.3mm_M4"
 		(layer "F.Cu")
 		(uuid "0a531877-18b5-43e1-9f51-ba3fc7888613")
@@ -217,6 +225,12 @@
 		(path "/fdaff430-272a-4b9a-8f50-e6fffc761879")
 		(sheetname "/")
 		(sheetfile "BackplaneConnector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -328,6 +342,12 @@
 		(path "/8a579c1a-88c6-4c4c-9b76-4e24bb350924")
 		(sheetname "/")
 		(sheetfile "BackplaneConnector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -816,6 +836,29 @@
 		(at 50.65 37)
 		(descr "Through hole straight pin header, 2x08, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x08 2.54mm double row")
+		(property "Reference" "J2"
+			(at 0 -11.27 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d256dd76-0a88-4fdd-a880-a6394c767888")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "IDC-T"
+			(at 0 11.27 0)
+			(layer "F.Fab")
+			(uuid "22633b6c-bc89-4f8a-b8be-0101b74b7e4a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -827,7 +870,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "2x08 2.54mm Vertical IDC Header"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -850,22 +893,12 @@
 				)
 			)
 		)
-		(property "Value" "IDC-T"
-			(at 0 11.27 0)
+		(property "IPN" "CON-000016"
+			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "22633b6c-bc89-4f8a-b8be-0101b74b7e4a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Reference" "J2"
-			(at 0 -11.27 0)
-			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d256dd76-0a88-4fdd-a880-a6394c767888")
+			(uuid "a5851a9a-78a0-42aa-bc67-0fa7e7e8fe2e")
 			(effects
 				(font
 					(size 1 1)
@@ -873,10 +906,57 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_2x??_*")
+		(property "InvenTree" "113"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f6d5ee8-c391-4f68-8ddc-7ec5117ca630")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b684d96-43df-47e1-81f7-f789178824a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/113/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43e324d1-ae03-42f1-8bbb-12bf2fbfa7e5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered")
 		(path "/0f21a014-ee9f-45e7-87d2-23f51106e6c7")
 		(sheetname "/")
 		(sheetfile "BackplaneConnector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "5" "7" "9" "11" "13" "15" "2" "4" "6" "8" "10" "12" "14"
+					"16"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1665,6 +1745,31 @@
 		(at 63.15 37 180)
 		(descr "Through hole straight pin header, 2x08, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x08 2.54mm double row")
+		(property "Reference" "J3"
+			(at 0 11.27 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "91028178-cd0c-440d-8cc6-c12de5fdd878")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "IDC-B"
+			(at 0 -11.27 0)
+			(layer "B.Fab")
+			(uuid "6bef27c0-65be-43d7-8e1a-51abae9c5fc9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "B.Fab")
@@ -1677,7 +1782,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "2x08 2.54mm Vertical IDC Header"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -1702,23 +1807,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "IDC-B"
-			(at 0 -11.27 0)
+		(property "IPN" "CON-000016"
+			(at 0 0 180)
+			(unlocked yes)
 			(layer "B.Fab")
-			(uuid "6bef27c0-65be-43d7-8e1a-51abae9c5fc9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Reference" "J3"
-			(at 0 11.27 0)
-			(layer "B.SilkS")
 			(hide yes)
-			(uuid "91028178-cd0c-440d-8cc6-c12de5fdd878")
+			(uuid "2b28cce1-9b47-4c88-ba83-3736dd5fcf60")
 			(effects
 				(font
 					(size 1 1)
@@ -1727,10 +1821,60 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_2x??_*")
+		(property "InvenTree" "113"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9f86f3dd-a671-49f0-8e65-d8500ebdc309")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8a436cd6-a75d-4459-bbeb-4c141319154d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/113/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1d59b31c-acf9-49cc-8114-accf9734906c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "KTANE:PinHeader_2x08_P2.54mm_Vertical_Centered")
 		(path "/f08eb038-2b26-4da6-be92-8da89ae97a57")
 		(sheetname "/")
 		(sheetfile "BackplaneConnector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "5" "7" "9" "11" "13" "15" "2" "4" "6" "8" "10" "12" "14"
+					"16"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2134,10 +2278,60 @@
 				(justify mirror)
 			)
 		)
+		(property "IPN" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "de4ff527-812a-4f8b-a54c-dab457f68858")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "64c412a5-eda5-429b-bfb8-f2dd4028951c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "37918bcc-08cb-4e5f-a749-a3fa33884a62")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/ecee8bf7-b753-41a9-8c53-7889fc7da268")
 		(sheetname "/")
 		(sheetfile "BackplaneConnector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "5" "7" "9" "11" "13" "15" "2" "4" "6" "8" "10" "12" "14"
+					"16"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2576,6 +2770,36 @@
 			(pinfunction "Pin_16_16")
 			(pintype "passive")
 			(uuid "967a88be-bfc2-4b92-bdc6-3aba3f25bc84")
+		)
+		(variant
+			(name "Chassis")
+			(field
+				(name "IPN")
+				(value "CON-000022")
+			)
+			(field
+				(name "InvenTree")
+				(value "154")
+			)
+			(field
+				(name "Part URL")
+				(value "https://inventree.home.alastria.net/web/part/154/")
+			)
+		)
+		(variant
+			(name "Module")
+			(field
+				(name "IPN")
+				(value "CON-000021")
+			)
+			(field
+				(name "InvenTree")
+				(value "153")
+			)
+			(field
+				(name "Part URL")
+				(value "https://inventree.home.alastria.net/web/part/153/")
+			)
 		)
 		(embedded_fonts no)
 	)
