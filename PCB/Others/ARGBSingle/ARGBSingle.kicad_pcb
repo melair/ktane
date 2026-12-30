@@ -890,7 +890,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "9b9a3933-2ebf-4c7f-8279-5bf79ad36538")
@@ -914,11 +914,59 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 10V X7R 0603"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "ad1a7fd7-fc9f-4828-9ff9-67b3fb6f9a50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/144/"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b212803d-861a-41cf-8a91-e56924c8ef65")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "144"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "62af2f92-bdc0-495e-aaa8-1b97e238ac1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "IPN" "CAP-000029"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0017f9c4-560b-46fc-a32c-6d585d62438c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "aa64685e-8620-4efe-b548-387135cc67bf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -953,7 +1001,7 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/3975f0d1-2c2e-4fc6-aaca-7a078c8b1768")
 		(sheetname "/")
 		(sheetfile "ARGBSingle.kicad_sch")
@@ -1081,7 +1129,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -1095,12 +1143,68 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "WS2812B-2020"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "cf24f23f-ada0-45bb-b826-f98834280abf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/33/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8f2cc271-a165-4062-9800-30083504c3de")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "33"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "28a59d9d-2146-4e9d-8c88-130238e0fbfc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "IPN" "LED-000003"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0b74ce2d-30c1-4d48-9b37-c51ae9f8ca04")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Package" "WS2812B-2020"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c7c2d2fa-28b4-4aa8-bbc6-d6e5b0b1d742")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1123,7 +1227,7 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "LED*WS2812*-2020_PLCC4*")
+		(property ki_fp_filters "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm")
 		(path "/aed10ee1-7c64-404b-af1a-0a110a1de203")
 		(sheetname "/")
 		(sheetfile "ARGBSingle.kicad_sch")

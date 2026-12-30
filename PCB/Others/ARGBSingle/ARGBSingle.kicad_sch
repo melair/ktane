@@ -134,7 +134,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Small"
+		(symbol "InvenTree:CAP-000029 - 0.1uF 10V X7R 0603 ()"
 			(pin_numbers
 				(hide yes)
 			)
@@ -158,7 +158,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "C_Small"
+			(property "Value" "100nF"
 				(at 0.254 -2.032 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -169,7 +169,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -191,7 +191,18 @@
 					)
 				)
 			)
-			(property "Description" "Unpolarized capacitor, small symbol"
+			(property "Description" "0.1uF 10V X7R 0603"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "IPN" "CAP-000029"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -202,7 +213,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "capacitor cap"
+			(property "InvenTree" "144"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -213,7 +224,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "C_*"
+			(property "Package" "0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -224,7 +235,29 @@
 					)
 				)
 			)
-			(symbol "C_Small_0_1"
+			(property "Part URL" "https://inventree.home.alastria.net/web/part/144/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Capacitor_SMD:C_0603_1608Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CAP-000029 - 0.1uF 10V X7R 0603 ()_0_1"
 				(polyline
 					(pts
 						(xy -1.524 0.508) (xy 1.524 0.508)
@@ -242,7 +275,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -250,7 +283,7 @@
 					)
 				)
 			)
-			(symbol "C_Small_1_1"
+			(symbol "CAP-000029 - 0.1uF 10V X7R 0603 ()_1_1"
 				(pin passive line
 					(at 0 2.54 270)
 					(length 2.032)
@@ -290,7 +323,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LED:WS2812B-2020"
+		(symbol "InvenTree:LED-000003 - WS2812B-2020 ()"
 			(pin_names
 				(offset 0.254)
 			)
@@ -333,7 +366,7 @@
 					(justify left top)
 				)
 			)
-			(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+			(property "Datasheet" ""
 				(at 2.54 -9.525 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -345,7 +378,7 @@
 					(justify left top)
 				)
 			)
-			(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(property "Description" "WS2812B-2020"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -356,7 +389,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "RGB LED NeoPixel Nano addressable"
+			(property "IPN" "LED-000003"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -367,7 +400,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED*WS2812*-2020_PLCC4*"
+			(property "InvenTree" "33"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -378,7 +411,40 @@
 					)
 				)
 			)
-			(symbol "WS2812B-2020_0_0"
+			(property "Package" "WS2812B-2020"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part URL" "https://inventree.home.alastria.net/web/part/33/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED-000003 - WS2812B-2020 ()_0_0"
 				(text "RGB"
 					(at 2.286 -4.191 0)
 					(effects
@@ -388,7 +454,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B-2020_0_1"
+			(symbol "LED-000003 - WS2812B-2020 ()_0_1"
 				(polyline
 					(pts
 						(xy 1.27 -2.54) (xy 1.778 -2.54)
@@ -485,7 +551,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B-2020_1_1"
+			(symbol "LED-000003 - WS2812B-2020 ()_1_1"
 				(pin output line
 					(at 7.62 0 180)
 					(length 2.54)
@@ -972,13 +1038,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 36.83 67.31 0)
+			(at 39.37 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -1027,7 +1094,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "InvenTree:CAP-000029 - 0.1uF 10V X7R 0603 ()")
 		(at 86.36 41.91 0)
 		(unit 1)
 		(body_style 1)
@@ -1039,7 +1106,7 @@
 		(fields_autoplaced yes)
 		(uuid "3975f0d1-2c2e-4fc6-aaca-7a078c8b1768")
 		(property "Reference" "C1"
-			(at 88.9 40.6462 0)
+			(at 88.9 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1049,8 +1116,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 88.9 43.1862 0)
+		(property "Value" "100nF"
+			(at 88.9 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1082,7 +1149,51 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 10V X7R 0603"
+			(at 86.36 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 86.36 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "CAP-000029"
+			(at 86.36 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "144"
+			(at 86.36 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/144/"
 			(at 86.36 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -1413,13 +1524,14 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 49.53 26.67 0)
+			(at 52.07 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -1491,13 +1603,14 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 86.36 31.75 0)
+			(at 88.9 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -1657,13 +1770,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 86.36 52.07 0)
+			(at 88.9 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -1800,7 +1914,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "InvenTree:LED-000003 - WS2812B-2020 ()")
 		(at 49.53 41.91 0)
 		(unit 1)
 		(body_style 1)
@@ -1843,7 +1957,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+		(property "Datasheet" "https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf"
 			(at 52.07 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -1855,7 +1969,51 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "WS2812B-2020"
+			(at 49.53 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WS2812B-2020"
+			(at 49.53 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "LED-000003"
+			(at 49.53 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "InvenTree" "33"
+			(at 49.53 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/33/"
 			(at 49.53 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -1922,13 +2080,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 49.53 57.15 0)
+			(at 52.07 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -2088,13 +2247,14 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 36.83 16.51 0)
+			(at 39.37 20.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
