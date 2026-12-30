@@ -167,7 +167,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 45)
 			(layer "F.Fab")
 			(uuid "fc53af2c-5237-4ec0-8e11-f80155a5fb58")
@@ -189,7 +189,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 45)
 			(layer "F.Fab")
 			(hide yes)
@@ -251,7 +251,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 225)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a7fbfb8-2bfa-4135-a631-fd4ce2fb1765")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 225)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b39cee6f-1ce9-4a15-9369-8f00aecb27e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 225)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6f06d78-9168-4c53-aedf-d9a47c41a828")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 225)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0ca391d-523a-4777-841c-1229d1ce66e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/834aa579-f8d1-4e6b-ab02-8136a4bc497e")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -609,7 +661,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "8pF 100V C0G 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -710,7 +762,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7604ad2-6717-433c-83fe-762d1ef7af8d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000017"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99f99bcc-14c1-4b33-a83c-89ddd747570b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "87"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6cc53ae1-f85c-43d5-b8ef-caaed4c478a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/87/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2e6e0eb-f2cc-45c8-ba1d-7e4c60b1e544")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/a2066dc3-78b4-4463-9b92-aa02963f9387")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -823,7 +927,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1µF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "d71e56e8-649c-4643-bdcc-7fc7d3a81cf8")
@@ -846,7 +950,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "1uF 10V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -870,7 +974,72 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "DIGIKEY" "1276-1946-1-ND"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e243883b-b1c7-4219-a9c8-0cbc66afa295")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "651b2f97-db0e-4da6-b3b1-0c6ac1ffd038")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000005"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8bd6482-94cb-445d-8831-529f38cafe6c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "75"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb49c850-83c3-4d8d-937d-133a080030d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/75/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82ecb422-8dcd-4d6d-b080-5439c7352e40")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/0860ab99-050c-418c-975c-12809cc373ea")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -983,7 +1152,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "e0d03c98-1f14-4afd-a468-38c81db1982a")
@@ -1005,7 +1174,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1067,7 +1236,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9c1d9c4-0052-4ce1-92f2-ebab2b604192")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "341a7900-0e1c-4164-ba13-b039bb08c3dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64ba4421-9229-4b25-9f35-a7b7e64c678e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a0cfe20-9ee4-45b0-a5f4-6ef8b4dac0f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/f55c9f00-9576-4d8f-ab3a-dfe87434da66")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -1291,7 +1512,7 @@
 				)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" "BT817Q-T"
 			(at 0 5.8 0)
 			(layer "F.Fab")
 			(uuid "1d2ab7f3-ba67-4602-93c7-0d84b94b9a09")
@@ -1302,7 +1523,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://brtchip.com/wp-content/uploads/2022/04/DS_BT817_8.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1313,7 +1534,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Video Processor, Captouch, 3 V to 3.6 V Input, VQFN-EP, 64Pin"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1336,6 +1557,72 @@
 				)
 			)
 		)
+		(property "FARNELL" "3580887"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57e1f167-150a-41fd-9b74-d86d73c50e82")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "IC-000031"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea2880ea-e570-4349-b984-44277f45f191")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "51"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2a6b733-9bcf-41b7-8878-75e655a2c5cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/51/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3257462e-e933-4ef2-ac97-812dfeeb5d05")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:VQFN-64-1EP2_9x9mm_P0.5mm_EP6.0x6.0mm_ThermalVias"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dadeb769-fc33-4ef5-b28e-7de633bb1689")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "KTANE:VQFN-64-1EP2_9x9mm_P0.5mm_EP6.0x6.0mm_ThermalVias")
 		(path "/c39aaaed-c293-40f8-a1a0-6a83fe124c8c")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -2687,7 +2974,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "50fa6827-509e-4aca-97b0-1ec93bc3a885")
@@ -2709,7 +2996,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2771,7 +3058,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2bea761-d7ac-483e-b2c8-e7fae12b9d73")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d55716e-378f-4b17-b9aa-92c0ef84c606")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d121d53a-1258-48d6-914a-dace8e82e80c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a77838a2-1cc3-473c-98db-8b847e81044a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/6600e2b2-f8d7-4fd7-a421-603be99636ba")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -2884,7 +3223,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7uF"
+		(property "Value" "4.7µF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "ea601496-1a7c-4c34-86d2-66701cd3e9fa")
@@ -2906,7 +3245,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "4.7uF 6.3V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2968,7 +3307,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13656586-627a-430a-bf7b-ecf3c6414550")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000014"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a52e226-54e4-49a7-87e8-854f321bf8a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "84"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4042599f-9f73-44f8-8059-e56938103619")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/84/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb711d24-e825-41c2-863f-9596ade87f2e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/2851f214-54d2-466a-8dd6-714b5dc810c5")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -3468,7 +3859,7 @@
 				)
 			)
 		)
-		(property "Value" "1μF"
+		(property "Value" "1µF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "095a857b-8ed6-4198-864a-01b09f867947")
@@ -3490,7 +3881,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "1uF 6.3V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3552,7 +3943,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5cab500b-f64f-4cc9-8885-27e6d6177681")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000016"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72c3694a-a567-47a2-9665-4e64d25b5cbd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "86"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef045421-f9c9-4da6-bed6-c3e805881c2c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/86/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6292bc5-ebbd-4bea-808d-0b33f570facf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/cbc403f6-0bb6-4950-b6a4-fec80b93a8f2")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -4262,7 +4705,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "a273ec40-7924-439a-9a76-bbad8c53af06")
@@ -4284,7 +4727,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4346,7 +4789,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8a812a4-3649-4249-8d73-fad31737d978")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78ea151d-cae8-4b65-bdd8-7f7bea9160b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2523a1ac-d2f9-4f77-980c-d04b5522e70f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a84f2c4a-4e55-4479-ad22-43a1dc80c6a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/313ad371-5138-4dae-80a9-b34bf663f3db")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -4469,7 +4964,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.raltron.com/webproducts/specs/CRYSTAL/R2520-12.000-8-1030-EXT-TR.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4480,7 +4975,7 @@
 				)
 			)
 		)
-		(property "Description" "Four pin crystal, GND on pins 2 and 4, small symbol"
+		(property "Description" "12 MHz Crystal 8pF 4-SMD 2.5 x 2.0mm"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4529,7 +5024,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Crystal*")
+		(property "IPN" "OSC-000004"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e57f353f-992b-4728-a11c-f9caee378d7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "135"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f68c097-c0b5-4e79-b7c3-fcb98d2b2d4b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/135/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91a1b3ba-7270-4208-8516-618780922e25")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "706e40dc-ee2e-492e-b6de-c8043d6b920b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm")
 		(path "/0b83badd-3068-4aaf-a5f2-061f2a04999a")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -4665,7 +5212,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10kΩ"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "281abd7f-4b82-48ea-acf1-695a8515898c")
@@ -4687,7 +5234,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "10KΩ 1% 0.1W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4749,7 +5296,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99f422cb-e292-433d-93ff-0fbf11afe003")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000017"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67cc0cd2-e2ec-40c4-9c5b-001927e10da8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "68"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "034d1181-2676-456c-bd62-0c4c05c6a75e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa298975-af8c-42a9-92e9-a82c2a35eca8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/d72eb882-a203-4b28-a5d2-608288b590b9")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -4884,7 +5483,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "8pF 100V C0G 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4985,7 +5584,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7cb545e-28d9-4d50-b9cb-88c1392831e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000017"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e1b351a-f516-4e1a-8837-314dc309d8b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "87"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41496c84-e62f-4cbb-bef5-bec26a2efcb6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/87/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a86b1ca-081b-463b-89da-965b17c2d296")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/15d0f8c6-5d5c-45e3-a183-66ce548ad86f")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -5209,7 +5860,7 @@
 				)
 			)
 		)
-		(property "Value" "22"
+		(property "Value" "22Ω"
 			(at 0 3 90)
 			(layer "F.Fab")
 			(uuid "61da2817-89b6-4a0c-87a7-ceccaa35cfab")
@@ -5233,7 +5884,7 @@
 				)
 			)
 		)
-		(property "Description" "8 resistor network, parallel topology"
+		(property "Description" "Panasonic EXB-2HV220JV, 16 terminals, convex 1506"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5246,7 +5897,7 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "Y1000CT-ND / Y1220CT-ND"
+		(property "DIGIKEY" "Y1220CT-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5259,7 +5910,85 @@
 				)
 			)
 		)
-		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex*")
+		(property "Package" "Array 8x0602"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e47dce1-ea08-4b53-be1c-15d95c655616")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000023"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ab736f2-4b5d-4356-b1cb-ac25f7941823")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "136"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ece5def2-0808-428b-a299-39e2676b2ed8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/136/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6024ced3-121a-46ec-bfef-8ee4075c8781")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Resistor_SMD:R_Array_Convex_8x0602"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33783cfc-d25d-4176-942d-f36d52ddbaf1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Value" "22Ω"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62b86155-85aa-4d17-b83a-c84f9252dfa5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_Array_Convex_8x0602")
 		(path "/c693a833-ed6f-4c38-8952-82ff8d362d2f")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -5558,7 +6287,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "3f75d15a-d865-44ff-b991-b9ca13aa7f39")
@@ -5580,7 +6309,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5642,7 +6371,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78a197d7-c854-445a-a290-4d4bf380b6d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2d6fa24-e938-4155-8f05-fd2624724d13")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "111ac0a4-0f46-4b9d-b6fd-56422f708933")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4b61876-81f7-463d-99f9-76b9f12788d8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/7625f0d6-428c-4841-96af-fbfa744ae669")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -5775,7 +6556,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x40, script generated"
+		(property "Description" "40-position 0.50mm Right-Angle Bottom-Contact FFC/FPC ZIF Connector"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -5799,7 +6580,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "IPN" "CON-000020"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4978156-1b2d-4662-ac7d-a047ece92ed3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "131"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "727d7855-c496-401a-a239-07041ad29158")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/131/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6b1b5c2-eb9b-467b-92eb-524728c5121b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:AMPHENOL_F305-1A7H1-11040-E100"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a44365d-ee4a-462e-9e7f-987c43f2b922")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "KTANE:AMPHENOL_F305-1A7H1-11040-E100")
 		(path "/fc66bfb3-caad-4502-ab7e-1cb96e3c2d41")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -6859,7 +7692,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1µF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "3854afad-719b-408d-907d-bf1c2c6a8b43")
@@ -6881,7 +7714,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "1uF 6.3V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6904,7 +7737,72 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "DIGIKEY" "1276-1024-1-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd315533-6867-4574-ada1-3e32f131b102")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14278506-8d62-4164-a3d4-d4e68d5b1a0b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000016"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19a08d00-4abd-4c94-88a4-df1f5f8b2ab5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "86"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0637909d-8f1c-4fff-91a9-30ee440f57d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/86/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f76060db-ffc6-446b-a303-ae28c8152cc1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/9c9f19ab-b2a8-4fae-95a0-8c1adb33e3a9")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -7017,7 +7915,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS923610"
+		(property "Value" "TPS923610DRLR"
 			(at 0 1.75 90)
 			(layer "F.Fab")
 			(uuid "95d39f06-8a72-4629-bbb4-e9f9e6ccc130")
@@ -7028,7 +7926,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps923610.pdf"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7041,7 +7939,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "24.5V Synchronous Boost LED Driver with PWM Dimming SOT-563"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7067,6 +7965,59 @@
 				)
 			)
 		)
+		(property "IPN" "IC-000033"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9131de77-47c9-4acc-a235-8bb7316702f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "134"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7112a55-62a6-4bec-b6fd-2db17135fc4f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/134/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69465fd2-ffd9-457b-aa84-0a81c6572da0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Package_TO_SOT_SMD:Texas_R-PDSO-N6_DRL-6"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12403465-4a93-4a64-a2f6-6f1828752d0d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Package_TO_SOT_SMD:Texas_R-PDSO-N6_DRL-6")
 		(path "/70e6c491-ca6e-408f-b2d4-90513bfc485f")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -7311,7 +8262,7 @@
 				)
 			)
 		)
-		(property "Value" "6.8"
+		(property "Value" "6.8Ω"
 			(at -1.675 0.93 0)
 			(layer "F.Fab")
 			(uuid "3a3bcc47-9d9e-47ea-9468-eaf9fc2b450b")
@@ -7334,7 +8285,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "6.8Ω 5% 0.1W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7371,7 +8322,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce7549e4-0637-4269-b2b5-e0f6abde62c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000022"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f06fb766-d1d3-47bc-a8ba-356c82f333d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "133"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "baec770d-236b-4c3c-8d43-40b5060d1093")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/133/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46817845-78ca-47a1-9a94-c296591ec92c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/2ab5df17-f75d-4efe-88cc-0b35e645edc8")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -7484,7 +8487,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "38ba24b4-4923-4374-b3be-7927f8d7d900")
@@ -7506,7 +8509,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7568,7 +8571,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ecdf4f5-cd3a-4b6e-ae04-ffed4848eb54")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7a59231-8d86-4009-8d4f-6b0da79eeb16")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a1953a6-9491-45ab-bcda-53dca3783944")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18c231f4-8fa1-4f66-ad49-3a92c01ee369")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/59976a2a-0a65-424e-bfd4-30c58a2cbb06")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -7681,7 +8736,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10kΩ"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "f020cd91-8c4a-4d58-afbb-18948d78611a")
@@ -7703,7 +8758,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "10KΩ 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7765,7 +8820,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "855c061d-4a04-4e65-853c-45cb67c4c6d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000017"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28617a0a-8454-468f-ac40-b0424136aa64")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "68"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96b5990b-309e-4972-bcbc-a5f0115cfa5c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0631a50-3ba1-4262-b6e1-3dee90bc983f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/40501db1-c723-4298-992e-666ec2a0b77b")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -7988,7 +9095,7 @@
 				)
 			)
 		)
-		(property "Value" "W25Q128JVS"
+		(property "Value" "W25Q128JVSIM"
 			(at 0 3.599999 90)
 			(layer "F.Fab")
 			(uuid "7d77dfae-ee6a-4a97-87bb-c5f0f048b660")
@@ -7999,7 +9106,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf"
+		(property "Datasheet" "http://www.winbond.com/resource-files/w25q32jv%20revg%2003272018%20plus.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8010,7 +9117,7 @@
 				)
 			)
 		)
-		(property "Description" "128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8"
+		(property "Description" "FLASH - NOR Memory IC 128Mbit SPI - Quad I/O, QPI, DTR 133 MHz 8-SOIC"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8033,7 +9140,72 @@
 				)
 			)
 		)
-		(property ki_fp_filters "*SOIC*5.3x5.3mm*P1.27mm*")
+		(property "RS" "188-2648"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4714c565-ddb3-494f-88fe-9705b9ca7144")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "IC-000016"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4599b5fc-f01f-4308-8706-88dbab436e30")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "31"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8e2200d-8a1a-443b-88c4-ae751ed53214")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/31/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4d1c0cc-9522-494e-a5b6-4d5e070ae048")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72e54a08-f78c-43e9-9d2d-792dfa05477a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm")
 		(path "/95aa8361-d59a-4796-88fe-694c5d319eec")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -8527,7 +9699,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "3a1a7379-c3f1-4960-ae26-bdc0f287c0ad")
@@ -8549,7 +9721,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8611,7 +9783,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8b33020-120e-4fbe-a06c-28d227474639")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e670c56-3591-4891-a695-c129baae258f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e186207e-7dbe-4065-83f9-fecf78fa470c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5824def7-66bc-4cba-a2e0-78791a4897d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/2afb5aa7-9acb-433b-bec0-b6664de265a3")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -8724,7 +9948,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10kΩ"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "1142571c-22c1-42d4-aae3-28a70bfc0b9c")
@@ -8746,7 +9970,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "10KΩ 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8808,7 +10032,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5dc1c65-61c4-40b0-8299-1b96f06442df")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000017"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49361c26-0612-4b00-b3ee-7baeba2230ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "68"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a64e2d63-63df-4cc3-824b-6d4bafb9a1d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62cf7f13-3f05-43d8-b633-bba0eee2310d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/0f3fcec5-ff6b-4e49-9c76-729fcf98282b")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -8921,7 +10197,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "4.7kΩ"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "84641b79-b606-4a89-bf18-9269dd878d2f")
@@ -8943,7 +10219,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "4.7KΩ 1% 0.1W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9005,7 +10281,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6650ccda-218f-4203-b673-87555340cf27")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000013"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b45fa04-fe26-4e84-a2ea-aba930de5861")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "64"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e09a0741-33d7-48af-ad2d-eed84d7fd5ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/64/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "79dbabf8-8108-4f92-b0d4-d69e7ce476e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/8199d32a-d9f8-4249-9e2d-258587fa46a2")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -9118,7 +10446,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "a17f7c3d-1368-4221-85ec-1afe7ad8acde")
@@ -9140,7 +10468,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9202,7 +10530,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51f33b67-66d7-4bad-95df-907308858cd5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10463e66-8d6c-4e04-b23c-111fac25b41f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4717a89-77f6-4158-ae2c-40efbd9dd84d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9146e7ce-376f-45e7-8255-b3f5c7c58528")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/b7f1e406-422d-4955-93ec-17d224c16e62")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -9795,7 +11175,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7uF"
+		(property "Value" "4.7µF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "238865e6-0f6b-4ce7-99a4-f8ac4de9789e")
@@ -9818,7 +11198,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "4.7uF 35V X5R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9856,7 +11236,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3aae6a24-bcc9-43c4-890c-3b15acab09c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000027"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0dadb6ff-88e6-4aa8-b542-bba64c5c82bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "130"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c274d4bf-efc7-419b-a3d1-aeff2a0d2c1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/130/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "495e5c82-acb2-4a98-998c-f851f076f86a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/9e5608d5-2d80-4cbd-88f6-2fa5ae89f915")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -9969,7 +11401,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1μF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "4d876a7e-d14f-419b-88ab-60ec5855d9e2")
@@ -9991,7 +11423,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10053,7 +11485,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "902d63d4-2466-4f40-98a3-0c4201124372")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d7ca916-383e-4922-ab15-b6bab049794e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b45e362-827a-4405-9d56-5bcff8fd2306")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52051eaa-b2e2-4c96-9088-1700a8e792ff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/f72a6bbe-fad0-4e41-b26c-49605472f9cb")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -10166,7 +11650,7 @@
 				)
 			)
 		)
-		(property "Value" "22"
+		(property "Value" "22Ω"
 			(at 0 3 90)
 			(layer "F.Fab")
 			(uuid "2c32d523-23f7-4530-90da-ac3b6e1909d9")
@@ -10190,7 +11674,7 @@
 				)
 			)
 		)
-		(property "Description" "8 resistor network, parallel topology"
+		(property "Description" "Panasonic EXB-2HV220JV, 16 terminals, convex 1506"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10203,7 +11687,7 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "Y1000CT-ND / Y1220CT-ND"
+		(property "DIGIKEY" "Y1220CT-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10216,7 +11700,85 @@
 				)
 			)
 		)
-		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex*")
+		(property "Package" "Array 8x0602"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80038470-07ed-43bf-83ee-d0ef16e86fcb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000023"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e795c2d-32cd-47d2-8de6-07d639f99b15")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "136"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e61ce118-fb9d-4422-8051-acf14a5373d8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/136/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f063c332-0afe-4f31-9697-4e9075066b8d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Resistor_SMD:R_Array_Convex_8x0602"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "544d50c7-5769-46c7-88b1-f44aa8433807")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Value" "22Ω"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c14a09e5-00e0-4d30-884a-35e0e3bb7b9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_Array_Convex_8x0602")
 		(path "/cc5e151a-e687-4cba-bb49-8e2eea9e74dd")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -10515,7 +12077,7 @@
 				)
 			)
 		)
-		(property "Value" "600"
+		(property "Value" "600Ω"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "071d5ea3-ac74-4e9f-bc86-e4bef8ae52d5")
@@ -10537,7 +12099,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite bead, small symbol"
+		(property "Description" "600Ω@100MHz 500mA 380mΩ 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10573,7 +12135,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Inductor_* L_* *Ferrite*")
+		(property "IPN" "FLT-000001"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd93c4d4-e19a-45c2-b484-e0e5fb8705be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "91"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "caf4f297-0058-4410-a3e8-ec7463521874")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/91/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6449be4c-9f9d-4cfe-97b5-06a27468c185")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Inductor_SMD:L_0603_1608Metric"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ea26c74-d413-4c10-a8e8-3096fb96932f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Inductor_SMD:L_0603_1608Metric")
 		(path "/c6341189-adb2-4723-a5d1-3dda4a2d3868")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -11000,7 +12614,7 @@
 				)
 			)
 		)
-		(property "Value" "22"
+		(property "Value" "22Ω"
 			(at 1.665 9.5 90)
 			(layer "F.Fab")
 			(uuid "f85b6a89-afb1-44c0-a1c1-70f9fe6e9c70")
@@ -11024,7 +12638,7 @@
 				)
 			)
 		)
-		(property "Description" "8 resistor network, parallel topology"
+		(property "Description" "Panasonic EXB-2HV220JV, 16 terminals, convex 1506"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11037,7 +12651,7 @@
 				)
 			)
 		)
-		(property "DIGIKEY" "Y1000CT-ND / Y1220CT-ND"
+		(property "DIGIKEY" "Y1220CT-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11050,7 +12664,85 @@
 				)
 			)
 		)
-		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex*")
+		(property "Package" "Array 8x0602"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89bedc06-ba26-467b-93e0-5132990bd9df")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000023"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5b18089-5f1a-4074-833d-60e1f87ca0ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "136"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f6eae01-d21f-4d3b-adf7-c822fb61961f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/136/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89a1c29f-d6dd-4e71-87f6-9119c88f43ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Resistor_SMD:R_Array_Convex_8x0602"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0eb9346-cc93-489b-85e3-74fc0c125a54")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Value" "22Ω"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20024d10-adab-44e8-ad1d-bbe81c7757ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_Array_Convex_8x0602")
 		(path "/2a8e4856-86fc-4a73-a997-8f2747867d88")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -11349,7 +13041,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "4.7kΩ"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "2e3a5080-74dc-474f-bbda-1380a0d0628a")
@@ -11371,7 +13063,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "4.7KΩ 1% 0.1W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11433,7 +13125,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c572b95-6db9-43a9-b5b0-3a7c0fc10d53")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000013"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3b06871-89d9-4747-8a61-3ce9045cc342")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "64"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3fd100a-692f-475a-a657-3f6699bca58e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/64/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d11e98a0-6fc5-4bb3-848f-59ac2ee28807")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/46ecf9f3-f303-4617-a186-631e0dda87f6")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -11546,7 +13290,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10kΩ"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "4a42a08a-c454-4367-a07f-7c0d2bdfa5f1")
@@ -11568,7 +13312,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "10KΩ 1% 0.1W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11630,7 +13374,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "Package" "0603"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78073084-0421-4aad-9245-2305c8d1b8b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000017"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6eabeb90-c93e-435a-a85f-79ceeb9d871d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "68"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86a8973a-e731-4364-8b06-a10941cd9de4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f4994b4-9f80-4267-be8c-e59fb30c0a96")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/f6db2fcf-0c18-429b-8a54-7dcc15dbb5fa")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
@@ -11743,7 +13539,7 @@
 				)
 			)
 		)
-		(property "Value" "10uH"
+		(property "Value" "10µH"
 			(at 0 2.28 90)
 			(layer "F.Fab")
 			(uuid "bafed4ce-3bf0-4c9c-8104-b062a48def24")
@@ -11765,7 +13561,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor, small symbol"
+		(property "Description" "10uH 1.1A 324mΩ"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11814,7 +13610,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "IPN" "IND-000005"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "576f6ffa-2ad6-49da-9222-5fa871a1a98a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "132"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09e8bb0a-ccd4-4921-9e55-18d6e15bc14b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/132/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54424979-1def-4d19-bb66-d56483b00312")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "Inductor_SMD:L_1210_3225Metric"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abda70bc-3b86-4cbf-846e-77f570b15d5c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Inductor_SMD:L_1210_3225Metric")
 		(path "/b04a1dd4-bbf4-4354-9e5e-d882bd2cd302")
 		(sheetname "/")
 		(sheetfile "LCDDriver.kicad_sch")
