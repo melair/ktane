@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "KTANE - Audio Board")
-		(rev "C01")
+		(rev "C02")
 	)
 	(lib_symbols
 		(symbol "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()"

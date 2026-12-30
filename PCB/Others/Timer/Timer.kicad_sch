@@ -4,6 +4,9 @@
 	(generator_version "10.0")
 	(uuid "844f72e4-eeab-4fdc-b3b1-a9900658b458")
 	(paper "A3")
+	(title_block
+		(rev "B01")
+	)
 	(lib_symbols
 		(symbol "InvenTree:CAP-000001 - 0.1uF 16V X7R 0603 ()"
 			(pin_numbers

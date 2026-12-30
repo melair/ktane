@@ -4,6 +4,9 @@
 	(generator_version "10.0")
 	(uuid "08e34f69-4388-4e8d-ab0d-4bb429b357cf")
 	(paper "A4")
+	(title_block
+		(rev "A01")
+	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_02x03_Odd_Even"
 			(pin_names
