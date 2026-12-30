@@ -103,7 +103,7 @@
 				)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" "5161BS"
 			(at 0 -1.5 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -128,7 +128,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Single digit with decimal point, 10-pin through-hole"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -141,6 +141,72 @@
 				)
 			)
 		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/146/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3dbb1a6-5ba7-4956-92d1-ab53aea07d5b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "146"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e2a5771-ace2-4b97-8db3-6219c62e9c20")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "LED-000005"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4d25a72-e803-422b-a239-3d2e92121110")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "5161"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75d46b97-525e-4a03-918e-234859638637")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:5161 LED"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a40bc4e4-94fb-46ff-98de-2a05273ddfaf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "KTANE:5161 LED")
 		(path "/986347b1-dced-4627-89d9-5a0bac7c17b2")
 		(sheetname "/")
 		(sheetfile "NeedyCountdown.kicad_sch")
@@ -389,7 +455,7 @@
 				)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" "5161BS"
 			(at 0 -1.5 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -414,7 +480,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Single digit with decimal point, 10-pin through-hole"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -427,6 +493,72 @@
 				)
 			)
 		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/146/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0a4abac-a546-4301-bcbd-b768267188e5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "146"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e64cdd8-a6d5-463f-9a36-f66336d83c3d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "LED-000005"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de431f26-8181-4d6f-9aa6-e915df000d0a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "5161"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cdc786ec-7623-43f3-bfd1-12eeb4f07b1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiCad Footprint" "KTANE:5161 LED"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fecf67e0-f2fc-48c9-9ed9-528568297ac1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "KTANE:5161 LED")
 		(path "/1c35cb29-bf78-4085-9603-d877bdfced18")
 		(sheetname "/")
 		(sheetfile "NeedyCountdown.kicad_sch")
@@ -786,7 +918,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "4c044f29-7710-4942-b2c5-84cf5f73a130")
@@ -811,11 +943,63 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "3af25b2f-b16b-4f7e-9444-19163c6f2c44")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "60e52945-2112-4f8b-ba50-0f87fcfa0b0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1481d5e5-43bf-45f5-b990-d245c9fd0936")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3d686dc4-1add-448b-85b6-7444d1a886a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "07ec152d-40cc-4f84-aaa7-82c5c565276e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -852,7 +1036,7 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/e4484fb4-fbf5-43c6-998a-11edeb5cacb6")
 		(sheetname "/")
 		(sheetfile "NeedyCountdown.kicad_sch")
@@ -967,7 +1151,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10kΩ"
 			(at 0 -1.43 90)
 			(layer "B.Fab")
 			(uuid "d097a9f8-99f5-47e3-aa11-43bac391500b")
@@ -991,11 +1175,59 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "10KΩ 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "39180fce-686b-4909-a860-8e67b7d0e2c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b91a7936-eb1b-48e0-b977-de2bf7479958")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "68"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cb1d0c17-6bd6-4ed8-8755-9b40208a6b2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "IPN" "RES-000017"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4ecd7ae2-ac07-46bb-a1f4-5ffeccf76db9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bc5e5fb2-6980-4a18-86c7-bf6826c9a28c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1030,7 +1262,7 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/306f9ca1-83aa-475d-b8d9-89857721bb24")
 		(sheetname "/")
 		(sheetfile "NeedyCountdown.kicad_sch")
@@ -1145,7 +1377,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "51k"
+		(property "Value" "51kΩ"
 			(at 0 -1.43 90)
 			(layer "B.Fab")
 			(uuid "70f04353-2311-4656-ae8e-aaf35cc2c82b")
@@ -1170,11 +1402,63 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "51KΩ 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "8af63b3a-57e0-4084-8d25-dfb06a539f8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/59/"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a1b3e100-d77b-432e-a643-5b9791c20303")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "59"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e828836f-f297-4492-a0c6-86a809b0978e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "IPN" "RES-000008"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e8e07d54-112e-43fc-b5c3-98168484932a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ea2f206e-4a3e-4794-9241-04cde6848b1c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1210,7 +1494,7 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/2f507c57-fa46-49bd-b748-83bd6df7263f")
 		(sheetname "/")
 		(sheetfile "NeedyCountdown.kicad_sch")
@@ -1434,7 +1718,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "TLC59281"
+		(property "Value" "TLC59281DBQ"
 			(at 0 -5.4 180)
 			(layer "B.Fab")
 			(uuid "ffa431a7-8f34-44a9-bdc5-d10e3d52b85f")
@@ -1446,7 +1730,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlc59281.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -1460,12 +1744,54 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LED DRIVER LINEAR 35MA 24SSOP"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d1da8235-bc43-4980-a194-56b0003519e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/6/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "36f44c83-ae22-4c4e-b448-c8c67569993f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "6"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "44c7e1fd-868e-4e81-9f54-c142dc79c069")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "IPN" "IC-000004"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4bf5a7b6-56da-4bda-83af-546ec8048997")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1488,6 +1814,21 @@
 				(justify mirror)
 			)
 		)
+		(property "KiCad Footprint" "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6a9254af-5754-44d1-b3e7-577795fd8658")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm")
 		(path "/61b9f4a0-1ed2-459f-b5b2-3cd175d4bcd9")
 		(sheetname "/")
 		(sheetfile "NeedyCountdown.kicad_sch")
@@ -2290,6 +2631,54 @@
 				(justify mirror)
 			)
 		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/41/"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e7322674-d4b3-4f26-abee-da798fec7a9f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "41"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3d910f13-efc7-42eb-96eb-88bc4db1fe75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "IPN" "IC-000021"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "33ed1cf0-bf2e-49d2-b10f-7462182562ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DIGIKEY" "MCP4561T-503E/MSCT-ND"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e930871e-4cc4-4fe7-b587-2bc6a58915a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
 		(property "KiLib_Generator" "package/gullwing"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -2303,6 +2692,21 @@
 				(justify mirror)
 			)
 		)
+		(property "KiCad Footprint" "Package_SO:MSOP-8_3x3mm_P0.65mm"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5f4f8b6f-c02e-47c3-92bf-fd141e73cc6a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Package_SO:MSOP-8_3x3mm_P0.65mm")
 		(path "/cb2d54f9-d559-4bb0-b58f-60f50fa4dde8")
 		(sheetname "/")
 		(sheetfile "NeedyCountdown.kicad_sch")
@@ -2859,7 +3263,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "2k"
+		(property "Value" "2kΩ"
 			(at 0 -1.43 90)
 			(layer "B.Fab")
 			(uuid "82689bff-374f-496a-81b8-e1ca67396631")
@@ -2884,11 +3288,63 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "2KΩ 1% 0.1W 0603"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "c993ad46-8c7f-4d88-916f-a6135d38d994")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/70/"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "224b868a-34d9-4d19-b360-6f54c5dfcd57")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "70"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4f40687e-5858-4cc6-aa02-2c6c241631ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "IPN" "RES-000019"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a8e21f11-c184-4814-80ae-579f109a857f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8db8725a-8ea5-473b-ae4f-72655ecd9e8a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2925,7 +3381,7 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/cadc8093-f033-4a99-b845-8c396fbf48bd")
 		(sheetname "/")
 		(sheetfile "NeedyCountdown.kicad_sch")
@@ -3697,7 +4153,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "8b550bd0-a5df-4ec9-84c2-1fca2cb7b55a")
@@ -3722,11 +4178,63 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "fc74aa48-d76b-4f92-a2e0-6c69b3105e19")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "88192970-3eaf-4092-9c5c-f5c5093925ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "76fc41a7-0ede-415b-9d21-1fe3cc344bc2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "96e51a86-a0b2-4063-9c7d-fb6428f1865f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f1b36009-434b-4829-9143-518c2f018609")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3763,7 +4271,7 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/b8511cd7-8866-457e-b3ca-6e0de7a93bd1")
 		(sheetname "/")
 		(sheetfile "NeedyCountdown.kicad_sch")
@@ -6071,6 +6579,30 @@
 		(uuid "d3c01ed0-ba2a-4171-ae31-eb39aaba1ac0")
 	)
 	(segment
+		(start 29 39.75)
+		(end 29 40.75)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(JP1-C)")
+		(uuid "47586607-1476-4d58-a77c-5db095913c5a")
+	)
+	(segment
+		(start 29.3875 39.3625)
+		(end 29 39.75)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(JP1-C)")
+		(uuid "73a17ac8-8362-4f7c-8cc3-d42bc0fafc3d")
+	)
+	(segment
+		(start 29.3875 38.725)
+		(end 29.3875 39.3625)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(JP1-C)")
+		(uuid "d88116ff-3e3d-40dd-ad52-f5c7fd128e75")
+	)
+	(segment
 		(start 32.25 49.25)
 		(end 31.75 48.75)
 		(width 0.25)
@@ -6125,30 +6657,6 @@
 		(layer "B.Cu")
 		(net "I2CCLK")
 		(uuid "befb9989-71d7-471e-aff0-2b3647431965")
-	)
-	(segment
-		(start 29 39.75)
-		(end 29 40.75)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(JP1-C)")
-		(uuid "47586607-1476-4d58-a77c-5db095913c5a")
-	)
-	(segment
-		(start 29.3875 39.3625)
-		(end 29 39.75)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(JP1-C)")
-		(uuid "73a17ac8-8362-4f7c-8cc3-d42bc0fafc3d")
-	)
-	(segment
-		(start 29.3875 38.725)
-		(end 29.3875 39.3625)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(JP1-C)")
-		(uuid "d88116ff-3e3d-40dd-ad52-f5c7fd128e75")
 	)
 	(zone
 		(net "GND")
