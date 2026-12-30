@@ -128,12 +128,51 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
 			(at 0 2.5 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9f5a703e-115b-4e2e-957d-f312961c9940")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/25/"
+			(at 0 2.5 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fdffdde4-ea6c-48da-ab5c-79c4091d75de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "25"
+			(at 0 2.5 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21f8a1d3-9ead-4f14-8438-e8781662ccf5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "SW-000001"
+			(at 0 2.5 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "980c25cc-7e77-4bfa-80d3-7f3c0e4dc6d2")
 			(effects
 				(font
 					(size 1 1)
@@ -180,9 +219,29 @@
 				)
 			)
 		)
+		(property "KiCad Footprint" "KTANE:PTS526Sx15SMTR2xLFS"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6aeb3d90-daa8-44a4-8f07-c1e15495821e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "KTANE:PTS526Sx15SMTR2xLFS")
 		(path "/5adfaedd-3f88-43a6-9975-76ba6df7df98")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -399,6 +458,14 @@
 		(path "/f6bbd114-6bd1-4690-ab5f-277979d4e0bb")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12" "13" "14" "15"
+					"16" "17"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -735,6 +802,12 @@
 		(path "/053c6f38-e286-4ae6-80b2-22d3a1519cc3")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(clearance 2)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -797,7 +870,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10kΩ"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "a39bd7d2-4c33-4d63-8364-1d038f5d1d91")
@@ -820,11 +893,59 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "10KΩ 1% 0.1W 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7b7340cf-6f4d-42c8-a22d-fdc2b235734b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/68/"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "482be204-8f12-4535-b074-655702c6d455")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "68"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c499471-fc4c-4160-b853-caff4a13b252")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "RES-000017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86314381-d308-48a5-bdd5-b8e66fe0bfba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33fc98f0-e298-4716-a985-67bb68bb1d61")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -883,10 +1004,16 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "Resistor_SMD:R_0603_1608Metric")
 		(path "/9a994cc3-daa8-40b2-bc4f-d2f65fb22925")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -990,7 +1117,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1μF"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "ebd45082-1845-4b85-8afd-b113646d9390")
@@ -1013,11 +1140,71 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fa4925d1-8872-41cc-b615-4b2f7bf81a6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DIGIKEY" "1276-1005-1-ND"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2683f4fe-cef1-4b41-9186-30e69ea62f99")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be3e3559-bed2-47af-9de5-40fc0468ed6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b279bc43-1656-4385-9ac6-63ac4471e7cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd6c3f72-cfe7-4dba-b23f-89eda3852d5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bfcf0a27-591f-40c0-8e97-775642fd8c9c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1064,10 +1251,16 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/77cbe200-0b8c-493b-8c73-9adaa23b6654")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1223,6 +1416,12 @@
 		(path "/45e498ad-5feb-425d-a478-181d4762687f")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(clearance 2)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -1332,6 +1531,12 @@
 		(path "/6e629826-75aa-42cc-963a-47d449c792b4")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -1375,7 +1580,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0.1μF"
+		(property "Value" "100nF"
 			(at 0 -1.43 90)
 			(layer "B.Fab")
 			(uuid "9f981503-0663-4f49-9cd9-99fe0b651d74")
@@ -1400,11 +1605,76 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "0.1uF 16V X7R 0603"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d4c51a60-cb6e-4820-b695-7ae2180d9f30")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DIGIKEY" "1276-1005-1-ND"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4fd0e933-8edf-4095-bb49-1a28889e3a14")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/71/"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3ec0a9dd-ee81-4e93-abbb-630c65480e11")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "71"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "03bf29c7-004b-4772-b422-0b40af50b3f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "IPN" "CAP-000001"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "02702295-d6e0-4cb3-ad8f-ee6532a622ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "aac9c925-3fea-45fb-9c62-f099ac453050")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1455,10 +1725,16 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/8ae051e0-678e-41b7-b1b2-e30424a1575b")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1610,6 +1886,12 @@
 		(path "/dc01dd78-30d5-455d-9a7a-6208dfab7649")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -2140,6 +2422,12 @@
 		(path "/33719b20-4cb9-413c-b158-77a5eb544ec8")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -2229,6 +2517,12 @@
 		(path "/59745202-b09a-49af-89f4-9b60d1f02267")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -2284,7 +2578,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.holtek.com/webapi/116711/HT16C21Av130.pdf"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -2297,11 +2591,50 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RAM Mapping 20×4 / 16×8 LCD Driver Controller"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "59e512c1-38aa-4677-929b-1128878ffd59")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "https://inventree.home.alastria.net/web/part/19/"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cb95c9fd-d624-43ac-986b-13e601fe5b19")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "19"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "38097fe8-3dc9-4f28-bf31-f7b0111fd3b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "IPN" "IC-000015"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2544e1e1-eadc-459f-bbb9-7e5a96527476")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2323,9 +2656,32 @@
 				(justify mirror)
 			)
 		)
+		(property "KiCad Footprint" "Package_SO:SOP-28_8.4x18.16mm_P1.27mm"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "48fed145-54d8-46c1-abd0-fb33002ac601")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Package_SO:SOP-28_8.4x18.16mm_P1.27mm")
 		(path "/c755a24d-535a-4d80-a1ab-71dc6d4de8bb")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "3" "1" "4" "5" "6" "7" "8" "9" "10" "11" "12" "13" "14" "15"
+					"16" "17" "18" "19" "20" "21" "22" "23" "24" "25" "26" "27" "28"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2901,6 +3257,12 @@
 		(path "/a76058d0-d134-40b7-afa5-225a34b8fdc1")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -2990,6 +3352,12 @@
 		(path "/8f520920-de9a-421b-a4e3-78dc1dc02246")
 		(sheetname "/")
 		(sheetfile "2FALCD.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
